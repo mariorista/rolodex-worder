@@ -33,7 +33,7 @@ var STAGGER=450;// ms between flaps when new flaps are created by writing more w
 var ASSETS={};  // images you added in the editor, by name ("Copy settings" gives you this line too). Used in a flap as [img:name]
 /* ======================================================== */
 
-var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=40, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="";
+var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=40, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=3,fullFall=false;
 var HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)
 var RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.
 var RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px
@@ -581,9 +581,9 @@ async function fall(s){
  if(s.enter){try{s.enter.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enter})}if(s.enterB){try{s.enterB.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enterB})}
  var D=total*speed;
  var a=s.flap.animate(frames,{duration:D,fill:"both"});
- var b=s.shade.animate([{opacity:.75},{opacity:0,offset:p},{opacity:0}],{duration:D,fill:"both"});
- var c=s.front.animate([{opacity:0},{opacity:0,offset:p*.55},{opacity:1,offset:p},{opacity:1}],{duration:D});
- anims.push(a,b,c);
+ var b=fullFall?null:s.shade.animate([{opacity:.75},{opacity:0,offset:p},{opacity:0}],{duration:D,fill:"both"});
+ var c=fullFall?null:s.front.animate([{opacity:0},{opacity:0,offset:p*.55},{opacity:1,offset:p},{opacity:1}],{duration:D});
+ anims.push(a);if(b)anims.push(b);if(c)anims.push(c);
  await a.finished.catch(function(){});
  try{a.commitStyles();a.cancel();b.cancel();c.cancel()}catch(e){}   // keep the landed look as plain styles
  anims=anims.filter(function(x){return x!==a&&x!==b&&x!==c});
@@ -662,8 +662,8 @@ function poseScroll(force){
   r.slots.forEach(function(s){
    var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);
    s.flap.style.transform="rotateX("+scrollAngle(u,f)+"deg)";
-   s.shade.style.opacity=(0.75*(1-u)).toFixed(3);
-   s.front.style.opacity=u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
+   s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);
+   s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
    if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);
    s.veil.style.opacity=depth<0?0:depth===0?0:depth===1?aDim*.85:aDim;
   });
@@ -1277,9 +1277,13 @@ function copyConfig(b){
 pauseBtn.onclick=function(){setPaused(!paused)};
 var modeBtn=document.getElementById("modeScroll");
 if(modeBtn)modeBtn.onclick=function(){setScrollMode(!scrollMode)};
+var gearIn=document.getElementById("scrollGear"),gearOut=document.getElementById("scrollGearV");
+if(gearIn){gearIn.oninput=function(){scrollScale=+this.value;gearOut.textContent=scrollScale.toFixed(1)+"×"};gearOut.textContent=scrollScale.toFixed(1)+"×"}
+var ffIn=document.getElementById("fullFall");
+if(ffIn)ffIn.onchange=function(){fullFall=this.checked;poseScroll(true)};
 zoneEl.addEventListener("wheel",function(e){
  if(!scrollMode)setScrollMode(true);   // scrolling over the animation always engages scroll mode
- scrollTarget+=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*3;
+ scrollTarget+=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*scrollScale;
  scrollIdleT=performance.now();e.preventDefault();
 },{passive:false});
 zoneEl.addEventListener("mouseleave",function(){scrollIdleT=performance.now()});
@@ -1287,7 +1291,7 @@ var touchLastY=0;
 zoneEl.addEventListener("touchstart",function(e){touchLastY=e.touches[0].clientY;scrollIdleT=performance.now()},{passive:true});
 zoneEl.addEventListener("touchmove",function(e){
  if(!scrollMode)setScrollMode(true);   // a finger swipe over the animation engages scroll mode too
- var y=e.touches[0].clientY;scrollTarget+=(touchLastY-y)*3;touchLastY=y;scrollIdleT=performance.now();e.preventDefault();
+ var y=e.touches[0].clientY;scrollTarget+=(touchLastY-y)*scrollScale;touchLastY=y;scrollIdleT=performance.now();e.preventDefault();
 },{passive:false});
 document.getElementById("loop").onchange=function(){loopOn=this.checked};
 function setAxis(on){
