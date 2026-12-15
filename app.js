@@ -24,7 +24,7 @@ var SETS=[
   {text:"actual real footage",        size:44, font:SG, weight:700, italic:true,  color:"#1c1c20", card:"#f5c84b", start:900,  fall:1500, jiggle:900}
  ]}
 ];
-var TILT=-20;   // tilt of the board around the vertical axis. Negative: the right end comes toward you. Positive: the left end does.
+var TILT=0;   // tilt of the board around the vertical axis. Negative: the right end comes toward you. Positive: the left end does.
 var EYE=50;     // where you look from: 0 = left edge, 50 = straight in front of the middle, 100 = right edge
 var HOLD=2600;  // default hold for new sentences
 var GAP=10;     // default gap between flaps, px
@@ -33,7 +33,7 @@ var STAGGER=450;// ms between flaps when new flaps are created by writing more w
 var ASSETS={};  // images you added in the editor, by name ("Copy settings" gives you this line too). Used in a flap as [img:name]
 /* ======================================================== */
 
-var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=40, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=3,fullFall=false;
+var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=10,fullFall=true;
 var HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)
 var RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.
 var RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px
@@ -557,7 +557,7 @@ function fadeRow(r){rows=rows.filter(function(x){return x!==r});var a=r.el.anima
 function applyDim(){
  var a=dimAmt/100*.8;
  fallen.forEach(function(r,x){
-  var depth=fallen.length-1-x,v=depth===0?0:(depth===1?a*.85:a);
+  var depth=fallen.length-x,v=depth===1?a*.85:a;   // counted from the sentence now falling: earlier ones start dimming with its first flap
   r.slots.forEach(function(sl){sl.veil.style.opacity=v});
  });
 }
@@ -613,6 +613,7 @@ async function cycle(from,all){
  while(my===token){
   curIdx=cur.i;markPlaying();
   enqueue();    // a replacement is already waiting behind the others while this one falls
+  applyDim();   // earlier sentences start dimming now, with this sentence's first flap
   await Promise.all(cur.slots.map(function(s){
    return sleep(s.f.start*speed).then(function(){return my===token&&fall(s)});
   }));
@@ -621,7 +622,6 @@ async function cycle(from,all){
   board.insertBefore(cur.el,queue.length?queue[queue.length-1].el:rod);
   fallen.push(cur);
   while(fallen.length>3)fadeRow(fallen.shift());
-  applyDim();
   if(!queue.length)return;          // finished: everything stays down
   var hold=cur.set.hold;
   cur=queue.shift();
@@ -658,14 +658,14 @@ function poseScroll(force){
  Object.keys(scrollRows).forEach(function(kk){
   var k2=+kk,r=scrollRows[k2],local=scrollPos-extStart(k2);
   r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):"";
-  var depth=k2<curAbs?curAbs-1-k2:-1;
+  var depth=k2<curAbs?curAbs-k2:-1;   // counted from the sentence now falling, as in applyDim
   r.slots.forEach(function(s){
    var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);
    s.flap.style.transform="rotateX("+scrollAngle(u,f)+"deg)";
    s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);
    s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
    if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);
-   s.veil.style.opacity=depth<0?0:depth===0?0:depth===1?aDim*.85:aDim;
+   s.veil.style.opacity=depth<0?0:depth===1?aDim*.85:aDim;
   });
  });
  if(mod(curAbs)!==curIdx){curIdx=mod(curAbs);markPlaying()}
