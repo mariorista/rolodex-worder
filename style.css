@@ -1,0 +1,104 @@
+:root{--bg:#f4f1ea;--rod:#8f8a7e;--btn:#1c1c20;--btnink:#f6f3ec;--ink:#1c1c20;--panel:#fffdf8;--line:rgba(0,0,0,.14);--muted:#6b675d;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}}
+:root[data-theme="dark"]{--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);display:flex;flex-direction:column;align-items:center;font-family:"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+.top{position:sticky;top:0;z-index:50;width:100%;background:var(--bg);display:flex;justify-content:center;padding:1.4rem 0 1rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.top.scrolling{cursor:ns-resize}
+@media (max-height:640px){.top{position:relative}}
+.stage{perspective:900px;position:relative}
+.ringcv{position:absolute;pointer-events:none;display:block}   /* keep in step with CAM in the script */
+.board{position:relative;transform-style:preserve-3d}
+.rod{position:absolute;left:-18px;right:-18px;height:28px;z-index:20;transform:translateZ(0);transform-style:preserve-3d;--rr:14px}
+/* the axis is drawn as an upper and a lower half that meet exactly on its centre line. Every flap swings on that line, so every flap plane passes through it:
+   as one piece the axis would be cut by all of them and the browser's depth sorting drops parts of it. As two halves, each lies wholly on one side. */
+.rd{position:absolute;left:0;right:0;height:50%;display:block;border:1px solid rgba(0,0,0,.2);background-size:100% 200%;
+background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#ffffff 38%,#c3c6cc 52%,#8b8f96 72%,#5a5d63 90%,#7a7e85 100%)}
+.rd.t{top:0;border-bottom:0;border-radius:var(--rr) var(--rr) 0 0;background-position:0 0}
+.rd.b{bottom:0;border-top:0;border-radius:0 0 var(--rr) var(--rr);background-position:0 100%;box-shadow:var(--shx,0px) 4px 7px rgba(0,0,0,.35)}
+/* the balls at the two ends are drawn on the ring canvases as real spheres on the axis (see drawRings) */
+/* classic axis: the thinner rod from before the rings were added */
+.rod.classic{left:-12px;right:-12px;height:16px;--rr:8px}
+.rod.classic .rd.b{box-shadow:var(--shx,0px) 3px 5px rgba(0,0,0,.35)}
+/* rings: every ring is one closed loop of wire in the plane across the axis, centred on the axis. It is projected with the same 3D maths as the board and drawn
+   on two flat canvases: the half behind the axis under the board, the half in front over it. That keeps hundreds of tiny 3D pieces out of the
+   browser's 3D sorting, which is what could blank the whole view on the first fall. The slots in the flaps sit where the loop crosses them. */
+/* the slot in a flap that the ring passes through */
+.hole{position:absolute;width:13px;height:8px;margin-left:-6.5px;border-radius:4px;background:rgba(18,19,22,.9);box-shadow:inset 0 2px 2px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.28)}
+.hole.front{top:4px}.hole.back{bottom:4px}
+/* soft shadow where a flap meets the axis */
+.board.rings .front{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 14px 12px -10px rgba(0,0,0,.4)}
+.board.rings .back{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 -14px 12px -10px rgba(0,0,0,.3)}
+.seg{display:inline-flex;align-items:center;gap:.4rem;font:600 13px "Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+.row{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;align-items:flex-start;transform-style:preserve-3d}
+.slot{position:relative;flex:none;transform-style:preserve-3d}
+.flap{position:absolute;inset:0;transform-origin:50% calc(-1 * var(--hang,0px));transform-style:preserve-3d;transform:rotateX(var(--rest,180deg))}
+.face{position:absolute;inset:0;border-radius:3px 3px 10px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{background:var(--c)}
+.back{background:color-mix(in srgb,var(--c) 78%,#fff);transform:rotateX(180deg)}
+.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.veil{position:absolute;inset:0;background:#8e8e94;opacity:0;pointer-events:none;transition:opacity .8s ease}
+.tilt{display:flex;align-items:center;gap:.8rem;color:var(--ink);font:600 13px "Helvetica Neue",Arial,sans-serif}
+.tilt input{width:min(240px,50vw);accent-color:var(--btn)}
+.tilt output{min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}
+/* editor */
+.cfg{width:min(900px,calc(100% - 28px));display:flex;flex-direction:column;gap:.6rem;padding-bottom:3rem;color:var(--ink)}
+.editor{display:flex;flex-direction:column;gap:.6rem}
+.pbody{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;padding:.7rem .8rem}
+.ptitle{flex-basis:100%;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.hint{font-size:13px;color:var(--muted);margin:0 0 .2rem}
+.set{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.set.open{border-color:var(--ink)}
+.sethead{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;padding:.65rem .8rem;cursor:pointer}
+.num{flex:none;width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:700 13px "Helvetica Neue",Arial,sans-serif}
+.set.playing .num{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips{flex:1;display:flex;flex-wrap:wrap;gap:4px;min-width:10rem}
+.chip{padding:3px 9px;border-radius:5px;font-size:13px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;box-shadow:inset 0 0 0 1px rgba(128,128,128,.25)}
+.acts{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.fld .hand::after{content:" \25cf";font-size:9px;color:var(--ink)}
+.sbtn.mini{padding:.15rem .5rem;font-size:12px}
+.chkline{display:flex;align-items:center;gap:.4rem;font:600 13px "Helvetica Neue",Arial,sans-serif;color:var(--ink);cursor:pointer}
+.menu{position:relative;display:inline-block}
+.pop{position:absolute;top:calc(100% + 4px);left:0;z-index:40;width:300px;max-width:calc(100vw - 28px);box-sizing:border-box;background:var(--panel);border:1px solid var(--ink);border-radius:10px;padding:.65rem;box-shadow:0 8px 24px rgba(0,0,0,.2);display:flex;flex-direction:column;gap:.55rem}
+.pop[hidden]{display:none}
+.pophead{display:flex;align-items:center;gap:.4rem;font-size:12px;color:var(--muted)}
+.pophead span{flex:1}
+.popgrid{display:grid;grid-template-columns:1fr 1fr;gap:.3rem .6rem}
+.popgrid label{display:flex;align-items:center;gap:.4rem;font-size:13px;color:var(--ink);cursor:pointer}
+.poptip{font-size:11px;color:var(--muted);margin:0}
+.ex{font:12px/1.5 "Courier New",monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:.5rem .6rem;margin:0;overflow-x:auto;white-space:pre}
+.syntax{font-size:12px;color:var(--muted);margin:0;line-height:1.5}
+.big .chip{font-size:15px;padding:6px 12px;border:0;cursor:pointer}
+.chip.sel{outline:2px solid var(--ink);outline-offset:2px}
+.sbtn{font:600 13px "Helvetica Neue",Arial,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.35rem .6rem;cursor:pointer}
+.sbtn:hover:not(:disabled){border-color:var(--ink)}.sbtn:disabled{opacity:.35;cursor:default}
+.sbtn.add{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.setbody{padding:0 .8rem .9rem;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:.8rem}
+.bar{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
+.fcard{border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;display:flex;flex-direction:column;gap:.6rem}
+.fhead{display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+.ftitle{font-weight:700;font-size:13px;flex:1;min-width:4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.6rem .9rem}
+.gh{grid-column:1/-1;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.2rem}
+.fld{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+.fld.wide{grid-column:1/-1}
+.fld.check{flex-direction:row;align-items:center;gap:.5rem;align-self:end;font-size:14px;color:var(--ink)}
+.fld textarea{width:100%;box-sizing:border-box;resize:vertical;font:15px "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.5rem .6rem}
+.fld input[type=text],.fld select,.fld input[type=number]{font:14px "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.4rem .5rem;min-width:0}
+.fld input[type=color]{width:100%;height:34px;padding:2px;border:1px solid var(--line);border-radius:7px;background:var(--bg)}
+.numwrap{display:flex;align-items:center;gap:.5rem}
+.numwrap input[type=range]{flex:1;min-width:0;accent-color:var(--ink)}
+.numwrap input[type=number]{width:5.2em}
+
+/* icons and images inside flaps */
+.mx{display:inline-block;vertical-align:middle;flex:none;max-width:none}
+img.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
+.mo{display:inline-flex;align-items:center;justify-content:center;gap:.25em;line-height:0}
+.chip .mx{vertical-align:-.25em}
+.ipick{display:flex;flex-wrap:wrap;gap:4px}
+.ibtn{width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.ibtn:hover,.ibtn:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.ibtn .mx{width:20px;height:20px}
+.upl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.upl input[type=text]{flex:1;min-width:10rem}

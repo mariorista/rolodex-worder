@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phrase flap</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A rolodex or flip-sign style animation with a built-in editor. Blank cards wait upside down above a single rod and swing down over the previous set. Click any sentence to open its controls: add, remove, split or merge flaps, and change each flap's text, font, size, colours and timing.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+ <div class="stage" id="stage"><div class="board" id="board"><div class="rod" id="rod"></div></div></div>
+</div>
+<div class="cfg">
+ <section class="set"><div class="pbody">
+  <span class="ptitle">Playback and view</span>
+  <button class="sbtn" id="replay" type="button">Replay all</button>
+  <button class="sbtn" id="slow" type="button">Slow motion</button>
+  <button class="sbtn" id="pause" data-pause="1" type="button">Pause</button>
+  <label class="chkline"><input type="checkbox" id="loop"> Loop sentences</label>
+  <button class="sbtn" id="modeScroll" type="button" title="Scroll mode: wheel or finger over the animation scrubs it forwards and backwards; waits 5 seconds, then resumes auto-play from there">Scroll</button>
+  <span class="seg">Axis <button class="sbtn add" id="axRings" type="button">With rings</button><button class="sbtn" id="axClassic" type="button">Classic</button></span>
+  <label class="tilt">Axis angle <input type="range" id="tilt" min="-45" max="45" step="1"><output id="tiltv"></output></label>
+  <label class="tilt">Dim earlier sentences <input type="range" id="dim" min="0" max="100" step="1"><output id="dimv"></output></label>
+ </div></section>
+ <section class="set" id="defaults"></section>
+ <main class="editor" id="editor"></main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
