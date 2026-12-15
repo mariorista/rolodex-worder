@@ -613,9 +613,8 @@ async function cycle(from,all){
  while(my===token){
   curIdx=cur.i;markPlaying();
   enqueue();    // a replacement is already waiting behind the others while this one falls
-  applyDim();   // earlier sentences start dimming now, with this sentence's first flap
-  await Promise.all(cur.slots.map(function(s){
-   return sleep(s.f.start*speed).then(function(){return my===token&&fall(s)});
+    await Promise.all(cur.slots.map(function(s){
+   return sleep(s.f.start*speed).then(function(){return my===token&&fall(s)}).then(function(){if(s===cur.slots[0])applyDim()});   // earlier sentences start dimming once this sentence's first flap has landed
   }));
   if(my!==token)return;
   // landed: in front of the older fallen ones, behind the sets still standing. Fallen sets never move.
@@ -654,18 +653,19 @@ function poseScroll(force){
   want.forEach(function(k2){if(!scrollRows[k2]){scrollRows[k2]=buildRow(mod(k2));scrollRows[k2].slots.forEach(function(s){s.veil.style.transition="none"})}});
   [curAbs-4,curAbs-3,curAbs-2,curAbs-1,curAbs+2,curAbs+1,curAbs].forEach(function(k2){if(scrollRows[k2])board.insertBefore(scrollRows[k2].el,rod)});
  }
- var aDim=dimAmt/100*.8;
+ var aDim=dimAmt/100*.8,curRowL=scrollRows[curAbs],curLanded=false;
+ if(curRowL){var ff0=curRowL.slots[0].f;curLanded=(scrollPos-extStart(curAbs))>=ff0.start+ff0.fall}
  Object.keys(scrollRows).forEach(function(kk){
   var k2=+kk,r=scrollRows[k2],local=scrollPos-extStart(k2);
   r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):"";
-  var depth=k2<curAbs?curAbs-k2:-1;   // counted from the sentence now falling, as in applyDim
+  var depth=k2<curAbs?curAbs-k2-(curLanded?0:1):-1;   // dimming shifts only after the current sentence's first flap has landed   // counted from the sentence now falling, as in applyDim
   r.slots.forEach(function(s){
    var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);
    s.flap.style.transform="rotateX("+scrollAngle(u,f)+"deg)";
    s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);
    s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
    if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);
-   s.veil.style.opacity=depth<0?0:depth===1?aDim*.85:aDim;
+   s.veil.style.opacity=depth<=0?0:depth===1?aDim*.85:aDim;
   });
  });
  if(mod(curAbs)!==curIdx){curIdx=mod(curAbs);markPlaying()}
