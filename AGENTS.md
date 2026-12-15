@@ -109,7 +109,7 @@ Rules: it must be **valid JSON inside `var SETS=...;`** (double quotes, no trail
 
 - Data lives in `SETS` (array of sentences). The editor mutates it directly. Everything on screen is rebuilt from it.
 - `layout()` computes sizes and the scale `k`, then calls `applySizes()` and `buildRings()`. `cycle(from, all)` plays the animation. `renderEditor()` rebuilds the editor UI. `refreshRows()` re-applies live edits to rows already on the board.
-- Scroll mode (`setScrollMode`, **Scroll** button) replaces `cycle()` with progress-driven posing: sentence spans reuse flap start/fall/jiggle/hold timings, wheel/touch over the stage scrubs forwards/backwards with wrap-around, and after 5s idle (or leaving the stage) progress auto-advances again. While it is on, `cycle()` defers to `poseScroll()`. Rows are a stateless window (cur−4…cur+2) built/disposed by progress, so disappeared sentences return when scrolled back to.
+- Scroll mode (`setScrollMode`, **Scroll** button) replaces `cycle()` with progress-driven posing: sentence spans reuse flap start/fall timings (no hold or jiggle dead travel while scrubbing; `scrollPos` follows `scrollTarget` directly, no lerp), wheel/touch over the stage scrubs forwards/backwards with wrap-around, and after 5s idle (or leaving the stage) progress auto-advances again. While it is on, `cycle()` defers to `poseScroll()`. Rows are a stateless window (cur−4…cur+2) built/disposed by progress, so disappeared sentences return when scrolled back to.
 - Rendering is **CSS 3D** (flaps, rod) plus **two canvases** (rings and end balls). Read "Rules that keep it working" before touching either.
 
 ### Data model

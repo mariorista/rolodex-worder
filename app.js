@@ -632,15 +632,11 @@ async function cycle(from,all){
 /* ---------- scroll mode: progress-driven playback (wheel/touch scrub, 5s idle resumes auto-advance) ---------- */
 function recomputeScroll(){
  scrollStarts=[];scrollTotal=0;
- SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f){m=Math.max(m,f.start+f.fall+f.jiggle)});scrollTotal+=m+s.hold});
+ SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f){m=Math.max(m,f.start+f.fall)});scrollTotal+=m});   // no hold dead travel while scrubbing
  if(scrollTotal>0){scrollPos=((scrollPos%scrollTotal)+scrollTotal)%scrollTotal;scrollTarget=scrollPos}
 }
 function scrollAngle(u,f){
- var rest=ringsOn?186:180,tot=f.fall+f.jiggle;
- if(tot<=0||f.jiggle<=0)return rest*(1-u);
- var p=f.fall/tot,r=1-p,offs=[0,p,p+.3*r,p+.6*r,p+.8*r,1],angs=[rest,0,12,0,3,0],i;
- for(i=1;i<offs.length;i++)if(u<=offs[i]){var t=(u-offs[i-1])/Math.max(1e-6,offs[i]-offs[i-1]);return angs[i-1]+(angs[i]-angs[i-1])*t}
- return 0;
+ return (ringsOn?186:180)*(1-u);   // straight rest->0 while scrubbing: no bounce dead travel
 }
 function poseScroll(force){
  if(!scrollTotal||!SETS.length)return;
@@ -664,10 +660,10 @@ function poseScroll(force){
   r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):"";
   var depth=k2<curAbs?curAbs-1-k2:-1;
   r.slots.forEach(function(s){
-   var f=s.f,tot=f.fall+f.jiggle,p=tot>0?f.fall/tot:1,u=tot>0?Math.min(1,Math.max(0,(local-f.start)/tot)):1;
+   var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);
    s.flap.style.transform="rotateX("+scrollAngle(u,f)+"deg)";
-   s.shade.style.opacity=u<p?(0.75*(1-u/p)).toFixed(3):0;
-   s.front.style.opacity=u<p*.55?0:u<p?((u-p*.55)/(p*.45)).toFixed(3):1;
+   s.shade.style.opacity=(0.75*(1-u)).toFixed(3);
+   s.front.style.opacity=u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
    if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);
    s.veil.style.opacity=depth<0?0:depth===0?0:depth===1?aDim*.85:aDim;
   });
@@ -677,8 +673,8 @@ function poseScroll(force){
 function scrollLoop(ts){
  if(!scrollMode)return;
  var dt=Math.min(100,ts-(scrollLastT||ts));scrollLastT=ts;
- if(!paused&&ts-scrollIdleT>5000){scrollTarget+=dt/speed;scrollPos=scrollTarget}
- else{scrollPos+=(scrollTarget-scrollPos)*.45;if(Math.abs(scrollTarget-scrollPos)<.5)scrollPos=scrollTarget}
+ if(!paused&&ts-scrollIdleT>5000)scrollTarget+=dt/speed;
+ scrollPos=scrollTarget;   // direct: pose follows scroll input on the very next frame, no lag
  poseScroll();
  scrollRaf=requestAnimationFrame(scrollLoop);
 }
