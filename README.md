@@ -48,7 +48,7 @@ A flap shows text (optionally underlined or struck through as a whole flap), ico
 | **Slow motion** | Plays 3 times slower, to inspect the movement |
 | **Pause / Resume** | Freezes and resumes the animation |
 | **Loop sentences** | Keeps going round the sentences forever instead of stopping on the last one |
-| **Scroll** | Scroll mode: wheel or finger over the animation scrubs forwards/backwards immediately, with no hold or bounce dead travel (finite timeline with exactly your sentences: auto-play stops on the last sentence, and scrolling forward again at the end restarts from the beginning; scrolling over the animation engages this automatically, click again for pure auto-play); waits 5 seconds, then resumes auto-play from there. Outside the animation, scrolling stays normal |
+| **Scroll** | Scroll mode: wheel or finger over the animation scrubs forwards/backwards immediately, with no hold or bounce dead travel (finite timeline with exactly your sentences: auto-play stops on the last sentence, and scrolling forward at the end restarts from the beginning, and scrolling backward at the beginning wraps to the end and rewinds from there; scrolling over the animation engages this automatically, click again for pure auto-play); waits 5 seconds, then resumes auto-play from there. Outside the animation, scrolling stays normal |
 | **Scroll → Flaps slider** | Gear ratio for scroll mode: animation milliseconds per scrolled pixel (0.5×–12×, default 10×) |
 | **Full fall visible** | Falling flaps stay fully opaque (no front fade-in or shade darkening) in both modes (on by default) |
 | **Axis: With rings / Classic** | Switches between the ring rod and the plain thin rod |

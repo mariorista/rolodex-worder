@@ -680,8 +680,7 @@ function scrollLoop(ts){
 function applyScrollDelta(d){
  if(scrollTotal<=0)return;
  scrollTarget+=d;
- if(scrollTarget>=scrollTotal){scrollTarget%=scrollTotal;scrollPos=scrollTarget}   // scrolling forward at the end restarts from the beginning, keeping the excess
- else if(scrollTarget<0)scrollTarget=0;
+ if(scrollTarget>=scrollTotal||scrollTarget<0){scrollTarget=((scrollTarget%scrollTotal)+scrollTotal)%scrollTotal;scrollPos=scrollTarget}   // past either end wraps, keeping the excess (forward: restart at beginning; backward: rewind from the end)
  scrollIdleT=performance.now();
 }
 function setScrollMode(on){
