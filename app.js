@@ -632,25 +632,24 @@ async function cycle(from,all){
 function recomputeScroll(){
  scrollStarts=[];scrollTotal=0;
  SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f){m=Math.max(m,f.start+f.fall)});scrollTotal+=m});   // no hold dead travel while scrubbing
- if(scrollTotal>0){scrollPos=((scrollPos%scrollTotal)+scrollTotal)%scrollTotal;scrollTarget=scrollPos}
+ if(scrollTotal>0){scrollPos=Math.max(0,Math.min(scrollTotal,scrollPos));scrollTarget=scrollPos}
 }
 function scrollAngle(u,f){
  return (ringsOn?186:180)*(1-u);   // straight rest->0 while scrubbing: no bounce dead travel
 }
 function poseScroll(force){
  if(!scrollTotal||!SETS.length)return;
- var N=SETS.length,q=Math.floor(scrollPos/scrollTotal),frac=scrollPos-q*scrollTotal,ci=0;
+ var N=SETS.length,frac=Math.min(scrollTotal,Math.max(0,scrollPos)),ci=0;
  while(ci<N-1&&frac>=scrollStarts[ci+1])ci++;
- var curAbs=q*N+ci,spanCi=(ci+1<N?scrollStarts[ci+1]:scrollTotal)-scrollStarts[ci],frac01=Math.min(1,Math.max(0,(frac-scrollStarts[ci])/Math.max(1,spanCi)));
- function mod(k){return ((k%N)+N)%N}
- function extStart(k){return Math.floor(k/N)*scrollTotal+scrollStarts[mod(k)]}
+ var curAbs=ci,spanCi=(ci+1<N?scrollStarts[ci+1]:scrollTotal)-scrollStarts[ci],frac01=Math.min(1,Math.max(0,(frac-scrollStarts[ci])/Math.max(1,spanCi)));
+ function extStart(k){return scrollStarts[k]}
  var want=[],k;
- for(k=curAbs-4;k<=curAbs+2;k++)want.push(k);
- var sig=want.map(function(k){return k+":"+SETS[mod(k)].flaps.length}).join(",");
+ for(k=Math.max(0,curAbs-4);k<=Math.min(N-1,curAbs+2);k++)want.push(k);
+ var sig=want.map(function(k){return k+":"+SETS[k].flaps.length}).join(",");
  if(force||sig!==scrollWinSig){
   scrollWinSig=sig;
-  Object.keys(scrollRows).forEach(function(kk){var k2=+kk;if(want.indexOf(k2)<0||scrollRows[k2].slots.length!==SETS[mod(k2)].flaps.length){var r=scrollRows[k2];r.el.remove();rows=rows.filter(function(x){return x!==r});delete scrollRows[k2]}});
-  want.forEach(function(k2){if(!scrollRows[k2]){scrollRows[k2]=buildRow(mod(k2));scrollRows[k2].slots.forEach(function(s){s.veil.style.transition="none"})}});
+  Object.keys(scrollRows).forEach(function(kk){var k2=+kk;if(want.indexOf(k2)<0||scrollRows[k2].slots.length!==SETS[k2].flaps.length){var r=scrollRows[k2];r.el.remove();rows=rows.filter(function(x){return x!==r});delete scrollRows[k2]}});
+  want.forEach(function(k2){if(!scrollRows[k2]){scrollRows[k2]=buildRow(k2);scrollRows[k2].slots.forEach(function(s){s.veil.style.transition="none"})}});
   [curAbs-4,curAbs-3,curAbs-2,curAbs-1,curAbs+2,curAbs+1,curAbs].forEach(function(k2){if(scrollRows[k2])board.insertBefore(scrollRows[k2].el,rod)});
  }
  var aDim=dimAmt/100*.8,curRowL=scrollRows[curAbs],curLanded=false;
@@ -668,15 +667,22 @@ function poseScroll(force){
    s.veil.style.opacity=depth<=0?0:depth===1?aDim*.85:aDim;
   });
  });
- if(mod(curAbs)!==curIdx){curIdx=mod(curAbs);markPlaying()}
+ if(curAbs!==curIdx){curIdx=curAbs;markPlaying()}
 }
 function scrollLoop(ts){
  if(!scrollMode||offPaused){scrollRaf=0;return}
  var dt=Math.min(100,ts-(scrollLastT||ts));scrollLastT=ts;
- if(!paused&&ts-scrollIdleT>5000)scrollTarget+=dt/speed;
+ if(!paused&&ts-scrollIdleT>5000)scrollTarget=Math.min(scrollTotal,scrollTarget+dt/speed);   // auto-advance stops on the last sentence
  scrollPos=scrollTarget;   // direct: pose follows scroll input on the very next frame, no lag
  poseScroll();
  scrollRaf=requestAnimationFrame(scrollLoop);
+}
+function applyScrollDelta(d){
+ if(scrollTotal<=0)return;
+ scrollTarget+=d;
+ if(scrollTarget>=scrollTotal){scrollTarget%=scrollTotal;scrollPos=scrollTarget}   // scrolling forward at the end restarts from the beginning, keeping the excess
+ else if(scrollTarget<0)scrollTarget=0;
+ scrollIdleT=performance.now();
 }
 function setScrollMode(on){
  scrollMode=on;if(modeBtn)modeBtn.classList.toggle("add",on);zoneEl.classList.toggle("scrolling",on);
@@ -1289,15 +1295,15 @@ var ffIn=document.getElementById("fullFall");
 if(ffIn)ffIn.onchange=function(){fullFall=this.checked;poseScroll(true)};
 zoneEl.addEventListener("wheel",function(e){
  if(!scrollMode)setScrollMode(true);   // scrolling over the animation always engages scroll mode
- scrollTarget+=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*scrollScale;
- scrollIdleT=performance.now();e.preventDefault();
+ applyScrollDelta(e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*scrollScale);
+ e.preventDefault();
 },{passive:false});
 zoneEl.addEventListener("mouseleave",function(){scrollIdleT=performance.now()});
 var touchLastY=0;
 zoneEl.addEventListener("touchstart",function(e){touchLastY=e.touches[0].clientY;scrollIdleT=performance.now()},{passive:true});
 zoneEl.addEventListener("touchmove",function(e){
  if(!scrollMode)setScrollMode(true);   // a finger swipe over the animation engages scroll mode too
- var y=e.touches[0].clientY;scrollTarget+=(touchLastY-y)*scrollScale;touchLastY=y;scrollIdleT=performance.now();e.preventDefault();
+ var y=e.touches[0].clientY;applyScrollDelta((touchLastY-y)*scrollScale);touchLastY=y;e.preventDefault();
 },{passive:false});
 document.getElementById("loop").onchange=function(){loopOn=this.checked};
 function setAxis(on){
