@@ -33,7 +33,7 @@ var STAGGER=450;// ms between flaps when new flaps are created by writing more w
 var ASSETS={};  // images you added in the editor, by name ("Copy settings" gives you this line too). Used in a flap as [img:name]
 /* ======================================================== */
 
-var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=10,fullFall=true;
+var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=10,fullFall=true,offPaused=false;
 var HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)
 var RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.
 var RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px
@@ -671,7 +671,7 @@ function poseScroll(force){
  if(mod(curAbs)!==curIdx){curIdx=mod(curAbs);markPlaying()}
 }
 function scrollLoop(ts){
- if(!scrollMode)return;
+ if(!scrollMode||offPaused){scrollRaf=0;return}
  var dt=Math.min(100,ts-(scrollLastT||ts));scrollLastT=ts;
  if(!paused&&ts-scrollIdleT>5000)scrollTarget+=dt/speed;
  scrollPos=scrollTarget;   // direct: pose follows scroll input on the very next frame, no lag
@@ -1275,6 +1275,12 @@ function copyConfig(b){
 
 /* ---------- page controls ---------- */
 pauseBtn.onclick=function(){setPaused(!paused)};
+// pause while the stage is off screen (embedded pages); never overrides a manual pause
+function setOffscreen(off){
+ if(off){if(!paused){offPaused=true;setPaused(true)}}
+ else if(offPaused){offPaused=false;setPaused(false);if(scrollMode&&!scrollRaf){scrollLastT=0;scrollRaf=requestAnimationFrame(scrollLoop)}}
+}
+if("IntersectionObserver" in window)new IntersectionObserver(function(es){es.forEach(function(en){setOffscreen(!en.isIntersecting)})},{threshold:0}).observe(stage);
 var modeBtn=document.getElementById("modeScroll");
 if(modeBtn)modeBtn.onclick=function(){setScrollMode(!scrollMode)};
 var gearIn=document.getElementById("scrollGear"),gearOut=document.getElementById("scrollGearV");

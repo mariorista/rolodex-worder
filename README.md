@@ -196,6 +196,7 @@ Nothing is stored between visits. To keep your sentences:
 - The fall is a **Web Animations** keyframe animation with a bounce.
 - Each sentence scales to fit the screen on its own, so one long sentence never shrinks the others. The rod, rings and end balls scale with the flaps and stay thinner than half the smallest flap height.
 - Icons are small built-in SVG drawings. Images are ordinary `<img>` elements. Both are measured before drawing, so the flap-fitting logic treats them like text.
+- Playback pauses automatically while the animation is off screen, and resumes when it returns (a manual pause is never overridden).
 
 ## Known limits
 
