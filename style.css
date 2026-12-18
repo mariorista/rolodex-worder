@@ -39,9 +39,27 @@ background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#f
 .back{background:color-mix(in srgb,var(--c) 78%,#fff);transform:rotateX(180deg)}
 .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
 .veil{position:absolute;inset:0;background:#8e8e94;opacity:0;pointer-events:none;transition:opacity .8s ease}
+/* predefined colour set: swatches and the set editor */
+.swset{display:flex;flex-wrap:wrap;gap:4px}
+.swatch{width:26px;height:26px;padding:0;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+.swatch.sel{outline:2px solid var(--ink);outline-offset:1px}
+.colset{display:flex;flex-direction:column;gap:.4rem;margin-top:.2rem}
+.colrow{display:flex;gap:.4rem;align-items:center}
+.colrow input[type=text]{flex:1;min-width:0;font:14px "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.35rem .5rem}
+.colrow input[type=color]{flex:none;width:44px;height:32px;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--bg)}
+.scopeboxes{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}
 .tilt{display:flex;align-items:center;gap:.8rem;color:var(--ink);font:600 13px "Helvetica Neue",Arial,sans-serif}
 .tilt input{width:min(240px,50vw);accent-color:var(--btn)}
 .tilt output{min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}
+/* paragraph dots: one dot per paragraph, beside the board, current paragraph lit */
+.paradots{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;z-index:30}
+.paradots::before{content:"";position:absolute;top:4px;bottom:4px;left:50%;width:1px;background:var(--line)}
+.paradots.left{left:-54px}
+.paradots.right{right:-54px}
+.paradots span{position:relative;width:9px;height:9px;border-radius:50%;background:var(--muted);opacity:.45;cursor:pointer}
+.paradots span:hover{opacity:1}
+.paradots span.past{opacity:.8}
+.paradots span.cur{background:var(--ink);opacity:1}
 /* editor */
 .cfg{width:min(900px,calc(100% - 28px));display:flex;flex-direction:column;gap:.6rem;padding-bottom:3rem;color:var(--ink)}
 .editor{display:flex;flex-direction:column;gap:.6rem}
@@ -74,6 +92,14 @@ background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#f
 .sbtn{font:600 13px "Helvetica Neue",Arial,sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:.35rem .6rem;cursor:pointer}
 .sbtn:hover:not(:disabled){border-color:var(--ink)}.sbtn:disabled{opacity:.35;cursor:default}
 .sbtn.add{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.sbtn.exportbtn{background:#fff;color:#1c1c20;border-color:rgba(28,28,32,.45)}
+.sbtn.exportbtn:hover:not(:disabled){border-color:#1c1c20}
+.exportmenu{position:relative;margin-left:auto}
+.exportpop{position:absolute;right:0;top:calc(100% + 4px);z-index:60;min-width:250px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:.4rem;box-shadow:0 8px 24px rgba(0,0,0,.25);display:flex;flex-direction:column;gap:.2rem}
+.exportpop[hidden]{display:none}
+.exportpop button{font:600 13px "Helvetica Neue",Arial,sans-serif;text-align:left;background:transparent;color:var(--ink);border:0;border-radius:7px;padding:.5rem .6rem;cursor:pointer}
+.exportpop button:hover{background:var(--bg)}
+.exportpop small{display:block;font:400 12px "Helvetica Neue",Arial,sans-serif;color:var(--muted);margin-top:.15rem}
 .setbody{padding:0 .8rem .9rem;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:.8rem}
 .bar{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.8rem}
 .fcard{border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;display:flex;flex-direction:column;gap:.6rem}

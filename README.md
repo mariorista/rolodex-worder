@@ -181,6 +181,14 @@ Numbers outside the allowed range are limited to it. Anything it cannot understa
 
 You can also paste the code made by **Copy settings**. "Replace all sentences" then restores your sentences, your default settings and your uploaded images exactly.
 
+## Export a standalone player
+
+The white **Export Rolodex ▾** button at the bottom right of the editor is a dropdown with two choices, both with your current sentences and settings baked in and **no settings UI** — just the Rolodex rolling, keeping the full playback behaviour: auto-play, wheel/touch scrubbing over the animation (with the baked gear ratio), idle resume, wrap-around at both ends, automatic pausing while off screen, and the paragraph dots beside the board if they are showing (their side is baked in too). **One file** downloads a single self-contained `rolodex.html`. **Multiple files** downloads a single `rolodex.zip` containing `rolodex.html` plus separate `rolodex.css`, `rolodex.js` (the `RolodexPlayer` factory) and `rolodex-config.js` (the baked-in sentences/settings as `window.RolodexConfig`) — unzip it into one folder, open the HTML, and edit each file separately as you like.
+
+The file also exposes `window.RolodexPlayer(container, config)` — the same factory the page itself uses — so you can run several independent Rolodexes on one page: create a container element per instance and call `RolodexPlayer` on each with its own `{sets, assets, defaults, dim, scrollScale, fullFall, tilt, eye, loop, rings}` config. Instances pause independently off screen; lay them out non-overlapping so scroll capture stays unambiguous.
+
+Exporting also works from `file://`: the exporter fetches fresh copies of its own `app.js`/`style.css` when served over http/preview, and otherwise falls back to a built-in snapshot of the player core and styles embedded in `app.js`. The downloaded `rolodex.html` works standalone, including from `file://`.
+
 ## Save your work (make it permanent)
 
 Nothing is stored between visits. To keep your sentences:
