@@ -48,7 +48,7 @@ A flap shows text (optionally underlined or struck through as a whole flap), ico
 | **Slow motion** | Plays 3 times slower, to inspect the movement |
 | **Pause / Resume** | Freezes and resumes the animation |
 | **Loop sentences** | Keeps going round the sentences forever instead of stopping on the last one |
-| **Scroll** | Scroll mode: wheel or finger over the animation scrubs forwards/backwards immediately, with no hold or bounce dead travel (finite timeline with exactly your sentences: auto-play stops on the last sentence, and scrolling forward at the end restarts from the beginning, and scrolling backward at the beginning wraps to the end and rewinds from there; scrolling over the animation engages this automatically, click again for pure auto-play); waits 5 seconds, then resumes auto-play from there. Outside the animation, scrolling stays normal |
+| **Scroll** | Permission checkbox for manual scrolling (on by default). While on, wheel or finger over the animation scrubs forwards/backwards immediately (no hold or bounce dead travel in the finite timeline: auto-play stops on the last sentence, scrolling forward at the end restarts from the beginning, scrolling backward at the beginning wraps to the end and rewinds from there). Left alone for 5 seconds after scrolling, the current sentence finishes and the normal roll resumes from the next sentence with its full timings. While off, manual scrolling is never applied and the page scrolls normally over the animation |
 | **Scroll → Flaps slider** | Gear ratio for scroll mode: animation milliseconds per scrolled pixel (0.5×–12×, default 10×) |
 | **Full fall visible** | Falling flaps stay fully opaque (no front fade-in or shade darkening) in both modes (on by default) |
 | **Axis: With rings / Classic** | Switches between the ring rod and the plain thin rod |
@@ -109,6 +109,22 @@ Default-only:
 ### Flap size and text size are separate
 
 A flap has its own width and height. Changing the text size never resizes the flap. Changing the flap size never enlarges the text. If the text no longer fits inside the flap, it is **shrunk to fit**, never cut off. `fw` and `fh` set to 0 in the Default settings mean "fit the flap to its content when the flap is created" (a picture's flap takes the picture's shape once it has loaded).
+
+## Styling individual words
+
+Words inside a flap can carry their own style without changing the flap's overall style, using square‑bracket tags around the word or phrase:
+
+```
+"[b]important[/b] and [color:#38bdf8][u]this[/u][/color] stays"
+"[size:150%]big[/size] [font:Georgia]serif[/font] [s]old[/s]"
+```
+
+- `[b]` bold (weight 900), `[i]` italic, `[u]` underline, `[s]` strikethrough
+- `[color:#rrggbb]` text colour (a CSS colour name such as `red` also works)
+- `[size:150%]` size as a percentage of the flap's text size (clamped to 50–300%; still shrunk to fit the flap)
+- `[font:Georgia]` font family (single names work best; put the phrase in quotes as usual)
+
+Tags can nest (`[color:red][u]word[/u][/color]`) and unclosed tags close automatically at the end of the flap. `\[` and `\]` produce literal brackets. In the editor, select text in the Sentence box and use the **Style selection** controls (B / I / U / S, colour, size, font) to wrap it for you. Icons and images can sit inside a styled run and take its colour/size.
 
 ## Icons and images
 
@@ -185,7 +201,7 @@ You can also paste the code made by **Copy settings**. "Replace all sentences" t
 
 The white **Export Rolodex ▾** button at the bottom right of the editor is a dropdown with two choices, both with your current sentences and settings baked in and **no settings UI** — just the Rolodex rolling, keeping the full playback behaviour: auto-play, wheel/touch scrubbing over the animation (with the baked gear ratio), idle resume, wrap-around at both ends, automatic pausing while off screen, and the paragraph dots beside the board if they are showing (their side is baked in too). **One file** downloads a single self-contained `rolodex.html`. **Multiple files** downloads a single `rolodex.zip` containing `rolodex.html` plus separate `rolodex.css`, `rolodex.js` (the `RolodexPlayer` factory) and `rolodex-config.js` (the baked-in sentences/settings as `window.RolodexConfig`) — unzip it into one folder, open the HTML, and edit each file separately as you like.
 
-The file also exposes `window.RolodexPlayer(container, config)` — the same factory the page itself uses — so you can run several independent Rolodexes on one page: create a container element per instance and call `RolodexPlayer` on each with its own `{sets, assets, defaults, dim, scrollScale, fullFall, tilt, eye, loop, rings}` config. Instances pause independently off screen; lay them out non-overlapping so scroll capture stays unambiguous.
+The file also exposes `window.RolodexPlayer(container, config)` — the same factory the page itself uses — so you can run several independent Rolodexes on one page: create a container element per instance and call `RolodexPlayer` on each with its own `{sets, assets, defaults, dim, scrollScale, scrollAllowed, fullFall, tilt, eye, loop, rings}` config. Instances pause independently off screen; lay them out non-overlapping so scroll capture stays unambiguous.
 
 Exporting also works from `file://`: the exporter fetches fresh copies of its own `app.js`/`style.css` when served over http/preview, and otherwise falls back to a built-in snapshot of the player core and styles embedded in `app.js`. The downloaded `rolodex.html` works standalone, including from `file://`.
 
