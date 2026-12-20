@@ -29,16 +29,23 @@ Works in current versions of Chrome, Edge, Firefox and Safari. It uses CSS 3D tr
 - Show any number of **sentences**, each with any number of **flaps**.
 - Style every flap on its own: **font, weight, italic, underline, strikethrough, text colour, flap colour, text size, flap width and height**.
 - Put **icons and images** on flaps, alone or next to words.
+- Style **individual words** inside a flap — bold, italic, underline, strikethrough, colour, size and font — without changing the whole flap (see below).
 - Control the timing of every flap: **when it falls, how long it falls, how long it bounces**.
 - Control each sentence: **gap between flaps** and **how long it stays on view** before the next one falls over it.
 - Show the flaps hanging from a **rod with rings** (real 3D wire loops and a ball at each end) or a **classic plain rod**.
 - **Tilt the whole rod** from -45° to +45° to see it from an angle.
 - **Dim the earlier sentences** so the newest one stands out.
+- Jump between **paragraphs** with the dots beside the board — clicking a dot rolls through the sentences in between.
+- Assign every sentence to a **paragraph**, and move a sentence to any **number** in the list.
+- **Paste one sentence's JSON** straight back in: insert it after any sentence or replace that sentence.
+- **Pause for real** while you edit: changes show as a still, already-fallen preview and nothing plays until you press play.
+- Use a **predefined colour set** for random and imported looks, applied per flap, per sentence or per paragraph.
+- **Scroll by hand** with wheel or finger (when allowed), then let go: after 5 seconds the normal roll resumes by itself.
 - **Randomize** the look of a flap or a whole sentence, or reset it to your defaults.
 - **Import** many sentences at once from plain text.
 - **Copy your settings** as code, so nothing you built is lost.
 
-A flap shows text (optionally underlined or struck through as a whole flap), icons and images. There are no maths formulas, and no underline/strikethrough of just part of a flap's text.
+A flap shows text (optionally underlined or struck through as a whole flap, with individual words styled separately — see Styling individual words), icons and images. There are no maths formulas or super/subscripts.
 
 ## The page controls
 
@@ -46,14 +53,16 @@ A flap shows text (optionally underlined or struck through as a whole flap), ico
 |---|---|
 | **Replay all** | Starts again from the first sentence and plays through all of them |
 | **Slow motion** | Plays 3 times slower, to inspect the movement |
-| **Pause / Resume** | Freezes and resumes the animation |
+| **Pause / Resume** | Freezes the animation and keeps it frozen while you edit. Edits made while paused show the edited sentence already fallen and still on the board; nothing plays again until you press Resume (which then plays what you edited), a sentence's **▶ Play**, or **Replay all** |
 | **Loop sentences** | Keeps going round the sentences forever instead of stopping on the last one |
 | **Scroll** | Permission checkbox for manual scrolling (on by default). While on, wheel or finger over the animation scrubs forwards/backwards immediately (no hold or bounce dead travel in the finite timeline: auto-play stops on the last sentence, scrolling forward at the end restarts from the beginning, scrolling backward at the beginning wraps to the end and rewinds from there). Left alone for 5 seconds after scrolling, the current sentence finishes and the normal roll resumes from the next sentence with its full timings. While off, manual scrolling is never applied and the page scrolls normally over the animation |
-| **Scroll → Flaps slider** | Gear ratio for scroll mode: animation milliseconds per scrolled pixel (0.5×–12×, default 10×) |
+| **Scroll → Flaps slider** | Gear ratio for manual scrolling: multiplies wheel/touch deltas (0.5×–12×, default 10×) |
 | **Full fall visible** | Falling flaps stay fully opaque (no front fade-in or shade darkening) in both modes (on by default) |
 | **Axis: With rings / Classic** | Switches between the ring rod and the plain thin rod |
 | **Axis angle** | Tilts the rod, -45° to +45°. Negative brings the right end toward you |
 | **Dim earlier sentences** | 0 to 100%. How much the older fallen sentences fade |
+| **Paragraph dots** | Show or hide the dots beside the board (one per paragraph; the current one is lit, earlier ones brighter). Clicking a dot rolls to that paragraph |
+| **Dots Left / Right** | Which side of the board the paragraph dots sit on |
 
 Playback rule: three sentences always wait standing behind each other above the rod. The last three that fell stay on view (the newest in front, the two before it dimmed). Anything older fades away.
 
@@ -61,12 +70,16 @@ Playback rule: three sentences always wait standing behind each other above the 
 
 Click a sentence to open it.
 
-- **Sentence box**: type the sentence. Words in `"quotes"` become one flap. Words without quotes get a flap each. Write `/"` for a quote mark inside a flap. Splitting one flap shares its original width between the pieces in proportion to their text; joining flaps adds their widths; editing a flap's text re-fits its width unless you set the width by hand.
-- **Flap chips**: click a flap to open its settings (icon and image, font, colours, size, timing...).
-- **Play**, **up/down arrows** (reorder), **+** (insert a blank sentence straight after this one, then move it with the arrows), **Copy** (duplicate), **Remove**.
+- **Sentence box**: type the sentence. Words in `"quotes"` become one flap. Words without quotes get a flap each. Write `/"` for a quote mark inside a flap. Splitting one flap shares its original width between the pieces in proportion to their text; joining flaps adds their widths; editing a flap's text re-fits its width unless you set the width by hand. The **Style selection** controls above the box wrap selected words in word-style tags (see below).
+- **Flap chips**: click a flap to open its settings (icon and image, font, colours, size, timing...). Text size and flap size couple softly at the fit limit — see the settings reference below.
+- **Play**, **up/down arrows** (reorder), **+** (duplicate this sentence after this one), **Copy** (this sentence as JSON), **Paste** (paste one sentence's JSON here), **Remove**.
+- **Paste** opens a box under the sentence: paste the `{...}` code from a sentence's **Copy** (one sentence only; lists and whole configurations go in **Import sentences...**), then **Insert after this sentence** or **Replace this sentence** (needs a second click). The box also has a paragraph chooser for the pasted sentence: join the paragraph above (default), join the paragraph below, start a new paragraph here, or use the paragraph from the pasted JSON.
+- **Sentence number** (the circle at the left): click it, type another number within the list, and press Enter. The sentence is taken out and becomes that numbered position in the order.
+- **Paragraph chooser** in the open sentence shows "Paragraph N of M" and lets you join the paragraph above or below, or start a new paragraph at this sentence (the sentence and the rest of its paragraph become the new paragraph). A small ¶ badge in each sentence header shows its paragraph. Paragraphs are always blocks of consecutive sentences, numbered 1, 2, 3… in the order they appear.
 - **Random** and **Default** menus, on both sentences and flaps: pick which settings to randomize or reset.
 - **+ Add sentence**, **Import sentences...**, **Copy settings** at the bottom.
 - **Default settings** panel: the values used for everything you have not set by hand.
+- **Colour set** (in the Default settings panel): predefined flap colours used by Random and by import's random look, applied per flap, per sentence, or per paragraph. When the set is not empty, swatches appear on the flap colour picker.
 
 ### "Set by hand" (the ● marker)
 
@@ -79,7 +92,7 @@ Per flap:
 | Setting | Meaning | Unit | Default | Editor range |
 |---|---|---|---|---|
 | `text` | The words on the flap, including any `[icon:name]` / `[img:…]` tokens (see Icons and images) | text | | |
-| `size` | Text size. This is the maximum: text only shrinks if it does not fit the flap | px | 44 | 12-140 |
+| `size` | Text size. At render it only shrinks if it does not fit the flap; in the editor it couples with flap size at the fit limit (see below) | px | 44 | 12-140 |
 | `font` | Font stack. Built in: Sans, Serif, Mono, Impact, Trebuchet, Verdana, Times | CSS font-family | Sans (Helvetica) | |
 | `weight` | Boldness | 300 400 500 700 900 | 700 | |
 | `italic` | Slanted text | true/false | false | |
@@ -87,8 +100,8 @@ Per flap:
 | `strike` | Struck-through text (whole flap) | true/false | false | |
 | `color` | Text colour | `#rrggbb` | `#f6f3ec` | |
 | `card` | Flap colour | `#rrggbb` | `#1c1c20` | |
-| `fw` | Flap width. Independent of text size | px | 0 = fit to the content when created | 20-1600 |
-| `fh` | Flap height. Independent of text size | px | 0 = fit to the content when created | 20-600 |
+| `fw` | Flap width (see the coupling note below) | px | 0 = fit to the content when created | 20-1600 |
+| `fh` | Flap height (see the coupling note below) | px | 0 = fit to the content when created | 20-600 |
 | `start` | Delay before this flap falls, counted from when its sentence starts | ms | 0 (then 450 more per flap) | 0-8000 |
 | `fall` | How long the swing down takes | ms | 1500 | 200-5000 |
 | `jiggle` | How long the bounce after landing lasts. 0 = no bounce | ms | 700 | 0-3000 |
@@ -106,9 +119,9 @@ Default-only:
 |---|---|---|---|
 | `stagger` | Extra delay between flaps when new flaps are created by writing more words | ms | 450 |
 
-### Flap size and text size are separate
+### Flap size and text size: independent until they meet
 
-A flap has its own width and height. Changing the text size never resizes the flap. Changing the flap size never enlarges the text. If the text no longer fits inside the flap, it is **shrunk to fit**, never cut off. `fw` and `fh` set to 0 in the Default settings mean "fit the flap to its content when the flap is created" (a picture's flap takes the picture's shape once it has loaded).
+A flap has its own width and height, and its text its own size. While the text comfortably fits inside the flap, changing one never changes the other. In the flap editor controls they couple at the limit: raising the text size beyond what fits grows the flap dimension that is in the way (width or height), and shrinking the flap below what the text needs writes the text size down to fit. While the sentence stays open, the sizes you set yourself are remembered as the intended ones: those coupled adjustments are temporary, and growing the flap back (or bringing the text back down) restores toward the intended sizes as far as they fit. Closing or switching away from the sentence forgets them — whatever the boxes show at that point is what stays stored. Media-only flaps are exempt. At render time the text still never clips: it is **shrunk to fit** whenever board scaling, imports or the editor maxima leave it too big for its flap. `fw` and `fh` set to 0 in the Default settings mean "fit the flap to its content when the flap is created" (a picture's flap takes the picture's shape once it has loaded).
 
 ## Styling individual words
 
@@ -141,7 +154,7 @@ A flap can show icons and images as well as words. They are written inside the f
 
 You do not have to type this. Open a flap in the editor and use **Icon or image**: click an icon to add it, choose an image file from your computer, or paste an address.
 
-**Icons** (36 built in) use the colour of the flap's text. Names: `star`, `heart`, `bolt`, `moon`, `play`, `pause`, `check`, `cross`, `plus`, `minus`, `arrow-right`, `arrow-left`, `arrow-up`, `arrow-down`, `help`, `info`, `warning`, `sun`, `globe`, `smile`, `clock`, `home`, `mail`, `search`, `lock`, `user`, `bell`, `camera`, `bookmark`, `flag`, `eye`, `pin`, `chat`, `code`, `window`, `image`.
+**Icons** (38 built in) use the colour of the flap's text. Names: `star`, `heart`, `bolt`, `moon`, `play`, `pause`, `check`, `cross`, `plus`, `minus`, `arrow-right`, `arrow-left`, `arrow-up`, `arrow-down`, `help`, `info`, `warning`, `sun`, `globe`, `smile`, `laugh`, `sad`, `clock`, `home`, `mail`, `search`, `lock`, `user`, `bell`, `camera`, `bookmark`, `flag`, `eye`, `pin`, `chat`, `code`, `window`, `image`.
 
 **Images** can come from three places:
 
@@ -185,7 +198,8 @@ Rules:
 - Values with spaces need quotes: `font="Times New Roman"`.
 - Anything you leave out follows the Default settings. Anything you set is protected as set by hand.
 - Icons and images go inside the quotes: `"[icon:star]"`, `"[img:logo.png]"`. An unknown icon name is reported with its line number.
-- **Plain text mode** (choose it in the panel): each line is a sentence and each comma-separated part is a flap. Write `,,` to keep a comma inside a flap. Everything else is literal, including quotes, `|` and lines starting with `#` or `*` — do not escape anything yourself in this mode, the app handles quotes. `[icon:…]`/`[img:…]` written as text stays text here.
+- **Plain text mode** (choose it in the panel): each line is a sentence and each comma-separated part is a flap. Write `,,` to keep a comma inside a flap. Everything else is literal, including quotes, `|` and lines starting with `#` or `*` — do not escape anything yourself in this mode, the app handles quotes. `[icon:…]`/`[img:…]` written as text stays text here; word-style tags such as `[b]` still take effect.
+- **Paragraphs:** in text import a blank line starts a new paragraph. With **Add to the end**, imported text continues the paragraph of your last sentence and then follows its blank lines; imported JSON starts new paragraphs after your last one, keeping its own paragraph breaks. With **Replace all sentences**, imported paragraph breaks are kept. Paragraphs are renumbered 1, 2, 3… in order.
 
 Settings you can use: `size`, `font`, `weight`, `italic`, `underline`, `strike`, `color`, `card`, `fw`, `fh`, `fall`, `jiggle`, `start`, `stagger`, `hold`, `gap`.
 
@@ -199,7 +213,7 @@ You can also paste the code made by **Copy settings**. "Replace all sentences" t
 
 ## Export a standalone player
 
-The white **Export Rolodex ▾** button at the bottom right of the editor is a dropdown with two choices, both with your current sentences and settings baked in and **no settings UI** — just the Rolodex rolling, keeping the full playback behaviour: auto-play, wheel/touch scrubbing over the animation (with the baked gear ratio), idle resume, wrap-around at both ends, automatic pausing while off screen, and the paragraph dots beside the board if they are showing (their side is baked in too). **One file** downloads a single self-contained `rolodex.html`. **Multiple files** downloads a single `rolodex.zip` containing `rolodex.html` plus separate `rolodex.css`, `rolodex.js` (the `RolodexPlayer` factory) and `rolodex-config.js` (the baked-in sentences/settings as `window.RolodexConfig`) — unzip it into one folder, open the HTML, and edit each file separately as you like.
+The white **Export Rolodex ▾** button at the bottom right of the editor is a dropdown with two choices, both with your current sentences and settings baked in and **no settings UI** — just the Rolodex rolling, keeping the full playback behaviour: auto-play with the baked timings, wheel/touch scrubbing over the animation while scrolling is allowed (`scrollAllowed` in the config; there is no checkbox in the exported player), a seamless return to the normal roll after 5 seconds idle, wrap-around at both ends while scrubbing, automatic pausing while off screen, and the paragraph dots beside the board if they are showing (their side is baked in too). **One file** downloads a single self-contained `rolodex.html`. **Multiple files** downloads a single `rolodex.zip` containing `rolodex.html` plus separate `rolodex.css`, `rolodex.js` (the `RolodexPlayer` factory) and `rolodex-config.js` (the baked-in sentences/settings as `window.RolodexConfig`) — unzip it into one folder, open the HTML, and edit each file separately as you like.
 
 The file also exposes `window.RolodexPlayer(container, config)` — the same factory the page itself uses — so you can run several independent Rolodexes on one page: create a container element per instance and call `RolodexPlayer` on each with its own `{sets, assets, defaults, dim, scrollScale, scrollAllowed, fullFall, tilt, eye, loop, rings}` config. Instances pause independently off screen; lay them out non-overlapping so scroll capture stays unambiguous.
 
@@ -224,7 +238,7 @@ Nothing is stored between visits. To keep your sentences:
 
 ## Known limits
 
-- No part-flap text formatting, super/subscript or maths yet (whole-flap underline and strikethrough included).
+- No super/subscript or maths formatting.
 - Images from a web address or a file path only show where the page is allowed to load them. In an embedded or sandboxed host, use uploaded images.
 - Settings are not saved automatically (see above).
 - No video or GIF export.

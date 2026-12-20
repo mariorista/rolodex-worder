@@ -70,6 +70,9 @@ background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#f
 .set.open{border-color:var(--ink)}
 .sethead{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;padding:.65rem .8rem;cursor:pointer}
 .num{flex:none;width:1.7rem;height:1.7rem;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:700 13px "Helvetica Neue",Arial,sans-serif}
+input.num{width:2rem;padding:0;background:transparent;color:inherit;text-align:center;cursor:text}
+input.num:focus{outline:2px solid var(--ink);outline-offset:1px}
+.pnum{flex:none;font:600 11px "Helvetica Neue",Arial,sans-serif;color:var(--muted)}
 .set.playing .num{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chips{flex:1;display:flex;flex-wrap:wrap;gap:4px;min-width:10rem}
 .chip{padding:3px 9px;border-radius:5px;font-size:13px;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;box-shadow:inset 0 0 0 1px rgba(128,128,128,.25)}
