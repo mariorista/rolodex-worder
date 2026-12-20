@@ -209,7 +209,7 @@ Options in the panel: how each line becomes flaps (**a flap per word**, **the wh
 
 Numbers outside the allowed range are limited to it. Anything it cannot understand is skipped and reported with its line number, and the rest still imports.
 
-You can also paste the code made by **Copy settings**. "Replace all sentences" then restores your sentences, your default settings and your uploaded images exactly.
+You can also paste the code made by **Copy settings**. "Replace all sentences" then restores your sentences, your default settings, your predefined colour set and its assignment, and your uploaded images exactly.
 
 ## Export a standalone player
 
@@ -223,7 +223,7 @@ Exporting also works from `file://`: the exporter fetches fresh copies of its ow
 
 Nothing is stored between visits. To keep your sentences:
 
-1. Click **Copy settings**. You get `var SETS=...;` and `var START_DEFAULTS=...;`, plus `var ASSETS=...;` if you uploaded images.
+1. Click **Copy settings**. You get `var SETS=...;`, `var START_DEFAULTS=...;`, `var COLOURS=...;` and `var COLOUR_SCOPE=...;` (your predefined colour set and how it is assigned), plus `var ASSETS=...;` if you uploaded images. Colours applied to individual words (`[color:#ff0000]` in a sentence) are kept inside the sentence text in `SETS`.
 2. Open `app.js`. Near the top, replace the existing `var SETS=[ ... ];` block, the `var START_DEFAULTS={};` line and the `var ASSETS={};` line with the copied code.
 3. Reload the page.
 

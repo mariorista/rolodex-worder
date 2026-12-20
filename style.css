@@ -60,6 +60,10 @@ background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#f
 .paradots span:hover{opacity:1}
 .paradots span.past{opacity:.8}
 .paradots span.cur{background:var(--ink);opacity:1}
+/* icons and images inside flaps (player core: exports include everything above the editor marker) */
+.mx{display:inline-block;vertical-align:middle;flex:none;max-width:none}
+img.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
+.mo{display:inline-flex;align-items:center;justify-content:center;gap:.25em;line-height:0}
 /* editor */
 .cfg{width:min(900px,calc(100% - 28px));display:flex;flex-direction:column;gap:.6rem;padding-bottom:3rem;color:var(--ink)}
 .editor{display:flex;flex-direction:column;gap:.6rem}
@@ -119,11 +123,6 @@ input.num:focus{outline:2px solid var(--ink);outline-offset:1px}
 .numwrap{display:flex;align-items:center;gap:.5rem}
 .numwrap input[type=range]{flex:1;min-width:0;accent-color:var(--ink)}
 .numwrap input[type=number]{width:5.2em}
-
-/* icons and images inside flaps */
-.mx{display:inline-block;vertical-align:middle;flex:none;max-width:none}
-img.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
-.mo{display:inline-flex;align-items:center;justify-content:center;gap:.25em;line-height:0}
 .chip .mx{vertical-align:-.25em}
 .ipick{display:flex;flex-wrap:wrap;gap:4px}
 .ibtn{width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
