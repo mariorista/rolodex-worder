@@ -31,7 +31,7 @@ One sentence per line.
 
 ```
 # comment
-"***REMOVED***" "?" "it is a ***REMOVED***"
+"hello" "[icon:star]" "world"
 "Fast" "and" "simple" | hold=3000 gap=14
 * card=#14746f color=#ffffff font=serif italic
 "Lines under a star line share its settings"
@@ -67,7 +67,7 @@ Valid names and import ranges (values outside are clamped):
 | `hold` | ms the sentence stays before the next falls over it (sentence level) | 0-60000 |
 | `gap` | px between the flaps (sentence level) | 0-200 |
 
-Icons and images are part of a flap's text, inside the quotes: `"[icon:star]"` (icon alone), `"[icon:heart] Love it"` (icon plus words), `"[img:logo.png]"` (image alone), `"[img:https://example.com/a.png]"`, `"[img:name*2]"` (twice as big). Valid icon names: `star`, `heart`, `bolt`, `moon`, `play`, `pause`, `check`, `cross`, `plus`, `minus`, `arrow-right`, `arrow-left`, `arrow-up`, `arrow-down`, `help`, `info`, `warning`, `sun`, `globe`, `smile`, `laugh`, `sad`, `clock`, `home`, `mail`, `search`, `lock`, `user`, `bell`, `camera`, `bookmark`, `flag`, `eye`, `pin`, `chat`, `code`, `window`, `image`. Use only these names. An image is a file path without spaces, an https address, or the name of an uploaded image. Never write raw SVG or HTML. A flap that holds only icons/images fills the flap; mixed with words they follow the text size.
+Icons and images are part of a flap's text, inside the quotes: `"[icon:star]"` (icon alone), `"[icon:heart] Love it"` (icon plus words), `"[img:logo.png]"` (image alone), `"[img:https://example.com/a.png]"`, `"[img:name*2]"` (twice as big). `[br]` is a manual line break inside the flap (mediaParts token; fillContent splits parts into .ln lines — a `\n` in the text breaks the same way; fitBox counts breaks for auto height, trailing breaks ignored). Valid icon names: `star`, `heart`, `bolt`, `moon`, `play`, `pause`, `check`, `cross`, `plus`, `minus`, `arrow-right`, `arrow-left`, `arrow-up`, `arrow-down`, `help`, `info`, `warning`, `sun`, `globe`, `smile`, `laugh`, `sad`, `clock`, `home`, `mail`, `search`, `lock`, `user`, `bell`, `camera`, `bookmark`, `flag`, `eye`, `pin`, `chat`, `code`, `window`, `image`. Use only these names. An image is a file path without spaces, an https address, or the name of an uploaded image. Never write raw SVG or HTML. A flap that holds only icons/images fills the flap; mixed with words they follow the text size.
 
 Plain mode (panel option "Plain text: commas split flaps"): the whole line is literal text — no comments, `*` lines, `|` settings or quote grouping. `plainSplit` makes a flap per comma part; `,,` is a literal comma (left-to-right pairing, so `,,,` is a literal comma then a break); empty parts are dropped and whitespace runs collapse to one space. Media token-shaped brackets are stored escaped (`/[`) by the importer so they display as text (`mediaParts` renders `/[` and `/]` as literal brackets); word-style tags such as `[b]` are stored as-is and still take effect in plain mode. Settings after `|` do not apply in plain mode (defaults, or the panel's random look).
 
@@ -87,19 +87,18 @@ Good practice when generating:
 
 ```js
 var SETS=[
- {"hold":2600,"gap":10,"text":"\"***REMOVED***\" \"?\"","flaps":[
-  {"text":"***REMOVED***","size":44,"font":"Helvetica Neue, Arial, sans-serif","weight":700,"italic":false,
-   "color":"#f6f3ec","card":"#1c1c20","fw":232,"fh":114,"start":0,"fall":1600,"jiggle":700},
-  {"text":"?","size":72,"font":"Georgia, serif","weight":700,"italic":true,
-   "color":"#1c1c20","card":"#f5c84b","fw":101,"fh":187,"start":700,"fall":1200,"jiggle":1100}
+ {"hold":2600,"gap":10,"text":"\"hello\" \"[icon:star]\" \"world\"","flaps":[
+  {"text":"hello","size":44,"font":"Helvetica Neue, Arial, sans-serif","weight":700,"color":"#f6f3ec","card":"#1c1c20","fw":180,"fh":110,"start":0,"fall":1500,"jiggle":700},
+  {"text":"[icon:star]","color":"#1c1c20","card":"#f5c84b","fw":110,"fh":110,"start":450,"fall":1500,"jiggle":700},
+  {"text":"world","size":72,"font":"Georgia, serif","weight":700,"italic":true,"color":"#1c1c20","card":"#f5c84b","fw":220,"fh":150,"start":900,"fall":1500,"jiggle":700}
  ]}
 ];
 var START_DEFAULTS={"size":44,"font":"Helvetica Neue, Arial, sans-serif","weight":700,"italic":false,"color":"#f6f3ec","card":"#1c1c20","fw":0,"fh":0,"start":0,"fall":1500,"jiggle":700,"stagger":450,"gap":10,"hold":2600};
-var COLOURS=[{"name":"Sunset","hex":"#f5c84b"}];
+var COLOURS=[{"name":"Highlight","hex":"#f5c84b"}];
 var COLOUR_SCOPE="flap";
 ```
 
-Optional fourth line: `var ASSETS={"logo":"data:image/png;base64,..."};` (images by name, as data URLs, used by `[img:logo]`). `COLOURS` is the predefined colour set from Default settings (`[]` when none) and `COLOUR_SCOPE` how it is assigned (`"flap" | "sentence" | "paragraph"`); **Copy settings** always writes both lines, and word-wrap colours (`[color:#ff0000]` inside a flap's text) ride along in `SETS` text, not in these lines. Do not invent image data; leave `ASSETS` out unless you were given it.
+Images by name go in an optional `ASSETS` line as data URLs (used by `[img:name]`); never invent image data, and leave `ASSETS` out unless you were given it. `COLOURS` is the predefined colour set from Default settings (`[]` when none) and `COLOUR_SCOPE` how it is assigned (`"flap" | "sentence" | "paragraph"`); **Copy settings** always writes both lines, and word-wrap colours (`[color:#ff0000]` inside a flap's text) ride along in `SETS` text, not in these lines. Format A lines cannot carry a colour set — `COLOURS`/`COLOUR_SCOPE` only arrive via Format B (or the editor's **Add colours…** in Default settings); users import one by pasting Copy-settings code into Import and choosing **Replace all sentences**.
 
 Rules: it must be **valid JSON inside `var SETS=...;`** (double quotes, no trailing commas, no comments). A sentence's `text` and its `flaps[].text` must agree (the `text` field is the quoted-words form). Any flap key may be omitted. A `manual` object (which values were set by hand) may be present; do not invent it. The same data can also be pasted into `app.js` to make it permanent.
 
@@ -124,6 +123,7 @@ flap = { text, size, font, weight, italic, underline, strike, color, card,
          fw, fh, start, fall, jiggle, manual:{ <key>:true ... } }
 DEFAULT  = live defaults (copy of FACTORY + START_DEFAULTS), edited in the Default settings panel
 FACTORY  = built-in defaults (size 44, weight 700, fall 1500, jiggle 700, stagger 450, gap 10, hold 2600, fw 0, fh 0 ...)
+timeScale = {fall, jiggle, hold, delay} universal runtime multipliers (default 1/1/1.1/1.1, clamped 0.25-3 by setTimeScale); stored times are never changed — fall() multiplies fall/jiggle, cycle() multiplies hold and the start gaps (effStart scales gaps between starts, first start unscaled), scroll posing uses effStart + scaled fall. Persisted only as TIME_SCALE in Copy settings and config.timeScale in exports (the buildFactory tail applies it); imports of a TIME_SCALE line set it via setTimeScale in runImport. The four sliders live at the bottom of Playback and view (index.html .utime 2x2 grid, editor CSS below the marker); dragging reposes scroll mode live and restarts cycle() on release unless paused; imports carrying TIME_SCALE re-sync the slider positions/labels via syncTimeSliders() (called from runImport after setTimeScale) so the bars never show stale values.
 NORM_KEYS = the flap keys that exist: text size font weight italic underline strike color card fw fh start fall jiggle
 ```
 
@@ -163,7 +163,7 @@ These were learned the hard way. Do not undo them without a strong reason.
 7. **No `alert`, `confirm`, `prompt`, `localStorage`, network calls, or `window.print`.** The page must run inside sandboxed hosts (embedded frames). Destructive actions use a two-click pattern (see "Replace all sentences").
 8. **User text is only ever inserted with `textContent`.** Never build HTML from user data. Word-style tags become spans carrying validated inline properties only (colour/size/font values are checked in `mediaParts`; invalid ones are ignored). Imported colours and fonts are validated (`toHex`, `toFont`); keep it that way.
 9. **Flap content goes through `fillContent`.** Never assign a flap's text with `textContent` directly (faces, chips, the measuring span): it would show `[icon:star]` as words. `fillContent(el, text, measure)` handles plain text, icons and images, and styled word runs, and the `measure` form draws empty boxes of the right size so sizing does not depend on images having loaded (styled runs measure as their spans). Its plain-text fast path (no media and no style tags) must clear `el.__ck`, or a later media/style fill of the same text hits the cache and keeps the stale plain content. `/[` and `/]` in flap text are literal brackets (plain-mode storage for token-shaped text).
-10. **Images load later.** `imgInfo` starts loading and `mediaReady` (debounced) refits flaps whose size is not set by hand (`!manual.fw`/`!manual.fh` and default 0), refreshes the chips and redraws. Do not read an image's size synchronously. For SVGs the aspect comes from `svgAspect` (the `viewBox` ratio in the data URL), never from the browser's natural size: browsers report viewBox-only SVGs as 300×70, 300×150, or 0×0 depending on version/load path, and trusting that made exported logos render ~square-boxed and tiny while the editor (which seeds `IMGINFO` at upload via `addImageFile`, also using `svgAspect` now) looked correct.
+10. **Images load later.** `imgInfo` starts loading and `mediaReady` (debounced) refits flaps whose size is not set by hand (`!manual.fw`/`!manual.fh` and default 0), refreshes the chips and redraws. Do not read an image's size synchronously. For SVGs the aspect comes from `svgAspect` (the `viewBox` ratio in the data URL), never from the browser's natural size: browsers report viewBox-only SVGs as 300×70, 300×150, or 0×0 depending on version/load path, and trusting that made exported logos render ~square-boxed and tiny while the editor (which seeds `IMGINFO` at upload via `addImageFile`, also using `svgAspect` now) looked correct. A media-only flap's fill is scaled by `min(1, first image mult)`, so `[img:name*0.5]` — what the flap card's Image size slider writes into the flap text — shrinks the picture inside the flap independently of flap size; at 1 or more it fills as before.
 11. **Media-only flaps fill the flap.** `fitPx` detects them (the `mo` class on the measuring span) and sizes the font so the content fills 96% of the flap. Mixed flaps use the normal shrink-to-fit. The size coupling (`fitNeed`) returns null for media-only flaps and never touches them.
 12. **Only accepted sources.** `safeSrc` allows embedded `data:image/...`, `http(s)://` and plain relative paths, and refuses every other scheme. Imported `ASSETS` are re-checked in `cleanAssets`. Icons are fixed path data in `ICONS`: do not add a way to inject user-supplied SVG or HTML.
 13. **Style:** `var` and function declarations, no modules, compact one-space indentation, DOM built with `mk()`/`btn()`/`field()`. Match it. The file is loaded as a classic script at the end of `<body>`, so the globals above exist without imports.

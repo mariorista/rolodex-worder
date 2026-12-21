@@ -47,6 +47,83 @@ Works in current versions of Chrome, Edge, Firefox and Safari. It uses CSS 3D tr
 
 A flap shows text (optionally underlined or struck through as a whole flap, with individual words styled separately — see Styling individual words), icons and images. There are no maths formulas or super/subscripts.
 
+## The pieces, visually
+
+**Flap → sentence → paragraph.** A flap is one card on the rod. A sentence is a row of flaps. A paragraph is a block of consecutive sentences (one dot). You move between paragraphs with the dots, and you assign sentences to paragraphs with the paragraph chooser in the editor.
+
+```
+PARAGRAPH 1 = a block of consecutive sentences
+|
++-- SENTENCE 1 (one line of import text, or one entry in the list)
+|     +-- FLAP: "hello"          (text, icon or image)
+|     +-- FLAP: "[icon:star]"
+|     +-- FLAP: "world"
++-- SENTENCE 2
+|
+PARAGRAPH 2 = the next block (blank line on import, or the paragraph chooser)
++-- SENTENCE 3
+```
+
+**One line of text → one sentence.** In import and in the sentence box, what is in quotes stays together in one flap, and every unquoted word becomes its own flap. Settings after a `|` apply to the whole sentence:
+
+```
+"hello brave"  new  world  | hold=3000 gap=14
+      |         |     |    |
+      v         v     v    +-- sentence settings (hold, gap)
+[hello brave] [new] [world]
+  ^ quotes: words stay together in ONE flap
+              ^ no quotes: one flap per word
+```
+
+**Where a flap's look comes from.** The Default settings panel supplies every value. The Random and Default menus rework a flap or sentence, but only the settings you tick — and they never touch values you set by hand (the ● marker):
+
+```
+DEFAULT SETTINGS panel
+   |  starting values for everything you have NOT set by hand
+   v
+COLOUR SET (optional) --> RANDOM menu -->+
+DEFAULT menu --------------------------> +--> FLAP / SENTENCE LOOK
+SET BY HAND (dot) ---------------------->+
+   typed, picked or imported by you: always wins —
+   Random and Default skip these completely
+```
+
+**Importing a colour set, for later use.** A colour set is your list of flap colours (with a name and a hex value each) that Random and import's random look draw from, assigned per flap, per sentence or per paragraph. There are two ways to get one:
+
+```
+ROUTE 1 — build it here
+  Default settings panel
+        |
+        v
+  "Add colours…" button
+        |
+        v
+  type one colour per line:  Name #HEX   (or just #HEX)
+        |
+        v
+  "Add these colours" button
+        |
+        v
+  "Assign set colours:"  [x] per flap  [ ] per sentence  [ ] per paragraph
+        |
+        v
+  DONE — swatches appear on the flap colour pickers, and Random uses the set
+
+ROUTE 2 — bring one in with Copy settings code
+  var COLOURS=[{"name":"Highlight","hex":"#f5c84b"}];
+  var COLOUR_SCOPE="flap";        ("sentence" or "paragraph" also possible)
+        |
+        v
+  Import sentences… -> JSON import box -> paste -> Replace all sentences
+        |
+        v
+  DONE — the same colour set, with its assignment restored
+
+Plain import lines ("hello" | card=red) cannot carry a colour set — JSON only.
+Nothing is stored between visits: keep a colour set permanently with
+Copy settings + "Save your work" below.
+```
+
 ## The page controls
 
 | Control | What it does |
@@ -76,10 +153,10 @@ Click a sentence to open it.
 - **Paste** opens a box under the sentence: paste the `{...}` code from a sentence's **Copy** (one sentence only; lists and whole configurations go in **Import sentences...**), then **Insert after this sentence** or **Replace this sentence** (needs a second click). The box also has a paragraph chooser for the pasted sentence: join the paragraph above (default), join the paragraph below, start a new paragraph here, or use the paragraph from the pasted JSON.
 - **Sentence number** (the circle at the left): click it, type another number within the list, and press Enter. The sentence is taken out and becomes that numbered position in the order.
 - **Paragraph chooser** in the open sentence shows "Paragraph N of M" and lets you join the paragraph above or below, or start a new paragraph at this sentence (the sentence and the rest of its paragraph become the new paragraph). A small ¶ badge in each sentence header shows its paragraph. Paragraphs are always blocks of consecutive sentences, numbered 1, 2, 3… in the order they appear.
-- **Random** and **Default** menus, on both sentences and flaps: pick which settings to randomize or reset.
+- **Random** and **Default** menus, on both sentences and flaps: pick which settings to randomize or reset (see "Where a flap's look comes from" above).
 - **+ Add sentence**, **Import sentences...**, **Copy settings** at the bottom.
 - **Default settings** panel: the values used for everything you have not set by hand.
-- **Colour set** (in the Default settings panel): predefined flap colours used by Random and by import's random look, applied per flap, per sentence, or per paragraph. When the set is not empty, swatches appear on the flap colour picker.
+- **Colour set** (in the Default settings panel): predefined flap colours used by Random and by import's random look, applied per flap, per sentence, or per paragraph. When the set is not empty, swatches appear on the flap colour picker. See "Importing a colour set, for later use" above for both ways to fill it.
 
 ### "Set by hand" (the ● marker)
 
@@ -119,6 +196,8 @@ Default-only:
 |---|---|---|---|
 | `stagger` | Extra delay between flaps when new flaps are created by writing more words | ms | 450 |
 
+**Universal timing:** at the bottom of **Playback and view** there are four drag sliders — **Fall time**, **Bounce length**, **Time on view** and **Between flaps** (25–300%). They multiply every stored time at runtime, proportionally, whatever value each flap or sentence has; the stored values themselves never change, and 100% plays them exactly as written (time on view and between flaps start at 110%). The slider values travel with **Copy settings** (`var TIME_SCALE=...`) and with exports, which apply them over the stored times. Within a sentence, flaps may start falling while the previous one is still falling; the next sentence only begins after the previous one has fully landed plus its time on view.
+
 ### Flap size and text size: independent until they meet
 
 A flap has its own width and height, and its text its own size. While the text comfortably fits inside the flap, changing one never changes the other. In the flap editor controls they couple at the limit: raising the text size beyond what fits grows the flap dimension that is in the way (width or height), and shrinking the flap below what the text needs writes the text size down to fit. While the sentence stays open, the sizes you set yourself are remembered as the intended ones: those coupled adjustments are temporary, and growing the flap back (or bringing the text back down) restores toward the intended sizes as far as they fit. Closing or switching away from the sentence forgets them — whatever the boxes show at that point is what stays stored. Media-only flaps are exempt. At render time the text still never clips: it is **shrunk to fit** whenever board scaling, imports or the editor maxima leave it too big for its flap. `fw` and `fh` set to 0 in the Default settings mean "fit the flap to its content when the flap is created" (a picture's flap takes the picture's shape once it has loaded).
@@ -137,7 +216,7 @@ Words inside a flap can carry their own style without changing the flap's overal
 - `[size:150%]` size as a percentage of the flap's text size (clamped to 50–300%; still shrunk to fit the flap)
 - `[font:Georgia]` font family (single names work best; put the phrase in quotes as usual)
 
-Tags can nest (`[color:red][u]word[/u][/color]`) and unclosed tags close automatically at the end of the flap. `\[` and `\]` produce literal brackets. In the editor, select text in the Sentence box and use the **Style selection** controls (B / I / U / S, colour, size, font) to wrap it for you. Icons and images can sit inside a styled run and take its colour/size.
+Tags can nest (`[color:red][u]word[/u][/color]`) and unclosed tags close automatically at the end of the flap. `\[` and `\]` produce literal brackets. `[br]` inside a flap starts a new line on the same flap (repeat for more lines; a real line break in JSON text does the same) — `/[br]` prints `[br]` literally. In the editor, select text in the Sentence box and use the **Style selection** controls (B / I / U / S, colour, size, font) to wrap it for you. Icons and images can sit inside a styled run and take its colour/size.
 
 ## Icons and images
 
@@ -152,7 +231,7 @@ A flap can show icons and images as well as words. They are written inside the f
 "[img:logo*2]"                 the same image twice as big
 ```
 
-You do not have to type this. Open a flap in the editor and use **Icon or image**: click an icon to add it, choose an image file from your computer, or paste an address.
+You do not have to type this. Open a flap in the editor and use **Icon or image**: click an icon to add it, choose an image file from your computer, or drag the **Image size** slider to resize the flap's image(s) independently of the flap. (A web address or file path still works when typed as `[img:...]` in the flap text.)
 
 **Icons** (38 built in) use the colour of the flap's text. Names: `star`, `heart`, `bolt`, `moon`, `play`, `pause`, `check`, `cross`, `plus`, `minus`, `arrow-right`, `arrow-left`, `arrow-up`, `arrow-down`, `help`, `info`, `warning`, `sun`, `globe`, `smile`, `laugh`, `sad`, `clock`, `home`, `mail`, `search`, `lock`, `user`, `bell`, `camera`, `bookmark`, `flag`, `eye`, `pin`, `chat`, `code`, `window`, `image`.
 
@@ -166,7 +245,7 @@ How they are sized:
 
 - **Next to words**, an icon or image is a little taller than the text and follows the text size.
 - **Alone on a flap** (nothing but icons and images), it **fills the flap**, keeping its shape, with a small margin. Resize the flap to resize the picture. The text size is not used.
-- `*number` after the name scales one item: `[icon:star*2]`. It never makes the flap bigger: as with text, anything that does not fit is shrunk to fit.
+- `*number` after the name scales one item: `[icon:star*2]`, and the editor's **Image size** slider sets it for the flap's image(s). On a picture-only flap, 1 or more fills the flap and less than 1 shrinks the picture inside it, independently of the flap size; next to words it scales the picture against the text. Anything that does not fit is shrunk to fit.
 - If a flap's size is set to fit its content (the default), it takes the picture's shape once the image has loaded.
 
 Safety: only icon names, uploaded image names, web addresses, file paths and embedded images are accepted. Anything else (scripts, raw SVG or HTML code) is refused. A name that cannot be used shows a faint picture frame instead.
@@ -181,7 +260,7 @@ One sentence per line:
 
 ```
 # lines starting with # are notes
-"***REMOVED***" "?" "it is a ***REMOVED***"
+"hello" "[icon:star]" "world"
 "Fast" "and" "simple" | hold=3000 gap=14
 * card=#14746f color=#ffffff font=serif italic
 "Lines under a star line share its settings"
@@ -209,7 +288,7 @@ Options in the panel: how each line becomes flaps (**a flap per word**, **the wh
 
 Numbers outside the allowed range are limited to it. Anything it cannot understand is skipped and reported with its line number, and the rest still imports.
 
-You can also paste the code made by **Copy settings**. "Replace all sentences" then restores your sentences, your default settings, your predefined colour set and its assignment, and your uploaded images exactly.
+You can also paste the code made by **Copy settings**. "Replace all sentences" then restores your sentences, your default settings, your predefined colour set and its assignment, your uploaded images, and your universal timing, exactly.
 
 ## Export a standalone player
 
@@ -223,7 +302,7 @@ Exporting also works from `file://`: the exporter fetches fresh copies of its ow
 
 Nothing is stored between visits. To keep your sentences:
 
-1. Click **Copy settings**. You get `var SETS=...;`, `var START_DEFAULTS=...;`, `var COLOURS=...;` and `var COLOUR_SCOPE=...;` (your predefined colour set and how it is assigned), plus `var ASSETS=...;` if you uploaded images. Colours applied to individual words (`[color:#ff0000]` in a sentence) are kept inside the sentence text in `SETS`.
+1. Click **Copy settings**. You get `var SETS=...;`, `var START_DEFAULTS=...;`, `var COLOURS=...;` and `var COLOUR_SCOPE=...;` (your predefined colour set and how it is assigned), plus `var ASSETS=...;` if you uploaded images, and `var TIME_SCALE=...;` for the universal timing sliders. Colours applied to individual words (`[color:#ff0000]` in a sentence) are kept inside the sentence text in `SETS`.
 2. Open `app.js`. Near the top, replace the existing `var SETS=[ ... ];` block, the `var START_DEFAULTS={};` line and the `var ASSETS={};` line with the copied code.
 3. Reload the page.
 

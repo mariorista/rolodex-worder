@@ -16,798 +16,42 @@ var SETS=[
   "hold": 2600,
   "gap": 10,
   "para": 0,
-  "text": "\"***REMOVED***\" \"?\" \"its a ***REMOVED***\"",
+  "text": "\"hello\" \"[icon:star]\" \"world\"",
   "flaps": [
    {
-    "text": "***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "?",
-    "size": 72,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "its a ***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 0,
-  "text": "\"that helps you ***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "that helps you ***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F6F3EC",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 0,
-  "text": "\"***REMOVED***\" \"***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#E39A2D",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 0,
-  "text": "\"You can install it from\" \"***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "You can install it from",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 0,
-  "text": "\"and use it with all the ***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "and use it with all the ***REMOVED***",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F5C84B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"What problem does it solve\" \"?\"",
-  "flaps": [
-   {
-    "text": "What problem does it solve",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "?",
-    "size": 72,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"Few long-format videos are entire gold\"",
-  "flaps": [
-   {
-    "text": "Few long-format videos are entire gold",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#8A8578",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"Most of them\" \"might have a few good moments\"",
-  "flaps": [
-   {
-    "text": "Most of them",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F6F3EC",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "might have a few good moments",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1F5F6E",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"then are filled with:\"",
-  "flaps": [
-   {
-    "text": "then are filled with:",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#3E4A4F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"intros\" \"outros\" \"sponsors segments\" \"recaps\"",
-  "flaps": [
-   {
-    "text": "intros",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F5C84B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "outros",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "sponsors segments",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B7C3F",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "recaps",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#22303E",
-    "fh": 114,
-    "start": 1350,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"and of curse\" \"someones ***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "and of curse",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#C65D3B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "someones ***REMOVED***",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#9A6B8A",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 1,
-  "text": "\"with ***REMOVED***\" \"say ***REMOVED*** to all of those\"",
-  "flaps": [
-   {
-    "text": "with ***REMOVED***",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "say ***REMOVED*** to all of those",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#D9453B",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"What do i get\" \"?\"",
-  "flaps": [
-   {
-    "text": "What do i get",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "?",
-    "size": 72,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"You get...\" \"The tightly scripted\"",
-  "flaps": [
-   {
-    "text": "You get...",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#E39A2D",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "The tightly scripted",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#9A6B8A",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"neat concise video\" \"that it could have been\"",
-  "flaps": [
-   {
-    "text": "neat concise video",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B7C3F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "that it could have been",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#22303E",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"No Fluff\" \"No Fillers\" \"No cute comments\"",
-  "flaps": [
-   {
-    "text": "No Fluff",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#5E3A5E",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "No Fillers",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1F5F6E",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "No cute comments",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#D9A404",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"Straight to the good points\"",
-  "flaps": [
-   {
-    "text": "Straight to the good points",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F6F3EC",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"You get the essence\" \"AND\" \"the points of the video\"",
-  "flaps": [
-   {
-    "text": "You get the essence",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "AND",
+    "text": "hello",
     "size": 44,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fw": 180,
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "the points of the video",
-    "size": 40,
     "font": "Helvetica Neue, Arial, sans-serif",
     "weight": 700,
     "italic": false,
     "underline": false,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#3E4A4F",
-    "fh": 114,
-    "start": 900,
+    "color": "#f6f3ec",
+    "card": "#1c1c20",
+    "fw": 180,
+    "fh": 110,
+    "start": 0,
     "fall": 1500,
     "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"OR\" \"if you are tight for time\"",
-  "flaps": [
+   },
    {
-    "text": "OR",
+    "text": "[icon:star]",
     "size": 44,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fw": 180,
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "if you are tight for time",
-    "size": 40,
     "font": "Helvetica Neue, Arial, sans-serif",
     "weight": 700,
     "italic": false,
     "underline": false,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B7C3F",
-    "fh": 114,
+    "color": "#1c1c20",
+    "card": "#f5c84b",
+    "fw": 110,
+    "fh": 110,
     "start": 450,
     "fall": 1500,
     "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"you can get the most important points\"",
-  "flaps": [
-   {
-    "text": "you can get the most important points",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B4A3A",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 2,
-  "text": "\"that fit in your time window\"",
-  "flaps": [
-   {
-    "text": "that fit in your time window",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#C65D3B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"Do I need it\" \"?\" \"I can skip on my own\"",
-  "flaps": [
-   {
-    "text": "Do I need it",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
    },
    {
-    "text": "?",
+    "text": "world",
     "size": 72,
     "font": "Georgia, serif",
     "weight": 700,
@@ -816,23 +60,8 @@ var SETS=[
     "strike": false,
     "color": "#1c1c20",
     "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "I can skip on my own",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1F5F6E",
-    "fh": 114,
+    "fw": 220,
+    "fh": 150,
     "start": 900,
     "fall": 1500,
     "jiggle": 700
@@ -840,790 +69,146 @@ var SETS=[
   ]
  },
  {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"You could\" \"you might even get lucky\" \"like that\"",
+  "hold": 3000,
+  "gap": 14,
+  "para": 0,
+  "text": "\"Fast\" \"and\" \"simple\"",
   "flaps": [
    {
-    "text": "You could",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#22303E",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "you might even get lucky",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F2D492",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "like that",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#7A2E3F",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"but generally speaking\" \"you'd be going in blind\"",
-  "flaps": [
-   {
-    "text": "but generally speaking",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#D9453B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "you'd be going in blind",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#5E3A5E",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"/\"metaphorically speaking/\"\"",
-  "flaps": [
-   {
-    "text": "\"metaphorically speaking\"",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#3E4A4F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"However\" \"what ***REMOVED*** shows you\"",
-  "flaps": [
-   {
-    "text": "However",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F6F3EC",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "what ***REMOVED*** shows you",
-    "size": 40,
+    "text": "Fast",
+    "size": 48,
     "font": "Georgia, serif",
     "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"has already been examined\" \"and\" \"decided\"",
-  "flaps": [
-   {
-    "text": "has already been examined",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
     "italic": false,
-    "underline": false,
+    "underline": true,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#3E4A4F",
+    "color": "#ffffff",
+    "card": "#14746f",
+    "fw": 160,
     "fh": 114,
     "start": 0,
-    "fall": 1500,
-    "jiggle": 700
+    "fall": 1400,
+    "jiggle": 600
    },
    {
     "text": "and",
     "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "decided",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#5E3A5E",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 3,
-  "text": "\"that it's probably\" \"worth your while\"",
-  "flaps": [
-   {
-    "text": "that it's probably",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "worth your while",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#D9A404",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"Why not use some other AI ***REMOVED***\" \"?\"",
-  "flaps": [
-   {
-    "text": "Why not use some other AI ***REMOVED***",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "?",
-    "size": 72,
-    "font": "Georgia, serif",
-    "weight": 700,
+    "font": "Helvetica Neue, Arial, sans-serif",
+    "weight": 400,
     "italic": true,
     "underline": false,
     "strike": false,
     "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"Other ***REMOVED*** -> tell\" \"***REMOVED*** -> shows\"",
-  "flaps": [
-   {
-    "text": "Other ***REMOVED*** -> tell",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "***REMOVED*** -> shows",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#14746F",
+    "card": "#f6f3ec",
+    "fw": 120,
     "fh": 114,
     "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"Other ***REMOVED*** gives you text to read.\"",
-  "flaps": [
-   {
-    "text": "Other ***REMOVED*** gives you text to read.",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#C65D3B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"You are on ***REMOVED***\"",
-  "flaps": [
-   {
-    "text": "You are on ***REMOVED***",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6E8CA8",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"you are here to watch not read\"",
-  "flaps": [
-   {
-    "text": "you are here to watch not read",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#D9453B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 4,
-  "text": "\"Probably\"",
-  "flaps": [
-   {
-    "text": "Probably",
-    "size": 40,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F5C84B",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"How do i use it\" \"?\"",
-  "flaps": [
-   {
-    "text": "How do i use it",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
+    "fall": 1400,
+    "jiggle": 600
    },
    {
-    "text": "?",
-    "size": 72,
+    "text": "simple",
+    "size": 48,
     "font": "Georgia, serif",
     "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"open the video.\"",
-  "flaps": [
-   {
-    "text": "open the video.",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
     "italic": false,
     "underline": false,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#22303E",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"open the extension.\"",
-  "flaps": [
-   {
-    "text": "open the extension.",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#E5D9C5",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"click process.\"",
-  "flaps": [
-   {
-    "text": "click process.",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"Done!\"",
-  "flaps": [
-   {
-    "text": "Done!",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#C96F4A",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 5,
-  "text": "\"And\" \"In moments\" \"your cut is ready\"",
-  "flaps": [
-   {
-    "text": "And",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B7C3F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "In moments",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#F5C84B",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "your cut is ready",
-    "size": 40,
-    "font": "Helvetica Neue, Arial, sans-serif",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#D9453B",
+    "color": "#ffffff",
+    "card": "#14746f",
+    "fw": 200,
     "fh": 114,
     "start": 900,
-    "fall": 1500,
-    "jiggle": 700
+    "fall": 1400,
+    "jiggle": 600
    }
   ]
  },
  {
   "hold": 2600,
   "gap": 10,
-  "para": 6,
-  "text": "\"How does it work\" \"?\"",
+  "para": 0,
+  "text": "\"[b]Bold[/b] and [color:#f5c84b][u]bright[/u][/color]\"",
   "flaps": [
    {
-    "text": "How does it work",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "?",
-    "size": 72,
-    "font": "Georgia, serif",
-    "weight": 700,
-    "italic": true,
-    "underline": false,
-    "strike": false,
-    "color": "#1c1c20",
-    "card": "#f5c84b",
-    "fw": 104,
-    "fh": 187,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 6,
-  "text": "\"AI gets the transcript\"",
-  "flaps": [
-   {
-    "text": "AI gets the transcript",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#7A2E3F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 6,
-  "text": "\"processes it\"",
-  "flaps": [
-   {
-    "text": "processes it",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#22303E",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 6,
-  "text": "\"and\" \"returns the timestamps\" \"that say\"",
-  "flaps": [
-   {
-    "text": "and",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6B7C3F",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "returns the timestamps",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#FFFFFF",
-    "card": "#7A2E3F",
-    "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "that say",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#C48B8B",
-    "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
-   }
-  ]
- },
- {
-  "hold": 2600,
-  "gap": 10,
-  "para": 6,
-  "text": "\"what to keep\" \"AND\" \"what to skip\"",
-  "flaps": [
-   {
-    "text": "what to keep",
-    "size": 40,
-    "font": "Courier New, monospace",
-    "weight": 700,
-    "italic": false,
-    "underline": false,
-    "strike": false,
-    "color": "#1C1C20",
-    "card": "#D9A404",
-    "fh": 114,
-    "start": 0,
-    "fall": 1500,
-    "jiggle": 700
-   },
-   {
-    "text": "AND",
+    "text": "[b]Bold[/b] and [color:#f5c84b][u]bright[/u][/color]",
     "size": 44,
-    "font": "Courier New, monospace",
+    "font": "Helvetica Neue, Arial, sans-serif",
+    "weight": 400,
+    "italic": false,
+    "underline": false,
+    "strike": false,
+    "color": "#f6f3ec",
+    "card": "#1c1c20",
+    "fw": 520,
+    "fh": 114,
+    "start": 0,
+    "fall": 1500,
+    "jiggle": 700
+   }
+  ]
+ },
+ {
+  "hold": 2600,
+  "gap": 10,
+  "para": 1,
+  "text": "\"[icon:heart] Love it\"",
+  "flaps": [
+   {
+    "text": "[icon:heart] Love it",
+    "size": 44,
+    "font": "Helvetica Neue, Arial, sans-serif",
     "weight": 700,
     "italic": false,
     "underline": false,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#1C1C20",
-    "fw": 180,
+    "color": "#ffffff",
+    "card": "#d9453b",
+    "fw": 340,
     "fh": 114,
-    "start": 450,
-    "fall": 1500,
-    "jiggle": 700
-   },
+    "start": 0,
+    "fall": 1600,
+    "jiggle": 900
+   }
+  ]
+ },
+ {
+  "hold": 2000,
+  "gap": 10,
+  "para": 1,
+  "text": "\"Make it yours\" \"in seconds\"",
+  "flaps": [
    {
-    "text": "what to skip",
+    "text": "Make it yours",
     "size": 40,
     "font": "Courier New, monospace",
     "weight": 700,
     "italic": false,
     "underline": false,
     "strike": false,
-    "color": "#FFFFFF",
-    "card": "#6E8CA8",
+    "color": "#f6f3ec",
+    "card": "#1c1c20",
+    "fw": 280,
     "fh": 114,
-    "start": 900,
-    "fall": 1500,
-    "jiggle": 700
+    "start": 0,
+    "fall": 1200,
+    "jiggle": 500
+   },
+   {
+    "text": "in seconds",
+    "size": 40,
+    "font": "Courier New, monospace",
+    "weight": 700,
+    "italic": false,
+    "underline": false,
+    "strike": false,
+    "color": "#f6f3ec",
+    "card": "#1c1c20",
+    "fw": 240,
+    "fh": 114,
+    "start": 450,
+    "fall": 1200,
+    "jiggle": 500
    }
   ]
  }
@@ -1635,12 +220,15 @@ var GAP=10;     // default gap between flaps, px
 var START_DEFAULTS={}; // the default settings ("Copy settings" gives you this line too)
 var STAGGER=450;// ms between flaps when new flaps are created by writing more words
 var ASSETS={};  // images you added in the editor, by name ("Copy settings" gives you this line too). Used in a flap as [img:name]
-var COLOURS=[];  // your predefined flap colours, added by you in Default settings (empty by default; "Copy settings" gives you this line too)
+var COLOURS=[{"name":"Highlight","hex":"#f5c84b"},{"name":"Teal","hex":"#14746f"},{"name":"Coral","hex":"#d9453b"}];  // your predefined flap colours, added by you in Default settings (empty by default; "Copy settings" gives you this line too)
 var COLOUR_SCOPE="flap";  // how set colours are assigned by randomness/import: "flap" | "sentence" | "paragraph"
 /* ======================================================== */
 
-var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=10,fullFall=true,offPaused=false,scrollAllowed=true,scrollFinishing=false,scrollFinishPos=0,scrollFinishIdx=0,pausedIntent=false,pausedEditIdx=-1;
+var speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig="",scrollScale=10,fullFall=true,offPaused=false,scrollAllowed=true,scrollFinishing=false,scrollFinishPos=0,scrollFinishIdx=0,pausedIntent=false,pausedEditIdx=-1,timeScale={fall:1,jiggle:1,hold:1.1,delay:1.1};
 var HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)
+// universal timing multipliers: applied at runtime over the stored times, which are never changed; hold/delay start a touch generous
+function setTimeScale(o){if(!o||typeof o!=="object")return;["fall","jiggle","hold","delay"].forEach(function(k){if(o[k]!==undefined){var v=+o[k];if(isFinite(v))timeScale[k]=Math.min(3,Math.max(.25,v))}})}
+function effStart(set,j){var f=set.flaps[j],b=set.flaps.length?set.flaps[0].start:0;return b+(f.start-b)*timeScale.delay}   // delay multiplier scales the gaps between flap starts
 var RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.
 var RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px
 var CAM=900;    // distance from the eye to the board, px (the stage perspective)
@@ -1773,13 +361,14 @@ function mediaReady(){
 }
 // "a [icon:star] b [img:logo*2]" -> [{t:"text"},{t:"icon",name,mult},...]
 function mediaParts(text){
- var out=[],last=0,m,mm,name,mult,stack=[],re=/\/[\[\]]|\[(icon|img|image):([^\]]+)\]|\[\/(b|i|u|s|color|size|font)\]|\[(b|i|u|s|color|size|font)(?::([^\]]+))?\]/gi;
+ var out=[],last=0,m,mm,name,mult,stack=[],re=/\/[\[\]]|\[(icon|img|image):([^\]]+)\]|(?:\[br\])|\[\/(b|i|u|s|color|size|font)\]|\[(b|i|u|s|color|size|font)(?::([^\]]+))?\]/gi;
  function eff(){var s={},u=false,st=false;stack.forEach(function(e){Object.keys(e.o).forEach(function(k){if(k!=="_u"&&k!=="_s")s[k]=e.o[k]});if(e.o._u)u=true;if(e.o._s)st=true});if(u||st)s.textDecoration=((u?"underline ":"")+(st?"line-through":"")).trim();return s}
  function pushText(str){if(str)out.push({t:"text",s:str,style:eff()})}
  while((m=re.exec(text))){
   if(m[0].charAt(0)==="/"){pushText(text.slice(last,m.index));pushText(m[0].charAt(1));last=m.index+2;continue}   // /[ and /] are literal brackets
   pushText(text.slice(last,m.index));
-  if(m[1]){
+  if(/^\[br\]$/i.test(m[0]))out.push({t:"br",style:eff()});   // [br]: manual line break inside the same flap
+  else if(m[1]){
    name=m[2].trim();mult=1;mm=name.match(/^(.*?)\s*\*\s*(\d+(?:\.\d+)?)$/);
    if(mm){name=mm[1];mult=Math.max(.2,Math.min(10,parseFloat(mm[2])))}
    out.push({t:m[1].toLowerCase()==="icon"?"icon":"img",name:name,mult:mult,style:eff()});
@@ -1802,7 +391,7 @@ function mediaParts(text){
  pushText(text.slice(last));
  return out;
 }
-function isMediaOnly(ps){var any=false,i;for(i=0;i<ps.length;i++){if(ps[i].t==="text"){if(ps[i].s.trim())return false}else any=true}return any}
+function isMediaOnly(ps){var any=false,i,p;for(i=0;i<ps.length;i++){p=ps[i];if(p.t==="br")continue;if(p.t==="text"){if(p.s.trim())return false}else any=true}return any}
 function iconSvg(def,em){
  var svg=document.createElementNS(SVGNS,"svg"),fill=def[0]==="f",i,pa;
  svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");svg.setAttribute("class","mx ic");
@@ -1826,22 +415,23 @@ function mediaEl(p,measure){
 // put a flap's text (with its icons and images) into an element
 function fillContent(el,text,measure){
  text=text||" ";
- if(!MEDIA_TEST.test(text)&&!STYLE_TEST.test(text)){el.textContent=text.replace(/\/([\[\]])/g,"$1");el.classList.remove("mo");el.__ck="";return}
+ if(!MEDIA_TEST.test(text)&&!STYLE_TEST.test(text)&&!/\[br\]|\n/i.test(text)){el.textContent=text.replace(/\/([\[\]])/g,"$1");el.classList.remove("mo");el.__ck="";return}
  var key=(measure?"m":"r")+"\u0001"+mediaVer+"\u0001"+text,ps,mo;
  if(el.__ck===key)return;
  el.__ck=key;el.textContent="";
  ps=mediaParts(text);mo=isMediaOnly(ps);el.classList.toggle("mo",mo);
+ var line=document.createElement("span");line.className="ln";el.appendChild(line);
+ function newLine(){line=document.createElement("span");line.className="ln";el.appendChild(line)}
+ function addNode(node,st){
+  if(st&&Object.keys(st).length){var sp=document.createElement("span");Object.keys(st).forEach(function(k){sp.style[k]=st[k];if(sp.style[k]==="")sp.style.removeProperty(k)});sp.appendChild(node);line.appendChild(sp)}
+  else line.appendChild(node);
+ }
  ps.forEach(function(p){
-  var node;
-  if(p.t==="text"){if(mo&&!p.s.trim())return;node=document.createTextNode(p.s)}
-  else node=mediaEl(p,measure);
-  var st=p.style;
-  if(st&&Object.keys(st).length){
-   var sp=document.createElement("span");
-   Object.keys(st).forEach(function(k){sp.style[k]=st[k];if(sp.style[k]==="")sp.style.removeProperty(k)});
-   sp.appendChild(node);el.appendChild(sp);
-  }else el.appendChild(node);
+  if(p.t==="br"){newLine();return}
+  if(p.t==="text")p.s.split("\n").forEach(function(seg,si){if(si)newLine();if(seg&&!(mo&&!seg.trim()))addNode(document.createTextNode(seg),p.style)});
+  else addNode(mediaEl(p,measure),p.style);
  });
+ while(el.children.length>1&&!el.lastChild.textContent.trim()&&!el.lastChild.querySelector(".mx"))el.removeChild(el.lastChild);   // a trailing break adds no empty last line (a media-only line is not empty)
 }
 // names of the images that the sentences actually use (only those are saved by "Copy settings")
 function usedAssets(){
@@ -1912,7 +502,8 @@ function norm(f){
  NORM_KEYS.forEach(function(k){if(f[k]===undefined)f[k]=defVal(f,k,0)});
 }
 // the flap size that fits the text at its current text size and font: width = text + padding, height = 2.6 x text size
-function fitBox(f){return {w:Math.round(cardWidth(f,1)),h:Math.round(f.size*2.6)}}
+function breakLines(text){var ls=String(text||"").replace(/\/[\[\]]/g,"  ").split(/\[br\]|\n/gi);while(ls.length>1&&!ls[ls.length-1].trim())ls.pop();return ls.length}   // [br] / newline breaks in one flap; a trailing break adds no line
+function fitBox(f){return {w:Math.round(cardWidth(f,1)),h:Math.round(f.size*1.3*(breakLines(f.text)+1))}}   // one line = 2.6x text size, as before; each extra line adds 1.3x
 // the default value of one setting for one flap. Flap width / height: the default if one is set, otherwise fitted to the text.
 function defVal(f,k,j){
  if(k==="start")return j*DEFAULT.stagger;
@@ -2006,9 +597,9 @@ function dims(f,scale){return {w:f.fw*scale,h:f.fh*scale}}
 function fitPx(f,d,scale){
  var px=f.size*scale,pad=Math.min(.9*d.h/2.6,d.w*.3);   // side padding follows the flap, not the text size, so a bigger text size never makes the text smaller
  fillContent(meter,f.text,true);
- if(meter.classList.contains("mo")){   // only icons / images: they fill the flap (a margin of 2% all round) instead of following the text size
+ if(meter.classList.contains("mo")){   // only icons / images: they fill the flap (a margin of 2% all round) instead of following the text size; an image *N below 1 shrinks it inside the flap (the Image size slider), independent of flap size
   styleText(meter,f,100);
-  if(meter.offsetWidth>0&&meter.offsetHeight>0)return Math.max(4,100*Math.min(d.w*.96/meter.offsetWidth,d.h*.96/meter.offsetHeight));
+  if(meter.offsetWidth>0&&meter.offsetHeight>0){var ip=mediaParts(f.text).filter(function(p){return p.t==="img"})[0];return Math.max(4,100*Math.min(d.w*.96/meter.offsetWidth,d.h*.96/meter.offsetHeight)*Math.min(1,ip?ip.mult:1))}
   return px;
  }
  styleText(meter,f,px);
@@ -2207,7 +798,7 @@ function applyDim(){
 }
 
 async function fall(s){
- var fl=Math.max(50,s.f.fall), jg=Math.max(0,s.f.jiggle), total=fl+jg, p=fl/total;
+ var fl=Math.max(50,s.f.fall*timeScale.fall), jg=Math.max(0,s.f.jiggle*timeScale.jiggle), total=fl+jg, p=fl/total;
  var frames,rest=ringsOn?186:180;
  if(jg>0){
   var r=1-p;
@@ -2295,8 +886,8 @@ async function cycle(from,all,keep){
  while(my===token){
   curIdx=cur.i;markPlaying();
   enqueue();    // a replacement is already waiting behind the others while this one falls
-    await Promise.all(cur.slots.map(function(s){
-   return sleep(s.f.start*speed).then(function(){return my===token&&fall(s)}).then(function(){if(s===cur.slots[0])applyDim()});   // earlier sentences start dimming once this sentence's first flap has landed
+    await Promise.all(cur.slots.map(function(s,j){
+   return sleep(effStart(cur.set,j)*speed).then(function(){return my===token&&fall(s)}).then(function(){if(s===cur.slots[0])applyDim()});   // earlier sentences start dimming once this sentence's first flap has landed
   }));
   if(my!==token)return;
   // landed: in front of the older fallen ones, behind the sets still standing. Fallen sets never move.
@@ -2306,14 +897,14 @@ async function cycle(from,all,keep){
   if(!queue.length)return;          // finished: everything stays down
   var hold=cur.set.hold;
   cur=queue.shift();
-  await sleep(hold*speed);
+  await sleep(hold*timeScale.hold*speed);
  }
 }
 
 /* ---------- scroll mode: progress-driven playback (wheel/touch scrub while allowed; 5s idle finishes the sentence and hands back to the normal roll) ---------- */
 function recomputeScroll(){
  scrollStarts=[];scrollTotal=0;
- SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f){m=Math.max(m,f.start+f.fall)});scrollTotal+=m});   // no hold dead travel while scrubbing
+ SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f,j){m=Math.max(m,effStart(s,j)+Math.max(50,f.fall*timeScale.fall))});scrollTotal+=m});   // no hold dead travel while scrubbing
  if(scrollTotal>0){scrollPos=Math.max(0,Math.min(scrollTotal,scrollPos));scrollTarget=scrollPos}
 }
 function scrollAngle(u,f){
@@ -2335,13 +926,13 @@ function poseScroll(force){
   [curAbs-4,curAbs-3,curAbs-2,curAbs-1,curAbs+2,curAbs+1,curAbs].forEach(function(k2){if(scrollRows[k2])board.insertBefore(scrollRows[k2].el,rod)});
  }
  var aDim=dimAmt/100*.8,curRowL=scrollRows[curAbs],curLanded=false;
- if(curRowL){var ff0=curRowL.slots[0].f;curLanded=(scrollPos-extStart(curAbs))>=ff0.start+ff0.fall}
+ if(curRowL){var ff0=curRowL.slots[0].f;curLanded=(scrollPos-extStart(curAbs))>=effStart(curRowL.set,0)+Math.max(50,ff0.fall*timeScale.fall)}
  Object.keys(scrollRows).forEach(function(kk){
   var k2=+kk,r=scrollRows[k2],local=scrollPos-extStart(k2);
   r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):"";
   var depth=k2<curAbs?curAbs-k2-(curLanded?0:1):-1;   // dimming shifts only after the current sentence's first flap has landed   // counted from the sentence now falling, as in applyDim
-  r.slots.forEach(function(s){
-   var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);
+  r.slots.forEach(function(s,j){
+   var f=s.f,es=effStart(r.set,j),ef=Math.max(50,f.fall*timeScale.fall),u=Math.min(1,Math.max(0,(local-es)/ef));
    s.flap.style.transform="rotateX("+scrollAngle(u,f)+"deg)";
    s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);
    s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;
@@ -2826,19 +1417,20 @@ function flapCard(set,i,f,j,chips,fillSelf){
  fin.onchange=function(){var fl=fin.files&&fin.files[0];if(!fl)return;say("Adding\u2026");addImageFile(fl,function(name,err){if(err){say(err,true);return}addToken("[img:"+name+"]")})};
  up.appendChild(fin);
  g.appendChild(field("Add an image from your computer",up,true));
- var wa=mk("div","upl"),win=document.createElement("input");
- win.type="text";win.placeholder="images/logo.png  or  https://...";win.spellcheck=false;
- function addAddress(){
-  var v=win.value.trim().replace(/^[\s"'\u201c\u201d\u2018\u2019]+|[\s"'\u201c\u201d\u2018\u2019]+$/g,"").replace(/ /g,"%20");   // quotes around a pasted address are ignored
-  if(!v)return;
-  if(!safeSrc(v)||/[\]*]/.test(v)){say("That is not an address this page can use. Use a web address starting with https:// or a file path.",true);return}
-  say("Checking the image\u2026");
-  testImage(v,function(ok,why){if(ok){say("");win.value="";addToken("[img:"+v+"]")}else say(why,true)});
+ var imgParts=mediaParts(f.text).filter(function(p){return p.t==="img"});
+ if(imgParts.length){
+  var sld=document.createElement("input");sld.type="range";sld.min=20;sld.max=300;sld.step=5;sld.value=Math.round(imgParts[0].mult*100);
+  var sval=mk("span","","");
+  function showVal(){sval.textContent=sld.value+"%"}
+  function applyImgScale(){
+   var v=Math.round(sld.value)/100;
+   f.text=f.text.replace(/\[(img|image):([^\]]+)\]/gi,function(m,t,name){return "["+t+":"+name.replace(/\s*\*\s*\d+(?:\.\d+)?\s*$/,"")+(v!==1?"*"+v:"")+"]"});
+   set.text=serialize(set.flaps);showVal();live();
+  }
+  sld.oninput=applyImgScale;sld.onchange=function(){refreshAll(i)};showVal();
+  var srow=mk("div","upl");srow.appendChild(sld);srow.appendChild(sval);
+  g.appendChild(field("Image size",srow,true));
  }
- win.onkeydown=function(e){if(e.key==="Enter"){e.preventDefault();addAddress()}};
- wa.appendChild(win);
- wa.appendChild(btn("Add",addAddress));
- g.appendChild(field("Or add an image by web address or file path",wa,true));
  mst.style.gridColumn="1 / -1";g.appendChild(mst);
  g.appendChild(mk("div","gh","Flap size"));
  g.appendChild(field("Flap width (px)",num(f,"fw",20,1600,5,function(){reconcileSizes(f,j,"fw");live()}),false,f.manual.fw));
@@ -2906,10 +1498,15 @@ function setBody(set,i,chips){
  var col=document.createElement("input");col.type="color";col.value="#38bdf8";col.title="Text colour for selection";col.onchange=function(){wrapSel("[color:"+this.value+"]","[/color]")};tools.appendChild(col);
  var sz=document.createElement("select");sz.title="Size for selection (% of flap text size)";["75%","125%","150%","200%"].forEach(function(x){var o=document.createElement("option");o.value=x;o.textContent=x;sz.appendChild(o)});sz.onchange=function(){wrapSel("[size:"+this.value+"]","[/size]")};tools.appendChild(sz);
  var fo=document.createElement("select");fo.title="Font for selection";FONTS.forEach(function(f){var o=document.createElement("option");o.value=f[0].split(",")[0].trim();o.textContent=f[1];fo.appendChild(o)});fo.onchange=function(){wrapSel("[font:"+this.value+"]","[/font]")};tools.appendChild(fo);
- var wrap=mk("div","bar");wrap.style.flexDirection="column";wrap.style.gap=".4rem";
+ var wrap=mk("div","bar");wrap.style.flexDirection="column";wrap.style.gap=".4rem";wrap.style.marginTop="0";
  wrap.appendChild(tools);
  wrap.appendChild(field("Sentence",ta,true));
- wrap.appendChild(mk("p","syntax",'Put "quotes" around words that share one flap. Words without quotes get a flap each. Use /" for a quote mark inside a flap. Style words inside a flap: [b]bold[/b], [i]italic[/i], [u]underline[/u], [s]strike[/s], [color:#38bdf8]colour[/color], [size:150%]bigger[/size], [font:Georgia]font[/font].'));
+ var sb=mk("div","bar");
+ sb.style.justifyContent="flex-end";
+ var allKeys=FLAP_KEYS.concat(SET_KEYS);
+ sb.appendChild(menu("Random sentence","random",allKeys,function(o){randomSet(set,o);refreshAll(i)},"Random values for the ticked items, on every flap of this sentence"));
+ sb.appendChild(menu("Default sentence","reset",allKeys,function(o){resetSet(set,o);refreshAll(i)},"Back to default for the ticked items, on every flap of this sentence"));
+ body.appendChild(sb);
  body.appendChild(wrap);
  renderFlapArea(fa,set,i,chips);
  body.appendChild(fa);
@@ -2924,12 +1521,6 @@ function setBody(set,i,chips){
  if(i<SETS.length-1)pbar.appendChild(btn("Same as below",function(){set.para=SETS[i+1].para;paraChanged(i)},"","Join the paragraph of the sentence below"));
  pbar.appendChild(btn("New paragraph here",function(){if(splitParaAt(i))paraChanged(i)},"","Start a new paragraph at this sentence (this sentence and the rest of its paragraph)"));
  body.appendChild(pbar);
- var sb=mk("div","bar");
- sb.style.marginTop="0";
- var allKeys=FLAP_KEYS.concat(SET_KEYS);
- sb.appendChild(menu("Random sentence","random",allKeys,function(o){randomSet(set,o);refreshAll(i)},"Random values for the ticked items, on every flap of this sentence"));
- sb.appendChild(menu("Default sentence","reset",allKeys,function(o){resetSet(set,o);refreshAll(i)},"Back to default for the ticked items, on every flap of this sentence"));
- body.appendChild(sb);
  return body;
 }
 
@@ -3037,7 +1628,7 @@ function renderPaste(set,i){
 /* ---------- import a batch of sentences ---------- */
 var importOpen=false,importText={text:"",json:""},importJson="",importWords="words",importRandom=false,importColourScope="flap",importUseSet=false,coloursOpen=false,coloursText="",coloursMsg=[],importMsg=[];
 var IMPORT_EXAMPLE='# one sentence per line. "quotes" join words into one flap, words without quotes get a flap each\n'+
- '"***REMOVED***" "?" "it is a ***REMOVED***"\n'+
+ '"hello" "[icon:star]" "world"\n'+
  '"Fast" "and" "simple" | hold=3000 gap=14\n'+
  '* card=#14746f color=#ffffff font=serif italic\n'+
  '"Lines under a star line share its settings"\n'+
@@ -3201,7 +1792,7 @@ function timingsToSets(list){
  });
 }
 function parseConfigBlock(t,res){
-  var re=/(?:^|\n)\s*var\s+(SETS|START_DEFAULTS|ASSETS|COLOURS|COLOUR_SCOPE)\s*=/g,m,marks=[],chunks={},a,d,as,cols,scp;
+  var re=/(?:^|\n)\s*var\s+(SETS|START_DEFAULTS|ASSETS|COLOURS|COLOUR_SCOPE|TIME_SCALE)\s*=/g,m,marks=[],chunks={},a,d,as,cols,scp,ts;
  try{
   if(/^\s*var\s/.test(t)){
    while((m=re.exec(t)))marks.push({name:m[1],from:m.index+m[0].length,at:m.index});
@@ -3212,6 +1803,7 @@ function parseConfigBlock(t,res){
    if(chunks.ASSETS)as=JSON.parse(chunks.ASSETS);
    if(chunks.COLOURS)cols=cleanColours(JSON.parse(chunks.COLOURS));
    if(chunks.COLOUR_SCOPE){try{scp=JSON.parse(chunks.COLOUR_SCOPE)}catch(e){scp=chunks.COLOUR_SCOPE.replace(/^["\']|["\']$/g,"")}if(["flap","sentence","paragraph"].indexOf(scp)<0)scp=null}
+   if(chunks.TIME_SCALE){try{ts=JSON.parse(chunks.TIME_SCALE)}catch(e){}}
   }else a=JSON.parse(t);
  }catch(e){
   res.warn.push("The settings code could not be read ("+e.message+"). Paste it exactly as \"Copy settings\" made it.");return res;
@@ -3223,6 +1815,7 @@ function parseConfigBlock(t,res){
  if(as)res.assets=cleanAssets(as);
   if(cols)res.colours=cols;
   if(scp)res.colourScope=scp;
+  if(ts)res.timeScale=ts;
   return res;
 }
 function parseBatch(text){
@@ -3287,7 +1880,7 @@ function runImport(replace){
   jsonR.sets.forEach(function(s){s.para=base+1+(typeof s.para==="number"?s.para:0)});
   textR.sets.forEach(function(s){s.para=base+(typeof s.para==="number"?s.para:0)});
  }
- var r={sets:jsonR.sets.concat(textR.sets),warn:[],defaults:jsonR.defaults||textR.defaults,assets:jsonR.assets||textR.assets,colours:(jsonR.colours&&jsonR.colours.length)?jsonR.colours:textR.colours,colourScope:jsonR.colourScope||textR.colourScope};
+ var r={sets:jsonR.sets.concat(textR.sets),warn:[],defaults:jsonR.defaults||textR.defaults,assets:jsonR.assets||textR.assets,colours:(jsonR.colours&&jsonR.colours.length)?jsonR.colours:textR.colours,colourScope:jsonR.colourScope||textR.colourScope,timeScale:jsonR.timeScale||textR.timeScale};
  jsonR.warn.forEach(function(w){r.warn.push("JSON: "+w)});
  textR.warn.forEach(function(w){r.warn.push("Text: "+w)});
  importMsg=r.warn.slice();
@@ -3302,6 +1895,7 @@ function runImport(replace){
  if(r.assets){mediaVer++;Object.keys(r.assets).forEach(function(k){delete IMGINFO["a:"+k]});}
  if(r.colours){COLOURS=r.colours}
  if(r.colourScope)COLOUR_SCOPE=r.colourScope;
+ if(r.timeScale){setTimeScale(r.timeScale);syncTimeSliders()}
  if(replace){SETS.length=0;if(r.defaults){Object.assign(DEFAULT,FACTORY,r.defaults)}}
  else if(r.defaults)importMsg.push("The default settings in the code were not applied. Use \"Replace all sentences\" to apply them too.");
  var scope=importColourScope||COLOUR_SCOPE;
@@ -3387,8 +1981,8 @@ function copySentenceJSON(b,set,i){
  function fb(){var a=document.createElement("textarea");a.value=code;document.body.appendChild(a);a.select();try{document.execCommand("copy");done()}catch(e){}a.remove()}
  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(code).then(done,fb);else fb();
 }
-var PLAYER_FACTORY="(function(global){\nfunction createRolodex(container,config){\nconfig=config||{};\nvar modeBtn=null,touchLastY=0;function markPlaying(){updateParaDots()}\nvar stageEl=document.createElement(\"div\");stageEl.className=\"stage\";stageEl.innerHTML='<div class=\"board\"><div class=\"rod\"></div></div>';container.appendChild(stageEl);\nvar SH=\"Helvetica Neue, Arial, sans-serif\", SG=\"Georgia, serif\", SM=\"Courier New, monospace\";\r\nvar SETS=config.sets||[];\r\nvar TILT=0;   // tilt of the board around the vertical axis. Negative: the right end comes toward you. Positive: the left end does.\r\nvar EYE=50;     // where you look from: 0 = left edge, 50 = straight in front of the middle, 100 = right edge\r\nvar HOLD=2600;  // default hold for new sentences\r\nvar GAP=10;     // default gap between flaps, px\r\nvar START_DEFAULTS=config.defaults||{}; // the default settings (\"Copy settings\" gives you this line too)\r\nvar STAGGER=450;// ms between flaps when new flaps are created by writing more words\r\nvar ASSETS=config.assets||{};\nvar COLOURS=config.colours||[];  // your predefined flap colours, added by you in Default settings (empty by default; \"Copy settings\" gives you this line too)\r\nvar COLOUR_SCOPE=\"flap\";  // how set colours are assigned by randomness/import: \"flap\" | \"sentence\" | \"paragraph\"\r\n/* ======================================================== */\r\n\r\nvar speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig=\"\",scrollScale=10,fullFall=true,offPaused=false,scrollAllowed=true,scrollFinishing=false,scrollFinishPos=0,scrollFinishIdx=0,pausedIntent=false,pausedEditIdx=-1;\r\nvar HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)\r\nvar RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.\r\nvar RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px\r\nvar CAM=900;    // distance from the eye to the board, px (the stage perspective)\r\nvar ringXs=[];  // x of every ring, from the left edge of the board\r\nvar stage=stageEl, board=stageEl.querySelector(\".board\"), rod=stageEl.querySelector(\".rod\"), editor=null;\r\nvar zoneEl=stage.parentElement;   // the sticky stage area: wheel/touch here scrubs in scroll mode\r\nrod.insertAdjacentHTML(\"afterbegin\",'<i class=\"rd t\"></i><i class=\"rd b\"></i>');\r\nvar cvBack=document.createElement(\"canvas\"), cvFront=document.createElement(\"canvas\");\r\ncvBack.className=cvFront.className=\"ringcv\";\r\nstage.insertBefore(cvBack,board);stage.appendChild(cvFront);\r\nvar meter=document.createElement(\"span\");\r\nmeter.style.cssText=\"position:absolute;visibility:hidden;white-space:nowrap\";\r\nboard.appendChild(meter);\r\nfunction div(c){var d=document.createElement(\"div\");d.className=c;return d}\r\n// a timer that stands still while paused\r\nfunction sleep(ms){return new Promise(function(res){\r\n var left=ms,last=performance.now();\r\n function tick(now){\r\n  if(!paused)left-=now-last;\r\n  last=now;\r\n  if(left<=0)res();else requestAnimationFrame(tick);\r\n }\r\n requestAnimationFrame(tick);\r\n})}\r\nvar pauseBtn=document.getElementById(\"pause\");\r\nfunction setPaused(p){\r\n paused=p;\r\n anims.forEach(function(a){try{if(p)a.pause();else a.play()}catch(e){}});\r\n Array.prototype.forEach.call(document.querySelectorAll(\"[data-pause]\"),function(b){b.textContent=p?\"Resume\":\"Pause\"});\r\n}\r\nfunction clone(o){return JSON.parse(JSON.stringify(o))}\r\nvar NORM_KEYS=[\"text\",\"size\",\"font\",\"weight\",\"italic\",\"underline\",\"strike\",\"color\",\"card\",\"fw\",\"fh\",\"start\",\"fall\",\"jiggle\"];\r\nvar FACTORY={text:\"\",size:44,font:SH,weight:700,italic:false,underline:false,strike:false,color:\"#f6f3ec\",card:\"#1c1c20\",fw:0,fh:0,start:0,fall:1500,jiggle:700,stagger:STAGGER,gap:GAP,hold:HOLD};\r\nvar DEFAULT=Object.assign({},FACTORY,START_DEFAULTS);   // the live default settings\r\ndelete DEFAULT.flapW;delete DEFAULT.flapH;   // older settings used % of the text size; flap size is now in px (0 = fit to the text when it is set)\r\n// manual = which values were set by hand. Values written in the config count as hand-set. Random and Default clear the mark.\r\n/* ---------- icons and images inside a flap ----------\r\n   A flap's text can hold [icon:name] and [img:name] next to ordinary words, e.g. \"[icon:star] Favourite\". They are drawn at the size of the text.\r\n   A flap that holds only icons / images fills the flap instead. Icons take the text colour. [img:name*2] makes one twice as big.\r\n   An image is the name of an uploaded image (ASSETS), a web address, or a file path. Only these forms are accepted, never raw markup. */\r\nvar CIRC=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0\";\r\nvar ICONS={   // \"f\" = solid shape, \"s\" = line drawing; every path is on a 24 x 24 grid\r\n star:[\"f\",\"M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.7L12 17.5l-5.9 3.3 1.3-6.7-4.9-4.6 6.6-.8z\"],\r\n heart:[\"f\",\"M12 20.7C5.2 15.8 3 12.4 3 9.1 3 6.3 5.1 4.3 7.6 4.3c1.7 0 3.3.9 4.4 2.5 1.1-1.6 2.7-2.5 4.4-2.5 2.5 0 4.6 2 4.6 4.8 0 3.3-2.2 6.7-9 11.6z\"],\r\n bolt:[\"f\",\"M13.5 2L4.5 13.5h6.2L9.5 22l9-11.5h-6.2z\"],\r\n moon:[\"f\",\"M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z\"],\r\n play:[\"f\",\"M7 4.5v15l13-7.5z\"],\r\n pause:[\"f\",\"M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z\"],\r\n check:[\"s\",\"M4.5 12.5l5 5 10-11\"],\r\n cross:[\"s\",\"M5.5 5.5l13 13M18.5 5.5l-13 13\"],\r\n plus:[\"s\",\"M12 4.5v15M4.5 12h15\"],\r\n minus:[\"s\",\"M4.5 12h15\"],\r\n \"arrow-right\":[\"s\",\"M4 12h15M13 6l6 6-6 6\"],\r\n \"arrow-left\":[\"s\",\"M20 12H5M11 6l-6 6 6 6\"],\r\n \"arrow-up\":[\"s\",\"M12 20V5M6 11l6-6 6 6\"],\r\n \"arrow-down\":[\"s\",\"M12 4v15M6 13l6 6 6-6\"],\r\n help:[\"s\",CIRC,\"M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.1 1-1.1 1.8\",\"M12 16.6h.01\"],\r\n info:[\"s\",CIRC,\"M12 11v5.5\",\"M12 7.8h.01\"],\r\n warning:[\"s\",\"M12 3.5l9.5 17h-19z\",\"M12 10v5\",\"M12 17.8h.01\"],\r\n sun:[\"s\",\"M16 12a4 4 0 1 0-8 0a4 4 0 1 0 8 0\",\"M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8\"],\r\n globe:[\"s\",CIRC,\"M3 12h18\",\"M12 3c2.8 2.6 4.2 5.6 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3z\"],\r\n smile:[\"s\",CIRC,\"M8.5 14.5c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2\",\"M9 9.5h.01\",\"M15 9.5h.01\"],\n laugh:[\"s\",CIRC,\"M7.5 10.2c.8-1.1 1.7-1.1 2.5 0M14 10.2c.8-1.1 1.7-1.1 2.5 0\",\"M8 13.5h8c0 2.8-1.8 4.5-4 4.5s-4-1.7-4-4.5z\",\"M9.8 16.1c.6.8 1.4 1.2 2.2 1.2s1.6-.4 2.2-1.2\"],\n sad:[\"s\",CIRC,\"M9 9.5h.01\",\"M15 9.5h.01\",\"M8.5 17c1-1.8 2.2-2.7 3.5-2.7s2.5.9 3.5 2.7\",\"M17.6 9.2c.7 1 1.1 1.6 1.1 2.3a1.1 1.1 0 1 1-2.2 0c0-.7.4-1.3 1.1-2.3z\"],\r\n clock:[\"s\",CIRC,\"M12 7v5l3.5 2\"],\r\n home:[\"s\",\"M3.5 11L12 3.5l8.5 7.5\",\"M5.5 9.5v11h4.5v-6h4v6h4.5v-11\"],\r\n mail:[\"s\",\"M3 6h18v12H3z\",\"M3.5 7l8.5 6.5L20.5 7\"],\r\n search:[\"s\",\"M16.5 10.5a6 6 0 1 0-12 0a6 6 0 1 0 12 0\",\"M15 15l5.5 5.5\"],\r\n lock:[\"s\",\"M5.5 11h13v9.5h-13z\",\"M8.5 11V8a3.5 3.5 0 0 1 7 0v3\"],\r\n user:[\"s\",\"M15.5 8a3.5 3.5 0 1 0-7 0a3.5 3.5 0 1 0 7 0\",\"M4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5\"],\r\n bell:[\"s\",\"M6 17v-6a6 6 0 0 1 12 0v6l1.5 2h-15z\",\"M10 21.5h4\"],\r\n camera:[\"s\",\"M3 8h4l1.5-2.5h7L17 8h4v12H3z\",\"M16 14a4 4 0 1 0-8 0a4 4 0 1 0 8 0\"],\r\n bookmark:[\"s\",\"M6 3.5h12v17.5l-6-4.5-6 4.5z\"],\r\n flag:[\"s\",\"M5.5 21V4\",\"M5.5 4.5h12l-2.5 4 2.5 4h-12\"],\r\n eye:[\"s\",\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\",\"M15 12a3 3 0 1 0-6 0a3 3 0 1 0 6 0\"],\r\n pin:[\"s\",\"M12 21.5s-6.5-6-6.5-11.5a6.5 6.5 0 0 1 13 0c0 5.5-6.5 11.5-6.5 11.5z\",\"M14.5 10a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0\"],\r\n chat:[\"s\",\"M4 5h16v11h-9.5L6 20v-4H4z\"],\r\n code:[\"s\",\"M8 7l-5 5 5 5\",\"M16 7l5 5-5 5\"],\r\n window:[\"s\",\"M3 5h18v14H3z\",\"M3 9.5h18\"],\r\n image:[\"s\",\"M3 5h18v14H3z\",\"M3 16.5l5-5 4 4 3-3 6 5\",\"M9.5 9.2a1.2 1.2 0 1 0-2.4 0a1.2 1.2 0 1 0 2.4 0\"]\r\n};\r\nvar SVGNS=\"http://www.w3.org/2000/svg\",INLINE_EM=1.2,MAX_SIDE=640;\r\nvar MEDIA_TEST=/\\[(icon|img|image):/i,STYLE_TEST=/\\[(?:\\/?(?:b|i|u|s|color|size|font)(?::[^\\]]+)?)\\]/i,IMGINFO={},mediaVer=0,mediaTimer=0;\r\nfunction iconDef(name){var k=String(name).trim().toLowerCase().replace(/\\s+/g,\"-\");return Object.prototype.hasOwnProperty.call(ICONS,k)?ICONS[k]:null}\r\n// a web address (https), an embedded image, or a plain file path. Anything else (javascript:, blob:, markup...) is refused.\r\nfunction safeSrc(s){\r\n s=String(s).trim();\r\n if(/^data:image\\/(png|jpe?g|gif|webp|avif|bmp|svg\\+xml)[;,]/i.test(s))return s;\r\n if(/^https?:\\/\\//i.test(s))return s;\r\n if(/^[a-z][a-z0-9+.-]*:/i.test(s)||/^\\/\\//.test(s)||/[<>\"'`\\\\\\s]/.test(s))return \"\";\r\n return s;\r\n}\r\nfunction mediaRef(name){\r\n if(Object.prototype.hasOwnProperty.call(ASSETS,name))return {key:\"a:\"+name,src:ASSETS[name]};\r\n var s=safeSrc(name);return s?{key:\"u:\"+s,src:s}:null;\r\n}\r\n// aspect of an SVG from its viewBox: browsers report wildly different natural sizes for a viewBox-only SVG\r\n// (300x70, 300x150, 0x0...), so the viewBox ratio is the only reliable one. Data URLs only; 0 = unknown.\r\nfunction svgAspect(src){\r\n var s=String(src||\"\"),m;\r\n if(!/^data:image\\/svg\\+xml/i.test(s))return 0;\r\n if(/;base64,/.test(s)){try{s=atob(s.slice(s.indexOf(\",\")+1))}catch(e){return 0}}\r\n else{try{s=decodeURIComponent(s.slice(s.indexOf(\",\")+1))}catch(e){return 0}}\r\n m=s.match(/<svg[^>]*\\bviewBox\\s*=\\s*[\"']?\\s*([-\\d.]+)[\\s,]+([-\\d.]+)[\\s,]+([-\\d.]+)[\\s,]+([-\\d.]+)/i);\r\n if(!m)return 0;\r\n var w=parseFloat(m[3]),h=parseFloat(m[4]);\r\n return w>0&&h>0?w/h:0;\r\n}\r\nfunction imgInfo(ref){\r\n var i=IMGINFO[ref.key];if(i)return i;\r\n i=IMGINFO[ref.key]={w:1,h:1,ok:false,done:false};\r\n var im=new Image();\r\n im.onload=function(){i.w=im.naturalWidth||1;i.h=im.naturalHeight||1;var a=svgAspect(ref.src);if(a){if(im.naturalWidth)i.h=Math.max(1,Math.round(im.naturalWidth/a));else{i.w=Math.round(a*100);i.h=100}}i.ok=true;i.done=true;mediaReady()};\r\n im.onerror=function(){i.done=true;mediaReady()};\r\n im.src=ref.src;return i;\r\n}\r\n// an image finished loading: flaps whose size is \"fit to the content\" are fitted again, and the board is redrawn\r\nfunction mediaReady(){\r\n clearTimeout(mediaTimer);\r\n mediaTimer=setTimeout(function(){\r\n  mediaVer++;\r\n  SETS.forEach(function(s){s.flaps.forEach(function(f){\r\n   if(!MEDIA_TEST.test(f.text))return;\r\n   if(!f.manual.fw&&DEFAULT.fw<=0)f.fw=defVal(f,\"fw\");\r\n   if(!f.manual.fh&&DEFAULT.fh<=0)f.fh=defVal(f,\"fh\");\r\n  })});\r\n  Array.prototype.forEach.call(document.querySelectorAll(\".chip\"),function(c){if(c.__f)fillChip(c,c.__f)});\r\n  refreshRows();\r\n },40);\r\n}\r\n// \"a [icon:star] b [img:logo*2]\" -> [{t:\"text\"},{t:\"icon\",name,mult},...]\r\nfunction mediaParts(text){\r\n var out=[],last=0,m,mm,name,mult,stack=[],re=/\\/[\\[\\]]|\\[(icon|img|image):([^\\]]+)\\]|\\[\\/(b|i|u|s|color|size|font)\\]|\\[(b|i|u|s|color|size|font)(?::([^\\]]+))?\\]/gi;\r\n function eff(){var s={},u=false,st=false;stack.forEach(function(e){Object.keys(e.o).forEach(function(k){if(k!==\"_u\"&&k!==\"_s\")s[k]=e.o[k]});if(e.o._u)u=true;if(e.o._s)st=true});if(u||st)s.textDecoration=((u?\"underline \":\"\")+(st?\"line-through\":\"\")).trim();return s}\r\n function pushText(str){if(str)out.push({t:\"text\",s:str,style:eff()})}\r\n while((m=re.exec(text))){\r\n  if(m[0].charAt(0)===\"/\"){pushText(text.slice(last,m.index));pushText(m[0].charAt(1));last=m.index+2;continue}   // /[ and /] are literal brackets\r\n  pushText(text.slice(last,m.index));\r\n  if(m[1]){\r\n   name=m[2].trim();mult=1;mm=name.match(/^(.*?)\\s*\\*\\s*(\\d+(?:\\.\\d+)?)$/);\r\n   if(mm){name=mm[1];mult=Math.max(.2,Math.min(10,parseFloat(mm[2])))}\r\n   out.push({t:m[1].toLowerCase()===\"icon\"?\"icon\":\"img\",name:name,mult:mult,style:eff()});\r\n  }else if(m[3]){\r\n   var tag=m[3].toLowerCase(),i;\r\n   for(i=stack.length-1;i>=0;i--)if(stack[i].tag===tag){stack.length=i;break}\r\n  }else{\r\n   var tag2=m[4].toLowerCase(),val=(m[5]||\"\").trim(),o={},sv;\r\n   if(tag2===\"b\")o.fontWeight=\"900\";\r\n   else if(tag2===\"i\")o.fontStyle=\"italic\";\r\n   else if(tag2===\"u\")o._u=true;\r\n   else if(tag2===\"s\")o._s=true;\r\n   else if(tag2===\"color\"&&val&&!/[\"';{}<>]|url\\s*\\(|expression/i.test(val))o.color=val;\r\n   else if(tag2===\"size\"&&(sv=val.match(/^(\\d+(?:\\.\\d+)?)%?$/)))o.fontSize=Math.max(50,Math.min(300,parseFloat(sv[1])))+\"%\";\r\n   else if(tag2===\"font\"&&/^[a-zA-Z0-9 ,.'-]+$/.test(val))o.fontFamily=val;\r\n   stack.push({tag:tag2,o:o});\r\n  }\r\n  last=m.index+m[0].length;\r\n }\r\n pushText(text.slice(last));\r\n return out;\r\n}\r\nfunction isMediaOnly(ps){var any=false,i;for(i=0;i<ps.length;i++){if(ps[i].t===\"text\"){if(ps[i].s.trim())return false}else any=true}return any}\r\nfunction iconSvg(def,em){\r\n var svg=document.createElementNS(SVGNS,\"svg\"),fill=def[0]===\"f\",i,pa;\r\n svg.setAttribute(\"viewBox\",\"0 0 24 24\");svg.setAttribute(\"aria-hidden\",\"true\");svg.setAttribute(\"class\",\"mx ic\");\r\n svg.style.width=svg.style.height=em+\"em\";\r\n svg.setAttribute(\"fill\",fill?\"currentColor\":\"none\");svg.setAttribute(\"stroke\",\"currentColor\");\r\n svg.setAttribute(\"stroke-width\",fill?\"1.2\":\"2\");svg.setAttribute(\"stroke-linecap\",\"round\");svg.setAttribute(\"stroke-linejoin\",\"round\");\r\n for(i=1;i<def.length;i++){pa=document.createElementNS(SVGNS,\"path\");pa.setAttribute(\"d\",def[i]);svg.appendChild(pa)}\r\n return svg;\r\n}\r\n// one icon or image. When only measuring, an empty box of the same size stands in for it.\r\nfunction mediaEl(p,measure){\r\n var h=INLINE_EM*p.mult,w=h,def=null,ref=null,info=null,e,broken=false;\r\n if(p.t===\"icon\"){def=iconDef(p.name);if(!def)broken=true}\r\n else{ref=mediaRef(p.name);if(!ref)broken=true;else{info=imgInfo(ref);if(info.ok)w=h*info.w/info.h;else if(info.done)broken=true}}\r\n if(measure||(!broken&&p.t===\"img\"&&!info.done)){e=document.createElement(\"span\");e.className=\"mx\";e.style.width=w+\"em\";e.style.height=h+\"em\";return e}\r\n if(broken){e=iconSvg(ICONS.image,h);e.style.opacity=\".45\";return e}\r\n if(p.t===\"icon\")return iconSvg(def,h);\r\n e=document.createElement(\"img\");e.className=\"mx\";e.src=ref.src;e.alt=p.name;e.draggable=false;\r\n e.style.width=w+\"em\";e.style.height=h+\"em\";return e;\r\n}\r\n// put a flap's text (with its icons and images) into an element\r\nfunction fillContent(el,text,measure){\r\n text=text||\" \";\r\n if(!MEDIA_TEST.test(text)&&!STYLE_TEST.test(text)){el.textContent=text.replace(/\\/([\\[\\]])/g,\"$1\");el.classList.remove(\"mo\");el.__ck=\"\";return}\r\n var key=(measure?\"m\":\"r\")+\"\\u0001\"+mediaVer+\"\\u0001\"+text,ps,mo;\r\n if(el.__ck===key)return;\r\n el.__ck=key;el.textContent=\"\";\r\n ps=mediaParts(text);mo=isMediaOnly(ps);el.classList.toggle(\"mo\",mo);\r\n ps.forEach(function(p){\r\n  var node;\r\n  if(p.t===\"text\"){if(mo&&!p.s.trim())return;node=document.createTextNode(p.s)}\r\n  else node=mediaEl(p,measure);\r\n  var st=p.style;\r\n  if(st&&Object.keys(st).length){\r\n   var sp=document.createElement(\"span\");\r\n   Object.keys(st).forEach(function(k){sp.style[k]=st[k];if(sp.style[k]===\"\")sp.style.removeProperty(k)});\r\n   sp.appendChild(node);el.appendChild(sp);\r\n  }else el.appendChild(node);\r\n });\r\n}\r\n// names of the images that the sentences actually use (only those are saved by \"Copy settings\")\r\nfunction usedAssets(){\r\n var out={};\r\n SETS.forEach(function(s){s.flaps.forEach(function(f){mediaParts(f.text).forEach(function(p){if(p.t===\"img\"&&Object.prototype.hasOwnProperty.call(ASSETS,p.name))out[p.name]=ASSETS[p.name]})})});\r\n return out;\r\n}\r\nfunction uniqueAssetName(file){\r\n var base=String(file||\"image\").replace(/\\.[^.]*$/,\"\").toLowerCase().replace(/[^a-z0-9_-]+/g,\"-\").replace(/^-+|-+$/g,\"\").slice(0,40)||\"image\",n=base,i=2;\r\n while(Object.prototype.hasOwnProperty.call(ASSETS,n))n=base+\"-\"+(i++);\r\n return n;\r\n}\r\nvar lastCsp=\"\";\r\ndocument.addEventListener(\"securitypolicyviolation\",function(e){lastCsp=e.blockedURI||e.violatedDirective||\"blocked\"});\r\n// load an address once to see whether it really shows: cb(true) or cb(false, reason in plain words)\r\nfunction testImage(src,cb){\r\n var im=new Image();lastCsp=\"\";\r\n im.onload=function(){cb(true)};\r\n im.onerror=function(){setTimeout(function(){\r\n  cb(false,lastCsp\r\n   ?\"This page is not allowed to show pictures from other websites, so web addresses cannot work here. Upload the picture from your computer instead. (In the downloadable project folder, web addresses work.)\"\r\n   :\"That image could not be loaded. Check the address, or the website may not let other pages use its pictures. You can save the picture and upload it instead.\");\r\n },60)};\r\n im.src=src;\r\n}\r\n// an image picked in the editor: made smaller if it is big, then kept inside the settings as text\r\nfunction addImageFile(file,done){\r\n if(!/^image\\//.test(file.type)){done(null,\"That file is not an image.\");return}\r\n var rd=new FileReader();\r\n rd.onerror=function(){done(null,\"The file could not be read.\")};\r\n rd.onload=function(){\r\n  var url=String(rd.result),im=new Image(),name;\r\n  im.onerror=function(){done(null,\"That image could not be opened.\")};\r\n  im.onload=function(){\r\n   var cv,c,s,w,h,jpg=/jpe?g/.test(file.type),out;\r\n   if(/svg/.test(file.type)){\r\n    if(url.length>400000){done(null,\"That SVG is too large (limit about 400 KB).\");return}\r\n    out=url;w=im.naturalWidth||100;h=im.naturalHeight||100;var sAsp=svgAspect(url);if(sAsp){w=Math.round(sAsp*100);h=100}   // viewBox ratio, not the browser's natural size (see svgAspect)\r\n   }else{\r\n    s=Math.min(1,MAX_SIDE/Math.max(im.naturalWidth,im.naturalHeight,1));\r\n    w=Math.max(1,Math.round(im.naturalWidth*s));h=Math.max(1,Math.round(im.naturalHeight*s));\r\n    cv=document.createElement(\"canvas\");cv.width=w;cv.height=h;c=cv.getContext(\"2d\");\r\n    if(jpg){c.fillStyle=\"#ffffff\";c.fillRect(0,0,w,h)}\r\n    c.drawImage(im,0,0,w,h);\r\n    out=jpg?cv.toDataURL(\"image/jpeg\",.86):cv.toDataURL(\"image/webp\",.86);\r\n    if(!jpg&&out.indexOf(\"data:image/webp\")!==0)out=cv.toDataURL(\"image/png\");\r\n   }\r\n   name=uniqueAssetName(file.name);ASSETS[name]=out;\r\n   IMGINFO[\"a:\"+name]={w:w,h:h,ok:true,done:true};\r\n   done(name);\r\n  };\r\n  im.src=url;\r\n };\r\n rd.readAsDataURL(file);\r\n}\r\n\r\nfunction norm(f){\r\n // older settings: flap size was a % of the size fitted to the text. Turn it into px once.\r\n if(f.flapW!==undefined||f.flapH!==undefined){\r\n  var ft=fitBox(f);\r\n  if(f.fw===undefined&&f.flapW!==undefined)f.fw=Math.round(ft.w*f.flapW/100);\r\n  if(f.fh===undefined&&f.flapH!==undefined)f.fh=Math.round(ft.h*f.flapH/100);\r\n  if(f.manual){if(f.manual.flapW)f.manual.fw=true;if(f.manual.flapH)f.manual.fh=true}\r\n  delete f.flapW;delete f.flapH;\r\n  if(f.manual){delete f.manual.flapW;delete f.manual.flapH}\r\n }\r\n if(!f.manual){f.manual={};NORM_KEYS.forEach(function(k){if(k!==\"text\"&&f[k]!==undefined)f.manual[k]=true})}\r\n NORM_KEYS.forEach(function(k){if(f[k]===undefined)f[k]=defVal(f,k,0)});\r\n}\r\n// the flap size that fits the text at its current text size and font: width = text + padding, height = 2.6 x text size\r\nfunction fitBox(f){return {w:Math.round(cardWidth(f,1)),h:Math.round(f.size*2.6)}}\r\n// the default value of one setting for one flap. Flap width / height: the default if one is set, otherwise fitted to the text.\r\nfunction defVal(f,k,j){\r\n if(k===\"start\")return j*DEFAULT.stagger;\r\n if(k===\"fw\"||k===\"fh\")return DEFAULT[k]>0?DEFAULT[k]:fitBox(f)[k===\"fw\"?\"w\":\"h\"];\r\n return DEFAULT[k];\r\n}\r\nfunction newFlap(text){var f={manual:{}};NORM_KEYS.forEach(function(k){if(k!==\"fw\"&&k!==\"fh\")f[k]=DEFAULT[k]});f.text=text;f.fw=defVal(f,\"fw\");f.fh=defVal(f,\"fh\");return f}\r\n// \"a b\" c d  ->  [\"a b\",\"c\",\"d\"]   (quotes group words, /\" is a literal quote)\r\nfunction parseSentence(str){\r\n var out=[],cur=\"\",inQ=false,p,ch;\r\n function push(){cur=cur.trim();if(cur)out.push(cur);cur=\"\"}\r\n for(p=0;p<str.length;p++){\r\n  ch=str[p];\r\n  if(ch===\"/\"&&str[p+1]==='\"'){cur+='\"';p++;continue}\r\n  if(ch==='\"'){push();inQ=!inQ;continue}\r\n  if(!inQ&&/\\s/.test(ch)){push();continue}\r\n  cur+=ch;\r\n }\r\n push();return out;\r\n}\r\n// plain text lines: a comma ends a flap, a double comma is a literal comma. Everything else is kept as written.\r\nfunction plainSplit(str){\r\n var out=[],cur=\"\",p,ch;\r\n function push(){cur=cur.replace(/\\s+/g,\" \").trim();if(cur)out.push(cur);cur=\"\"}\r\n for(p=0;p<str.length;p++){\r\n  ch=str[p];\r\n  if(ch===\",\"&&str[p+1]===\",\"){cur+=\",\";p++;continue}\r\n  if(ch===\",\"){push();continue}\r\n  cur+=ch;\r\n }\r\n push();return out;\r\n}\r\nfunction serialize(flaps){return flaps.map(function(f){return '\"'+f.text.replace(/\"/g,'/\"')+'\"'}).join(\" \")}\r\n// new list of flaps for the written parts; flaps that are still there keep their style\r\nfunction reconcile(old,parts){\r\n var n=old.length,m=parts.length,L=[],i,j;\r\n for(i=0;i<=n;i++){L.push([]);for(j=0;j<=m;j++)L[i].push(0)}\r\n for(i=n-1;i>=0;i--)for(j=m-1;j>=0;j--)L[i][j]=old[i].text===parts[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);\r\n var out=[],go=[],gn=[];\r\n function flush(){\r\n  if(go.length===1&&gn.length>1){   // one flap cut into pieces: share its width in proportion to each piece's text\r\n   var o=go[0],used=0,tot=0,totalW=o.fw,fits=gn.map(function(t){var tf=clone(o);tf.text=t;return cardWidth(tf,1)});\r\n   fits.forEach(function(w){tot+=w});\r\n   gn.forEach(function(t,x){\r\n    var wf=x<gn.length-1?Math.max(20,Math.round(totalW*fits[x]/tot)):Math.max(20,totalW-used);used+=wf;\r\n    var c=x?clone(o):o;c.text=t;c.fw=wf;\r\n    if(x){c.start=out[out.length-1].start+DEFAULT.stagger;delete c.manual.start;if(!o.manual.fw)delete c.manual.fw}\r\n    out.push(c);\r\n   });\r\n  }else if(go.length>1&&gn.length===1){   // pieces joined into one flap: the widths add up, first piece keeps its style\r\n   var m=go[0],sum=0;go.forEach(function(g){sum+=g.fw});\r\n   m.text=gn[0];m.fw=sum;if(!go.every(function(g){return g.manual&&g.manual.fw}))delete m.manual.fw;\r\n   out.push(m);\r\n  }else{\r\n   gn.forEach(function(t,x){\r\n    if(go[x]){var p=go[x];p.text=t;if(!p.manual.fw)p.fw=defVal(p,\"fw\");out.push(p)}\r\n    else{var tp=out.length?out[out.length-1]:old[0],c=tp?clone(tp):newFlap(t);c.text=t;if(tp){c.start=tp.start+DEFAULT.stagger;delete c.manual.start;delete c.manual.fw;delete c.manual.fh;c.fw=defVal(c,\"fw\");c.fh=defVal(c,\"fh\")}out.push(c)}\r\n   });\r\n  }\r\n  go=[];gn=[];\r\n }\r\n i=0;j=0;\r\n while(i<n&&j<m){\r\n  if(old[i].text===parts[j]&&L[i][j]===L[i+1][j+1]+1){flush();out.push(old[i]);i++;j++}\r\n  else if(L[i+1][j]>=L[i][j+1])go.push(old[i++]);\r\n  else gn.push(parts[j++]);\r\n }\r\n while(i<n)go.push(old[i++]);while(j<m)gn.push(parts[j++]);\r\n flush();return out;\r\n}\r\nfunction prepSet(set){\r\n set.flaps.forEach(norm);\r\n if(!set.manual){set.manual={};[\"gap\",\"hold\"].forEach(function(k){if(set[k]!==undefined)set.manual[k]=true})}\r\n if(set.gap===undefined)set.gap=DEFAULT.gap;if(set.hold===undefined)set.hold=DEFAULT.hold;\r\n if(typeof set.text!==\"string\")set.text=serialize(set.flaps);\r\n else{var pr=parseSentence(set.text);if(pr.length)set.flaps=reconcile(set.flaps,pr)}\r\n}\r\nSETS.forEach(prepSet);\r\nfunction styleText(el,f,px){\r\n el.style.fontFamily=f.font;el.style.fontWeight=f.weight;el.style.fontStyle=f.italic?\"italic\":\"normal\";\r\n el.style.textDecoration=(f.underline?\"underline \":\"\")+(f.strike?\"line-through\":\"\");\r\n el.style.fontSize=px+\"px\";el.style.color=f.color;\r\n}\r\nfunction cardWidth(f,scale){\r\n styleText(meter,f,f.size*scale);fillContent(meter,f.text,true);\r\n return Math.ceil(meter.offsetWidth)+f.size*scale*.9;\r\n}\r\n// size of the flap itself: its own width and height, not tied to the text size\r\nfunction dims(f,scale){return {w:f.fw*scale,h:f.fh*scale}}\r\n// the text size to draw: the chosen size, made smaller only when the text would not fit inside the flap\r\nfunction fitPx(f,d,scale){\r\n var px=f.size*scale,pad=Math.min(.9*d.h/2.6,d.w*.3);   // side padding follows the flap, not the text size, so a bigger text size never makes the text smaller\r\n fillContent(meter,f.text,true);\r\n if(meter.classList.contains(\"mo\")){   // only icons / images: they fill the flap (a margin of 2% all round) instead of following the text size\r\n  styleText(meter,f,100);\r\n  if(meter.offsetWidth>0&&meter.offsetHeight>0)return Math.max(4,100*Math.min(d.w*.96/meter.offsetWidth,d.h*.96/meter.offsetHeight));\r\n  return px;\r\n }\r\n styleText(meter,f,px);\r\n var tw=meter.offsetWidth,th=meter.offsetHeight,sc=1;\r\n if(tw>0)sc=Math.min(sc,(d.w-pad)/tw);\r\n if(th>0)sc=Math.min(sc,d.h*.8/th);\r\n return px*Math.max(.05,sc);\r\n}\r\n/* ---------- board ---------- */\r\nfunction applySizes(){\r\n rows.forEach(function(r){\r\n  r.el.style.paddingTop=((maxSH||maxH*k)+hang)+\"px\";   // every row hangs from the same rod line, whatever its own scale\r\n  r.slots.forEach(function(s){\r\n   var d=dims(s.f,setK[r.i]||1);\r\n   styleText(s.txt,s.f,fitPx(s.f,d,setK[r.i]||1));\r\n   s.el.style.height=d.h+\"px\";\r\n   s.el.style.width=d.w+\"px\";\r\n   s.el.style.margin=\"0 \"+(r.set.gap/2*(setK[r.i]||1))+\"px\";\r\n  });\r\n });\r\n if(ringsOn)rows.forEach(placeHoles);\r\n}\r\n// the slot each ring passes through, on both faces of a flap, at the height of the ring wire\r\nfunction placeHoles(r){\r\n r.slots.forEach(function(s){\r\n  Array.prototype.forEach.call(s.el.querySelectorAll(\".hole\"),function(h){h.remove()});\r\n  var l=s.el.offsetLeft,w=s.el.offsetWidth;\r\n  ringXs.forEach(function(x){\r\n   var rel=x-l;\r\n   if(rel<10||rel>w-10)return;\r\n   [[\"front\",s.front],[\"back\",s.back]].forEach(function(pair){\r\n    var h=document.createElement(\"i\");h.className=\"hole \"+pair[0];h.style.left=rel+\"px\";h.style.width=Math.max(4,13*axisScale)+\"px\";h.style.height=Math.max(3,8*axisScale)+\"px\";h.style.marginLeft=(-Math.max(4,13*axisScale)/2)+\"px\";var ht=Math.max(1,(RC-HANG)*axisScale-4);if(pair[0]===\"front\")h.style.top=ht+\"px\";else h.style.bottom=ht+\"px\";\r\n    pair[1].insertBefore(h,pair[1].firstChild);\r\n   });\r\n  });\r\n });\r\n}\r\nfunction layout(){\r\n board.appendChild(rod);\r\n board.style.transform=\"rotateY(\"+TILT+\"deg)\";\r\n stage.style.perspectiveOrigin=EYE+\"% 10%\";\r\n var widest=0;maxH=0;setK=[];setH=[];\r\n SETS.forEach(function(set,i){\r\n  var t=0,mh=0;set.flaps.forEach(function(f){var d=dims(f,1);t+=d.w+set.gap;mh=Math.max(mh,d.h)});\r\n  setH[i]=mh;maxH=Math.max(maxH,mh);widest=Math.max(widest,Math.min(t,window.innerWidth-48-(paraDotsOn?128:0)));\r\n  setK[i]=Math.min(1,(window.innerWidth-48-(paraDotsOn?128:0))/Math.max(1,t));\r\n });\r\n k=1;\r\n // the angle swings one end toward you and makes it bigger: shrink every sentence by the same extra factor until both ends of the axis stay on screen\r\n var avail=(document.documentElement.clientWidth-16)/2;\r\n while(k>.12&&extent(Math.ceil(widest*k)+36)>avail)k*=.97;\r\n SETS.forEach(function(set,i){setK[i]*=k});\r\n maxSH=0;var minSH=1e9;SETS.forEach(function(set,i){var sh=setH[i]*setK[i];maxSH=Math.max(maxSH,sh);minSH=Math.min(minSH,sh)});\r\n boardW=Math.ceil(widest*k);\r\n axisScale=Math.max(.15,Math.min(k,.5*minSH/(ringsOn?28:16)));\r\n hang=ringsOn?HANG*axisScale:0;\r\n board.style.setProperty(\"--hang\",hang+\"px\");\r\n board.style.setProperty(\"--rest\",ringsOn?\"186deg\":\"180deg\");   // with rings the flaps lean back a little while they wait\r\n board.classList.toggle(\"rings\",ringsOn);\r\n board.style.width=boardW+\"px\";\r\n boardH=2*maxSH+hang;board.style.height=boardH+\"px\";\r\n rod.classList.toggle(\"classic\",!ringsOn);\r\n rod.style.height=((ringsOn?28:16)*axisScale)+\"px\";\r\n rod.style.setProperty(\"--rr\",((ringsOn?14:8)*axisScale)+\"px\");\r\n rod.style.left=(-((ringsOn?18:12)*axisScale))+\"px\";\r\n rod.style.right=(-((ringsOn?18:12)*axisScale))+\"px\";\r\n rod.style.top=(maxSH-(ringsOn?14:8)*axisScale)+\"px\";\r\n // follow the angle: the shadow of the rod slides with the light\r\n rod.style.setProperty(\"--shx\",(-TILT*.1).toFixed(1)+\"px\");\r\n // the end that comes toward you gets taller too: leave room for it above and below\r\n var Tr=TILT*Math.PI/180,zn=Math.abs((boardW/2+18)*Math.sin(Tr)),mag=CAM/Math.max(200,CAM-zn);\r\n stage.style.margin=Math.round(Math.max(0,(mag-1)*boardH/2))+\"px 0\";\r\n buildRings();\r\n applySizes();\r\n}\r\n// how far from the middle of the page the axis (with its end balls) reaches once it is turned and seen in perspective\r\nfunction extent(W){\r\n var T=TILT*Math.PI/180,ex=(EYE/100-.5)*W,m=0;\r\n [-1,1].forEach(function(sd){var x=sd*(W/2+22),xw=x*Math.cos(T),zw=-x*Math.sin(T),d=Math.max(200,CAM-zw);m=Math.max(m,Math.abs(ex+(xw-ex)*CAM/d))});\r\n return m;\r\n}\r\n// rings: about one every 75px along the whole axis, the first and last close to the ends\r\nfunction buildRings(){\r\n var n=ringsOn?Math.max(6,Math.min(18,Math.round(boardW/75)+1)):0,ex=(ringsOn?18:12)*axisScale,rodW=boardW+2*ex;\r\n ringN=n;ringXs=[];\r\n  for(var j=0;j<n;j++)ringXs.push(-ex+(8+84*j/(n-1))/100*rodW);\r\n drawRings();\r\n}\r\nfunction sizeCanvas(c,x0,y0,w,h){\r\n var d=window.devicePixelRatio||1,x;\r\n c.style.left=x0+\"px\";c.style.top=y0+\"px\";c.style.width=w+\"px\";c.style.height=h+\"px\";\r\n c.width=Math.max(1,Math.round(w*d));c.height=Math.max(1,Math.round(h*d));\r\n x=c.getContext(\"2d\");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);x.lineCap=\"round\";return x;\r\n}\r\nfunction mixHex(a,b,t){\r\n var r=[1,3,5].map(function(o){var x=parseInt(a.substr(o,2),16),y=parseInt(b.substr(o,2),16);return Math.round(x+(y-x)*t)});\r\n return \"rgb(\"+r[0]+\",\"+r[1]+\",\"+r[2]+\")\";\r\n}\r\n// Everything on the axis is placed in the board's own 3D frame, turned by the tilt and seen through the same perspective as the board,\r\n// then drawn on two flat canvases. Every ring is a circle of radius RC around the axis, standing across it: the half behind the axis\r\n// goes under the board, the half in front over it. Each end ball is a real sphere whose centre lies on the axis line just past the rod end:\r\n// it moves, grows and shrinks with the tilt like the rod does, and the rod runs into it.\r\nfunction drawRings(){\r\n var H=boardH||2*maxH*k+hang,T=TILT*Math.PI/180,cT=Math.cos(T),sT=Math.sin(T),ox=EYE/100*boardW,oy=.1*H,q,m,bb={x0:0,y0:0,x1:boardW,y1:H};\r\n function proj(x,y,z){\r\n  var xr=x*cT+z*sT,zr=-x*sT+z*cT,s=CAM/Math.max(200,CAM-zr);\r\n  return {x:ox+(boardW/2+xr-ox)*s,y:oy+(H/2+y-oy)*s,s:s};\r\n }\r\n function grow(x,y,r){bb.x0=Math.min(bb.x0,x-r);bb.x1=Math.max(bb.x1,x+r);bb.y0=Math.min(bb.y0,y-r);bb.y1=Math.max(bb.y1,y+r)}\r\n var ay=-hang/2;   // the axis, relative to the middle of the board\r\n // the loops of wire\r\n var loops=[];\r\n if(ringsOn&&ringN)for(q=0;q<ringN;q++){\r\n  var bx=ringXs[q]-boardW/2,pts=[];\r\n  for(m=0;m<=RS;m++){\r\n   var am=m/RS*2*Math.PI,pp=proj(bx,ay-RC*axisScale*Math.cos(am),RC*axisScale*Math.sin(am));\r\n   pts.push(pp);grow(pp.x,pp.y,WIRE*axisScale*pp.s);\r\n  }\r\n  loops.push(pts);\r\n }\r\n // the balls: one on each end of the axis. The rod runs into the sphere, so the sphere is cut where the rod's own surface meets it.\r\n var rodR=(ringsOn?14:8)*axisScale,ballR=(ringsOn?20:11)*axisScale,endX=(ringsOn?18:12)*axisScale,cd=Math.sqrt(ballR*ballR-rodR*rodR),balls=[];\r\n [-1,1].forEach(function(sd){\r\n  var xc=(sd<0?-endX:boardW+endX)-boardW/2,c=proj(xc,ay,0),ct=proj(xc-sd*cd,ay,0),r=ballR*c.s;\r\n  var dx=ct.x-c.x,dy=ct.y-c.y,dl=Math.sqrt(dx*dx+dy*dy)||1;\r\n  balls.push({c:c,r:r,ix:dx/dl,iy:dy/dl,ct:ct});grow(c.x,c.y,r+6);\r\n });\r\n var x0=Math.floor(bb.x0)-6,y0=Math.floor(bb.y0)-6,cw=Math.ceil(bb.x1-bb.x0)+12,ch=Math.ceil(bb.y1-bb.y0)+12;\r\n var cb=sizeCanvas(cvBack,x0,y0,cw,ch),cf=sizeCanvas(cvFront,x0,y0,cw,ch);\r\n loops.forEach(function(pts){\r\n  [[2,\"#2c2f35\",1],[1,\"#aab0b8\",.72],[0,\"#ffffff\",.26]].forEach(function(pass){\r\n   for(m=0;m<RS;m++){\r\n    var sa=Math.sin((m+.5)/RS*2*Math.PI),d=Math.max(0,Math.min(1,.5-.5*sa))*.5;\r\n    var ctx=sa>0?cf:cb,a=pts[m],b=pts[m+1];\r\n    ctx.strokeStyle=mixHex(pass[1],\"#080a0e\",d);\r\n    ctx.globalAlpha=pass[0]===0?.85:1;\r\n    ctx.lineWidth=WIRE*axisScale*(a.s+b.s)/2*pass[2];\r\n    ctx.beginPath();ctx.moveTo(a.x-x0,a.y-y0);ctx.lineTo(b.x-x0,b.y-y0);ctx.stroke();\r\n   }\r\n  });\r\n });\r\n cb.globalAlpha=1;cf.globalAlpha=1;\r\n balls.forEach(function(bl){\r\n  var cx=bl.c.x-x0,cy=bl.c.y-y0,px=-bl.iy,py=bl.ix,tx=bl.ct.x-x0,ty=bl.ct.y-y0,B=bl.r*4,dpr=window.devicePixelRatio||1,g;\r\n  cf.save();\r\n  // keep only the side of the sphere that faces away from the rod: beyond the line where the rod's surface meets it\r\n  cf.beginPath();\r\n  cf.moveTo(tx+px*B,ty+py*B);cf.lineTo(tx-px*B,ty-py*B);cf.lineTo(tx-px*B-bl.ix*B,ty-py*B-bl.iy*B);cf.lineTo(tx+px*B-bl.ix*B,ty+py*B-bl.iy*B);cf.closePath();cf.clip();\r\n  g=cf.createRadialGradient(cx-.3*bl.r,cy-.4*bl.r,0,cx-.3*bl.r,cy-.4*bl.r,1.9*bl.r);\r\n  g.addColorStop(0,\"#ffffff\");g.addColorStop(.28,\"#d4d7dc\");g.addColorStop(.65,\"#8b8f96\");g.addColorStop(1,\"#555860\");\r\n  cf.fillStyle=g;cf.shadowColor=\"rgba(0,0,0,.4)\";cf.shadowBlur=4*dpr;cf.shadowOffsetY=2*dpr;\r\n  cf.beginPath();cf.arc(cx,cy,bl.r,0,2*Math.PI);cf.fill();\r\n  // where the rod goes into the ball the sphere is shaded, so the two read as one piece\r\n  cf.shadowColor=\"transparent\";\r\n  g=cf.createLinearGradient(tx,ty,tx-bl.ix*bl.r*.7,ty-bl.iy*bl.r*.7);\r\n  g.addColorStop(0,\"rgba(18,20,26,.42)\");g.addColorStop(1,\"rgba(18,20,26,0)\");\r\n  cf.fillStyle=g;cf.beginPath();cf.arc(cx,cy,bl.r,0,2*Math.PI);cf.fill();\r\n  cf.restore();\r\n });\r\n}\r\n\r\n// live update of what is already on the board (text, colours, size...)\r\nfunction refreshRows(){\r\n rows.forEach(function(r){r.slots.forEach(function(s){fillContent(s.txt,s.f.text);s.el.style.setProperty(\"--c\",s.f.card)})});\r\n layout();\r\n}\r\n\r\n// a set of flaps standing up above the axis, back side to us. \"behind\" = placed under that row, hidden until the flaps in front of it fall away\r\nfunction buildRow(i,behind,still){\r\n var el=div(\"row\");\r\n var list=SETS[i].flaps.map(function(f){\r\n  var slot=div(\"slot\"),flap=div(\"flap\"),front=div(\"face front\"),back=div(\"face back\"),shade=div(\"shade\"),veil=div(\"veil\");\r\n  slot.style.setProperty(\"--c\",f.card);\r\n  var t=document.createElement(\"span\");fillContent(t,f.text);front.appendChild(t);front.appendChild(shade);front.appendChild(veil);\r\n  flap.appendChild(front);flap.appendChild(back);slot.appendChild(flap);el.appendChild(slot);\r\n  return {f:f,el:slot,flap:flap,front:front,back:back,shade:shade,veil:veil,txt:t};\r\n });\r\n board.insertBefore(el,behind||rod);\r\n var r={el:el,slots:list,i:i,set:SETS[i]};rows.push(r);\r\n applySizes();\r\n var rm=window.matchMedia&&window.matchMedia(\"(prefers-reduced-motion: reduce)\").matches;\r\n if(!scrollMode&&!still)list.forEach(function(s){\r\n  var eb=s.back.animate([{opacity:0},{opacity:1}],{duration:900*speed,easing:\"cubic-bezier(0.42,0,0.58,1)\"});s.enterB=eb;anims.push(eb);eb.finished.catch(function(){}).then(function(){anims=anims.filter(function(x){return x!==eb})});\r\n  if(!rm){var ea=s.flap.animate([{transform:\"rotateX(\"+(ringsOn?210:204)+\"deg)\"},{transform:\"rotateX(\"+(ringsOn?186:180)+\"deg)\"}],{duration:900*speed,easing:\"cubic-bezier(0.23,1,0.32,1)\"});s.enter=ea;anims.push(ea);ea.finished.catch(function(){}).then(function(){anims=anims.filter(function(x){return x!==ea})})}\r\n });\r\n return r;\r\n}\r\nfunction fadeRow(r){rows=rows.filter(function(x){return x!==r});var a=r.el.animate([{opacity:1},{opacity:0}],{duration:1700*speed,easing:\"linear\",fill:\"forwards\"});anims.push(a);a.finished.catch(function(){}).then(function(){try{r.el.remove()}catch(e){}anims=anims.filter(function(x){return x!==a})})}\r\n// earlier fallen sentences are veiled in grey; the latest one stays as it is. Strength comes from the slider.\r\nfunction applyDim(){\r\n var a=dimAmt/100*.8;\r\n fallen.forEach(function(r,x){\r\n  var depth=fallen.length-x,v=depth===1?a*.85:a;   // counted from the sentence now falling: earlier ones start dimming with its first flap\r\n  r.slots.forEach(function(sl){sl.veil.style.opacity=v});\r\n });\r\n}\r\n\r\nasync function fall(s){\r\n var fl=Math.max(50,s.f.fall), jg=Math.max(0,s.f.jiggle), total=fl+jg, p=fl/total;\r\n var frames,rest=ringsOn?186:180;\r\n if(jg>0){\r\n  var r=1-p;\r\n  frames=[\r\n   {transform:\"rotateX(\"+rest+\"deg)\",easing:\"cubic-bezier(.4,0,.8,.55)\",offset:0},\r\n   {transform:\"rotateX(0deg)\",easing:\"ease-out\",offset:p},\r\n   {transform:\"rotateX(12deg)\",easing:\"ease-in\",offset:p+.3*r},\r\n   {transform:\"rotateX(0deg)\",easing:\"ease-out\",offset:p+.6*r},\r\n   {transform:\"rotateX(3deg)\",easing:\"ease-in\",offset:p+.8*r},\r\n   {transform:\"rotateX(0deg)\",offset:1}\r\n  ];\r\n }else{\r\n  frames=[{transform:\"rotateX(\"+rest+\"deg)\",easing:\"cubic-bezier(.4,0,.8,.55)\"},{transform:\"rotateX(0deg)\"}];\r\n }\r\n if(s.enter){try{s.enter.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enter})}if(s.enterB){try{s.enterB.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enterB})}\r\n var D=total*speed;\r\n var a=s.flap.animate(frames,{duration:D,fill:\"both\"});\r\n var b=fullFall?null:s.shade.animate([{opacity:.75},{opacity:0,offset:p},{opacity:0}],{duration:D,fill:\"both\"});\r\n var c=fullFall?null:s.front.animate([{opacity:0},{opacity:0,offset:p*.55},{opacity:1,offset:p},{opacity:1}],{duration:D});\r\n anims.push(a);if(b)anims.push(b);if(c)anims.push(c);\r\n await a.finished.catch(function(){});\r\n try{a.commitStyles();a.cancel();b.cancel();c.cancel()}catch(e){}   // keep the landed look as plain styles\r\n anims=anims.filter(function(x){return x!==a&&x!==b&&x!==c});\r\n}\r\n\r\n// paused editing: the board is rebuilt statically, the edited sentence already fallen and completely still.\r\n// Nothing plays again until the user presses play (pausedIntent).\r\nfunction posePaused(i){\r\n var idx=typeof i===\"number\"&&i>=0&&i<SETS.length?i:(curIdx>=0&&curIdx<SETS.length?curIdx:0);\r\n token++;\r\n anims.forEach(function(a){try{a.cancel()}catch(e){}});anims=[];\r\n rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];scrollRows={};scrollWinSig=\"\";\r\n layout();\r\n var r=buildRow(idx,null,true);\r\n r.slots.forEach(function(s){s.flap.style.transform=\"rotateX(0deg)\";s.front.style.opacity=1;s.back.style.opacity=1;s.shade.style.opacity=0;s.veil.style.opacity=0});\r\n fallen=[r];curIdx=idx;pausedEditIdx=idx;\r\n setPaused(true);markPlaying();\r\n}\r\n// a hand-back from scrubbing while paused: keep the rows exactly as they were posed, frozen\r\nfunction freezeScrollRows(i){\r\n token++;\r\n anims.forEach(function(a){try{a.cancel()}catch(e){}});anims=[];\r\n rows=Object.keys(scrollRows).map(function(k){return scrollRows[k]});\r\n scrollRows={};scrollWinSig=\"\";\r\n curIdx=typeof i===\"number\"&&i>=0&&i<SETS.length?i:curIdx;\r\n pausedEditIdx=curIdx;\r\n setPaused(true);markPlaying();\r\n}\r\nfunction cyclePaused(from,keep){if(keep)freezeScrollRows(from);else posePaused(from)}\r\n\r\n// from = first sentence to play. all = go on through the following sentences (Replay all); otherwise just that sentence.\r\n// Three sentences always wait, standing behind each other above the axis. The last three that fell stay on view\r\n// (the latest in front, the two before it dimmed); anything older fades away. Without \"Loop sentences\" the\r\n// last sentence simply stays down when it has landed.\r\nasync function cycle(from,all,keep){\r\n if(scrollMode&&!keep){recomputeScroll();poseScroll(true);return}   // scroll mode owns the board; structural changes just re-pose it\r\n if(pausedIntent){cyclePaused(from,keep);return}   // paused: edits and hand-backs only re-pose the board, frozen\r\n var my=++token;\r\n lastAll=!!all;\r\n setPaused(false);\r\n var i=typeof from===\"number\"&&from>=0&&from<SETS.length?from:0;\r\n var cur,queue=[];\r\n if(keep&&scrollRows[i]){\r\n  // seamless handoff after a paragraph-dot roll: adopt the rows the roll posed instead of rebuilding them (no vanish/reappear)\r\n  cur=scrollRows[i];\r\n  [i+1,i+2].forEach(function(k){if(scrollRows[k])queue.push(scrollRows[k])});\r\n  fallen=[i-3,i-2,i-1].map(function(k){return scrollRows[k]}).filter(Boolean);\r\n  var adopted=fallen.concat([cur],queue);\r\n  Object.keys(scrollRows).forEach(function(k){var r=scrollRows[k];if(adopted.indexOf(r)<0){r.el.remove();rows=rows.filter(function(x){return x!==r})}});\r\n  adopted.forEach(function(r){r.el.style.opacity=\"\";r.slots.forEach(function(s){s.veil.style.transition=\"\";s.back.style.opacity=\"\";s.front.style.opacity=\"\";s.shade.style.opacity=\"\"})});\r\n  rows=adopted.slice();scrollRows={};scrollWinSig=\"\";\r\n }else{\r\n  if(rows.length){await Promise.all(rows.map(function(r){var a=r.el.animate([{opacity:1},{opacity:0}],{duration:250*speed,easing:\"cubic-bezier(0.23,1,0.32,1)\",fill:\"forwards\"});anims.push(a);return a.finished.catch(function(){})}));if(my!==token)return;anims=[]}\r\n  rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];\r\n  cur=buildRow(i);\r\n }\r\n function enqueue(){   // another sentence behind the farthest one standing\r\n  var far=queue.length?queue[queue.length-1]:cur;\r\n  if(!(loopOn||(all&&far.i<SETS.length-1)))return false;\r\n  queue.push(buildRow((far.i+1)%SETS.length,far.el));\r\n  return true;\r\n }\r\n while(queue.length<2&&enqueue());\r\n await sleep(900*speed);\r\n while(my===token){\r\n  curIdx=cur.i;markPlaying();\r\n  enqueue();    // a replacement is already waiting behind the others while this one falls\r\n    await Promise.all(cur.slots.map(function(s){\r\n   return sleep(s.f.start*speed).then(function(){return my===token&&fall(s)}).then(function(){if(s===cur.slots[0])applyDim()});   // earlier sentences start dimming once this sentence's first flap has landed\r\n  }));\r\n  if(my!==token)return;\r\n  // landed: in front of the older fallen ones, behind the sets still standing. Fallen sets never move.\r\n  board.insertBefore(cur.el,queue.length?queue[queue.length-1].el:rod);\r\n  fallen.push(cur);\r\n  while(fallen.length>3)fadeRow(fallen.shift());\r\n  if(!queue.length)return;          // finished: everything stays down\r\n  var hold=cur.set.hold;\r\n  cur=queue.shift();\r\n  await sleep(hold*speed);\r\n }\r\n}\r\n\r\n/* ---------- scroll mode: progress-driven playback (wheel/touch scrub while allowed; 5s idle finishes the sentence and hands back to the normal roll) ---------- */\r\nfunction recomputeScroll(){\r\n scrollStarts=[];scrollTotal=0;\r\n SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f){m=Math.max(m,f.start+f.fall)});scrollTotal+=m});   // no hold dead travel while scrubbing\r\n if(scrollTotal>0){scrollPos=Math.max(0,Math.min(scrollTotal,scrollPos));scrollTarget=scrollPos}\r\n}\r\nfunction scrollAngle(u,f){\r\n return (ringsOn?186:180)*(1-u);   // straight rest->0 while scrubbing: no bounce dead travel\r\n}\r\nfunction poseScroll(force){\r\n if(!scrollTotal||!SETS.length)return;\r\n var N=SETS.length,frac=Math.min(scrollTotal,Math.max(0,scrollPos)),ci=0;\r\n while(ci<N-1&&frac>=scrollStarts[ci+1])ci++;\r\n var curAbs=ci,spanCi=(ci+1<N?scrollStarts[ci+1]:scrollTotal)-scrollStarts[ci],frac01=Math.min(1,Math.max(0,(frac-scrollStarts[ci])/Math.max(1,spanCi)));\r\n function extStart(k){return scrollStarts[k]}\r\n var want=[],k;\r\n for(k=Math.max(0,curAbs-4);k<=Math.min(N-1,curAbs+2);k++)want.push(k);\r\n var sig=want.map(function(k){return k+\":\"+SETS[k].flaps.length}).join(\",\");\r\n if(force||sig!==scrollWinSig){\r\n  scrollWinSig=sig;\r\n  Object.keys(scrollRows).forEach(function(kk){var k2=+kk;if(want.indexOf(k2)<0||scrollRows[k2].slots.length!==SETS[k2].flaps.length){var r=scrollRows[k2];r.el.remove();rows=rows.filter(function(x){return x!==r});delete scrollRows[k2]}});\r\n  want.forEach(function(k2){if(!scrollRows[k2]){scrollRows[k2]=buildRow(k2);scrollRows[k2].slots.forEach(function(s){s.veil.style.transition=\"none\"})}});\r\n  [curAbs-4,curAbs-3,curAbs-2,curAbs-1,curAbs+2,curAbs+1,curAbs].forEach(function(k2){if(scrollRows[k2])board.insertBefore(scrollRows[k2].el,rod)});\r\n }\r\n var aDim=dimAmt/100*.8,curRowL=scrollRows[curAbs],curLanded=false;\r\n if(curRowL){var ff0=curRowL.slots[0].f;curLanded=(scrollPos-extStart(curAbs))>=ff0.start+ff0.fall}\r\n Object.keys(scrollRows).forEach(function(kk){\r\n  var k2=+kk,r=scrollRows[k2],local=scrollPos-extStart(k2);\r\n  r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):\"\";\r\n  var depth=k2<curAbs?curAbs-k2-(curLanded?0:1):-1;   // dimming shifts only after the current sentence's first flap has landed   // counted from the sentence now falling, as in applyDim\r\n  r.slots.forEach(function(s){\r\n   var f=s.f,u=f.fall>0?Math.min(1,Math.max(0,(local-f.start)/f.fall)):(local>=f.start?1:0);\r\n   s.flap.style.transform=\"rotateX(\"+scrollAngle(u,f)+\"deg)\";\r\n   s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);\r\n   s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;\r\n   if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);\r\n   s.veil.style.opacity=depth<=0?0:depth===1?aDim*.85:aDim;\r\n  });\r\n });\r\n if(curAbs!==curIdx){curIdx=curAbs;markPlaying()}\r\n}\r\n// idle hand-back: finish the sentence being scrubbed, then return to the normal roll at the next sentence (or immediately if already standing at a sentence start)\r\nfunction scrollBoundary(){\r\n if(!scrollStarts.length)return {pos:scrollPos,idx:curIdx};\r\n var i=0;while(i<SETS.length-1&&scrollPos>=scrollStarts[i+1])i++;\r\n if(scrollPos<=scrollStarts[i]+0.5)return {pos:scrollStarts[i],idx:i};\r\n return {pos:i+1<SETS.length?scrollStarts[i+1]:scrollTotal,idx:i+1<SETS.length?i+1:SETS.length-1};\r\n}\r\nfunction startScrollFinish(){var b=scrollBoundary();scrollFinishPos=b.pos;scrollFinishIdx=b.idx;scrollFinishing=true}\r\nfunction scrollLoop(ts){\r\n if(!scrollMode||offPaused){scrollRaf=0;return}\r\n var dt=Math.min(100,ts-(scrollLastT||ts));scrollLastT=ts;\r\n var handOff=false;\r\n if(scrollFinishing){   // transport runs even while paused: the hand-back lands frozen instead of rolling on\r\n  scrollTarget=Math.min(scrollFinishPos,scrollTarget+dt/speed);\r\n  if(scrollTarget>=scrollFinishPos)handOff=true;\r\n }else if(ts-scrollIdleT>5000&&scrollPos<scrollTotal-0.5){   // at the very end there is nothing to finish: stay landed\r\n  startScrollFinish();\r\n  if(scrollFinishPos<=scrollPos+0.5)handOff=true;\r\n }\r\n scrollPos=scrollTarget;   // direct: pose follows scroll input on the very next frame, no lag\r\n if(handOff){scrollFinishing=false;scrollTarget=scrollPos=scrollFinishPos;curIdx=scrollFinishIdx;poseScroll(true);setScrollMode(false,true);return}\r\n poseScroll();\r\n scrollRaf=requestAnimationFrame(scrollLoop);\r\n}\r\nfunction applyScrollDelta(d){\r\n scrollFinishing=false;   // touching the scroll again cancels the idle hand-back\r\n if(rollAnim){cancelAnimationFrame(rollAnim);rollAnim=0}\r\n if(scrollTotal<=0)return;\r\n scrollTarget+=d;\r\n if(scrollTarget>=scrollTotal||scrollTarget<0){scrollTarget=((scrollTarget%scrollTotal)+scrollTotal)%scrollTotal;scrollPos=scrollTarget}   // past either end wraps, keeping the excess (forward: restart at beginning; backward: rewind from the end)\r\n scrollIdleT=performance.now();\r\n}\r\nfunction setScrollMode(on,keep){\r\n scrollMode=on;zoneEl.classList.toggle(\"scrolling\",on);\r\n if(on){\r\n  recomputeScroll();\r\n  scrollPos=scrollTarget=scrollStarts.length&&curIdx<SETS.length?scrollStarts[curIdx]:0;\r\n  scrollFinishing=false;scrollIdleT=performance.now();scrollLastT=0;token++;\r\n  rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];scrollRows={};scrollWinSig=\"\";\r\n  poseScroll(true);\r\n  cancelAnimationFrame(scrollRaf);scrollRaf=requestAnimationFrame(scrollLoop);\r\n }else{\r\n  scrollFinishing=false;cancelAnimationFrame(scrollRaf);scrollRaf=0;if(!keep)scrollRows={};\r\n  cycle(curIdx,keep?true:lastAll,keep);\r\n }\r\n}\r\n\r\n/* paragraph dots: one dot per paragraph beside the board; the current sentence's paragraph is lit */\r\nvar paraDotsOn=true,paraDotsSide=\"left\",paraDotsEl=null,paraDotsSig=\"\";\r\nfunction paraKey(s){return typeof s.para===\"number\"?s.para:0}\r\nfunction paraKeys(){var out=[];SETS.forEach(function(s){var k=paraKey(s);if(out.indexOf(k)<0)out.push(k)});return out}\r\nfunction applyParaDots(refresh){\r\n if(!paraDotsEl){paraDotsEl=document.createElement(\"div\");paraDotsEl.onclick=function(e){if(e.target.tagName===\"SPAN\"){e.stopPropagation();gotoParagraph(e.target.dataset.k)}};stage.appendChild(paraDotsEl)}\r\n if(refresh)layout();\r\n paraDotsEl.className=\"paradots \"+(paraDotsSide===\"right\"?\"right\":\"left\");\r\n paraDotsEl.style.display=paraDotsOn?\"\":\"none\";\r\n if(!paraDotsOn)return;\r\n var keys=paraKeys(),sig=keys.join(\",\");\r\n if(sig!==paraDotsSig){paraDotsSig=sig;paraDotsEl.textContent=\"\";keys.forEach(function(k,ki){var d=document.createElement(\"span\");d.dataset.k=k;d.title=\"Paragraph \"+(ki+1);paraDotsEl.appendChild(d)})}\r\n var ci=keys.indexOf(SETS.length&&SETS[curIdx]?paraKey(SETS[curIdx]):keys[0]);\r\n Array.prototype.forEach.call(paraDotsEl.children,function(d,i){d.className=i===ci?\"cur\":i<ci?\"past\":\"\"});\r\n}\r\nfunction updateParaDots(){if(paraDotsOn)applyParaDots()}\r\nvar rollAnim=0,rollWasScroll=false,rollIdx=0;\r\nfunction gotoParagraph(k){\r\n var idx=-1;SETS.forEach(function(s,i){if(idx<0&&paraKey(s)===+k)idx=i});\r\n if(idx<0)return;\r\n if(!scrollMode&&!rollAnim&&idx===curIdx)return;   // already there: nothing to roll\r\n rollIdx=idx;\r\n var wasScroll=rollAnim?rollWasScroll:scrollMode;\r\n if(!scrollMode)setScrollMode(true);   // roll through the sentences in between, like a fast hand-scroll, then land\r\n scrollFinishing=false;\r\n recomputeScroll();\r\n var from=scrollPos,to=idx+1<SETS.length?scrollStarts[idx+1]:scrollTotal;   // land at the END of the paragraph's first sentence: already fallen and visible\r\n cancelAnimationFrame(rollAnim);rollWasScroll=wasScroll;\r\n if(Math.abs(to-from)<1){scrollTarget=to;scrollPos=to;scrollIdleT=performance.now();poseScroll(true);if(!wasScroll&&idx<SETS.length-1){curIdx=idx+1;setScrollMode(false,true)}return}\r\n var dur=Math.max(500,Math.min(1600,Math.abs(to-from)/70)),t0=performance.now();\r\n function step(ts){\r\n  if(!scrollMode){rollAnim=0;return}\r\n  var u=Math.min(1,(ts-t0)/dur),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;\r\n  scrollTarget=scrollPos=from+(to-from)*e;\r\n  scrollIdleT=ts;   // hold the 5s auto-advance off until the roll lands\r\n  poseScroll();\r\n  if(u<1)rollAnim=requestAnimationFrame(step);\r\n  else{rollAnim=0;if(!rollWasScroll){if(rollIdx<SETS.length-1){curIdx=rollIdx+1;setScrollMode(false,true)}else{scrollIdleT=ts;poseScroll(true)}}else if(rollIdx===SETS.length-1)scrollIdleT=ts}   // seamless: auto-play adopts the very rows the roll posed, first sentence already down\r\n }\r\n rollAnim=requestAnimationFrame(step);\r\n}\r\n\r\n\nif(typeof config.dim===\"number\")dimAmt=config.dim;\nif(typeof config.scrollScale===\"number\")scrollScale=config.scrollScale;\nif(typeof config.scrollAllowed===\"boolean\")scrollAllowed=config.scrollAllowed;\nif(typeof config.fullFall===\"boolean\")fullFall=config.fullFall;\nif(typeof config.tilt===\"number\")TILT=config.tilt;\nif(typeof config.eye===\"number\")EYE=config.eye;\nif(typeof config.loop===\"boolean\")loopOn=config.loop;\nif(typeof config.rings===\"boolean\")ringsOn=config.rings;\nif(typeof config.paraDots===\"boolean\")paraDotsOn=config.paraDots;\nif(typeof config.paraSide===\"string\")paraDotsSide=config.paraSide;\nif(config.defaults){START_DEFAULTS=config.defaults;DEFAULT=Object.assign({},FACTORY,START_DEFAULTS);delete DEFAULT.flapW;delete DEFAULT.flapH}\nfunction setOffscreen(off){if(off){if(!paused){offPaused=true;setPaused(true)}}else if(offPaused){offPaused=false;setPaused(false);if(scrollMode&&!scrollRaf){scrollLastT=0;scrollRaf=requestAnimationFrame(scrollLoop)}}}\nif(\"IntersectionObserver\" in window)new IntersectionObserver(function(es){es.forEach(function(en){setOffscreen(!en.isIntersecting)})},{threshold:0}).observe(stage);\ncontainer.addEventListener(\"wheel\",function(e){if(!scrollAllowed)return;if(!scrollMode)setScrollMode(true);applyScrollDelta(e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*scrollScale);e.preventDefault()},{passive:false});\ncontainer.addEventListener(\"touchstart\",function(e){touchLastY=e.touches[0].clientY;scrollIdleT=performance.now()},{passive:true});\ncontainer.addEventListener(\"touchmove\",function(e){if(!scrollAllowed)return;if(!scrollMode)setScrollMode(true);var y=e.touches[0].clientY;applyScrollDelta((touchLastY-y)*scrollScale);touchLastY=y;e.preventDefault()},{passive:false});\nfunction startPlayer(){layout();cycle(0,true)}\nif(document.fonts&&document.fonts.ready)document.fonts.ready.then(startPlayer);else startPlayer();\nreturn {destroy:function(){cancelAnimationFrame(scrollRaf);token++;container.innerHTML=\"\"}};\n}\nglobal.RolodexPlayer=createRolodex;\n})(window);";
-var PLAYER_CSS_CORE=":root{--bg:#f4f1ea;--rod:#8f8a7e;--btn:#1c1c20;--btnink:#f6f3ec;--ink:#1c1c20;--panel:#fffdf8;--line:rgba(0,0,0,.14);--muted:#6b675d;\r\nbox-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}\r\n@media (prefers-color-scheme:dark){:root:not([data-theme=\"light\"]){--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}}\r\n:root[data-theme=\"dark\"]{--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}\r\nhtml,body{margin:0;min-height:100%}\r\nbody{background:var(--bg);display:flex;flex-direction:column;align-items:center;font-family:\"Helvetica Neue\",Arial,sans-serif;overflow-x:hidden}\r\n.top{position:sticky;top:0;z-index:50;width:100%;background:var(--bg);display:flex;justify-content:center;padding:1.4rem 0 1rem;border-bottom:1px solid var(--line);margin-bottom:1rem}\r\n.top.scrolling{cursor:ns-resize}\r\n@media (max-height:640px){.top{position:relative}}\r\n.stage{perspective:900px;position:relative}\r\n.ringcv{position:absolute;pointer-events:none;display:block}   /* keep in step with CAM in the script */\r\n.board{position:relative;transform-style:preserve-3d}\r\n.rod{position:absolute;left:-18px;right:-18px;height:28px;z-index:20;transform:translateZ(0);transform-style:preserve-3d;--rr:14px}\r\n/* the axis is drawn as an upper and a lower half that meet exactly on its centre line. Every flap swings on that line, so every flap plane passes through it:\r\n   as one piece the axis would be cut by all of them and the browser's depth sorting drops parts of it. As two halves, each lies wholly on one side. */\r\n.rd{position:absolute;left:0;right:0;height:50%;display:block;border:1px solid rgba(0,0,0,.2);background-size:100% 200%;\r\nbackground-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#ffffff 38%,#c3c6cc 52%,#8b8f96 72%,#5a5d63 90%,#7a7e85 100%)}\r\n.rd.t{top:0;border-bottom:0;border-radius:var(--rr) var(--rr) 0 0;background-position:0 0}\r\n.rd.b{bottom:0;border-top:0;border-radius:0 0 var(--rr) var(--rr);background-position:0 100%;box-shadow:var(--shx,0px) 4px 7px rgba(0,0,0,.35)}\r\n/* the balls at the two ends are drawn on the ring canvases as real spheres on the axis (see drawRings) */\r\n/* classic axis: the thinner rod from before the rings were added */\r\n.rod.classic{left:-12px;right:-12px;height:16px;--rr:8px}\r\n.rod.classic .rd.b{box-shadow:var(--shx,0px) 3px 5px rgba(0,0,0,.35)}\r\n/* rings: every ring is one closed loop of wire in the plane across the axis, centred on the axis. It is projected with the same 3D maths as the board and drawn\r\n   on two flat canvases: the half behind the axis under the board, the half in front over it. That keeps hundreds of tiny 3D pieces out of the\r\n   browser's 3D sorting, which is what could blank the whole view on the first fall. The slots in the flaps sit where the loop crosses them. */\r\n/* the slot in a flap that the ring passes through */\r\n.hole{position:absolute;width:13px;height:8px;margin-left:-6.5px;border-radius:4px;background:rgba(18,19,22,.9);box-shadow:inset 0 2px 2px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.28)}\r\n.hole.front{top:4px}.hole.back{bottom:4px}\r\n/* soft shadow where a flap meets the axis */\r\n.board.rings .front{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 14px 12px -10px rgba(0,0,0,.4)}\r\n.board.rings .back{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 -14px 12px -10px rgba(0,0,0,.3)}\r\n.seg{display:inline-flex;align-items:center;gap:.4rem;font:600 13px \"Helvetica Neue\",Arial,sans-serif;color:var(--ink)}\r\n.row{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;align-items:flex-start;transform-style:preserve-3d}\r\n.slot{position:relative;flex:none;transform-style:preserve-3d}\r\n.flap{position:absolute;inset:0;transform-origin:50% calc(-1 * var(--hang,0px));transform-style:preserve-3d;transform:rotateX(var(--rest,180deg))}\r\n.face{position:absolute;inset:0;border-radius:3px 3px 10px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}\r\n.front{background:var(--c)}\r\n.back{background:color-mix(in srgb,var(--c) 78%,#fff);transform:rotateX(180deg)}\r\n.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}\r\n.veil{position:absolute;inset:0;background:#8e8e94;opacity:0;pointer-events:none;transition:opacity .8s ease}\r\n/* predefined colour set: swatches and the set editor */\r\n.swset{display:flex;flex-wrap:wrap;gap:4px}\r\n.swatch{width:26px;height:26px;padding:0;border:1px solid var(--line);border-radius:6px;cursor:pointer}\r\n.swatch.sel{outline:2px solid var(--ink);outline-offset:1px}\r\n.colset{display:flex;flex-direction:column;gap:.4rem;margin-top:.2rem}\r\n.colrow{display:flex;gap:.4rem;align-items:center}\r\n.colrow input[type=text]{flex:1;min-width:0;font:14px \"Helvetica Neue\",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.35rem .5rem}\r\n.colrow input[type=color]{flex:none;width:44px;height:32px;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--bg)}\r\n.scopeboxes{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}\r\n.tilt{display:flex;align-items:center;gap:.8rem;color:var(--ink);font:600 13px \"Helvetica Neue\",Arial,sans-serif}\r\n.tilt input{width:min(240px,50vw);accent-color:var(--btn)}\r\n.tilt output{min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}\r\n/* paragraph dots: one dot per paragraph, beside the board, current paragraph lit */\r\n.paradots{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;z-index:30}\r\n.paradots::before{content:\"\";position:absolute;top:4px;bottom:4px;left:50%;width:1px;background:var(--line)}\r\n.paradots.left{left:-54px}\r\n.paradots.right{right:-54px}\r\n.paradots span{position:relative;width:9px;height:9px;border-radius:50%;background:var(--muted);opacity:.45;cursor:pointer}\r\n.paradots span:hover{opacity:1}\r\n.paradots span.past{opacity:.8}\r\n.paradots span.cur{background:var(--ink);opacity:1}\r\n/* icons and images inside flaps (player core: exports include everything above the editor marker) */\r\n.mx{display:inline-block;vertical-align:middle;flex:none;max-width:none}\r\nimg.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}\r\n.mo{display:inline-flex;align-items:center;justify-content:center;gap:.25em;line-height:0}\r\n";
+var PLAYER_FACTORY="(function(global){\nfunction createRolodex(container,config){\nconfig=config||{};\nvar modeBtn=null,touchLastY=0;function markPlaying(){updateParaDots()}\nvar stageEl=document.createElement(\"div\");stageEl.className=\"stage\";stageEl.innerHTML='<div class=\"board\"><div class=\"rod\"></div></div>';container.appendChild(stageEl);\nvar SH=\"Helvetica Neue, Arial, sans-serif\", SG=\"Georgia, serif\", SM=\"Courier New, monospace\";\r\nvar SETS=config.sets||[];\r\nvar TILT=0;   // tilt of the board around the vertical axis. Negative: the right end comes toward you. Positive: the left end does.\r\nvar EYE=50;     // where you look from: 0 = left edge, 50 = straight in front of the middle, 100 = right edge\r\nvar HOLD=2600;  // default hold for new sentences\r\nvar GAP=10;     // default gap between flaps, px\r\nvar START_DEFAULTS=config.defaults||{}; // the default settings (\"Copy settings\" gives you this line too)\r\nvar STAGGER=450;// ms between flaps when new flaps are created by writing more words\r\nvar ASSETS=config.assets||{};\nvar COLOURS=config.colours||[];  // your predefined flap colours, added by you in Default settings (empty by default; \"Copy settings\" gives you this line too)\r\nvar COLOUR_SCOPE=\"flap\";  // how set colours are assigned by randomness/import: \"flap\" | \"sentence\" | \"paragraph\"\r\n/* ======================================================== */\r\n\r\nvar speed=1, token=0, k=1, maxH=0, curIdx=0, openIdx=-1, selFlap=-1, typeTimer=0, paused=false, loopOn=false, lastAll=true, dimAmt=85, anims=[], rows=[], fallen=[], ringN=0, ringsOn=true, hang=0, boardW=0,setK=[],setH=[],boardH=0,axisScale=1,maxSH=0,scrollMode=false,scrollPos=0,scrollTarget=0,scrollStarts=[],scrollTotal=0,scrollRows={},scrollRaf=0,scrollLastT=0,scrollIdleT=0,scrollWinSig=\"\",scrollScale=10,fullFall=true,offPaused=false,scrollAllowed=true,scrollFinishing=false,scrollFinishPos=0,scrollFinishIdx=0,pausedIntent=false,pausedEditIdx=-1,timeScale={fall:1,jiggle:1,hold:1.1,delay:1.1};\r\nvar HANG=18;   // distance from the axis centre to the top edge of a flap when rings are on, px (the rod is 14px from its centre)\r\n// universal timing multipliers: applied at runtime over the stored times, which are never changed; hold/delay start a touch generous\r\nfunction setTimeScale(o){if(!o||typeof o!==\"object\")return;[\"fall\",\"jiggle\",\"hold\",\"delay\"].forEach(function(k){if(o[k]!==undefined){var v=+o[k];if(isFinite(v))timeScale[k]=Math.min(3,Math.max(.25,v))}})}\r\nfunction effStart(set,j){var f=set.flaps[j],b=set.flaps.length?set.flaps[0].start:0;return b+(f.start-b)*timeScale.delay}   // delay multiplier scales the gaps between flap starts\r\nvar RC=26;     // radius of the ring wire from the axis centre, px. The slot in the flap sits exactly there.\r\nvar RS=48, WIRE=5;   // line pieces per ring (drawn on canvas, not in the page), thickness of the wire in px\r\nvar CAM=900;    // distance from the eye to the board, px (the stage perspective)\r\nvar ringXs=[];  // x of every ring, from the left edge of the board\r\nvar stage=stageEl, board=stageEl.querySelector(\".board\"), rod=stageEl.querySelector(\".rod\"), editor=null;\r\nvar zoneEl=stage.parentElement;   // the sticky stage area: wheel/touch here scrubs in scroll mode\r\nrod.insertAdjacentHTML(\"afterbegin\",'<i class=\"rd t\"></i><i class=\"rd b\"></i>');\r\nvar cvBack=document.createElement(\"canvas\"), cvFront=document.createElement(\"canvas\");\r\ncvBack.className=cvFront.className=\"ringcv\";\r\nstage.insertBefore(cvBack,board);stage.appendChild(cvFront);\r\nvar meter=document.createElement(\"span\");\r\nmeter.style.cssText=\"position:absolute;visibility:hidden;white-space:nowrap\";\r\nboard.appendChild(meter);\r\nfunction div(c){var d=document.createElement(\"div\");d.className=c;return d}\r\n// a timer that stands still while paused\r\nfunction sleep(ms){return new Promise(function(res){\r\n var left=ms,last=performance.now();\r\n function tick(now){\r\n  if(!paused)left-=now-last;\r\n  last=now;\r\n  if(left<=0)res();else requestAnimationFrame(tick);\r\n }\r\n requestAnimationFrame(tick);\r\n})}\r\nvar pauseBtn=document.getElementById(\"pause\");\r\nfunction setPaused(p){\r\n paused=p;\r\n anims.forEach(function(a){try{if(p)a.pause();else a.play()}catch(e){}});\r\n Array.prototype.forEach.call(document.querySelectorAll(\"[data-pause]\"),function(b){b.textContent=p?\"Resume\":\"Pause\"});\r\n}\r\nfunction clone(o){return JSON.parse(JSON.stringify(o))}\r\nvar NORM_KEYS=[\"text\",\"size\",\"font\",\"weight\",\"italic\",\"underline\",\"strike\",\"color\",\"card\",\"fw\",\"fh\",\"start\",\"fall\",\"jiggle\"];\r\nvar FACTORY={text:\"\",size:44,font:SH,weight:700,italic:false,underline:false,strike:false,color:\"#f6f3ec\",card:\"#1c1c20\",fw:0,fh:0,start:0,fall:1500,jiggle:700,stagger:STAGGER,gap:GAP,hold:HOLD};\r\nvar DEFAULT=Object.assign({},FACTORY,START_DEFAULTS);   // the live default settings\r\ndelete DEFAULT.flapW;delete DEFAULT.flapH;   // older settings used % of the text size; flap size is now in px (0 = fit to the text when it is set)\r\n// manual = which values were set by hand. Values written in the config count as hand-set. Random and Default clear the mark.\r\n/* ---------- icons and images inside a flap ----------\r\n   A flap's text can hold [icon:name] and [img:name] next to ordinary words, e.g. \"[icon:star] Favourite\". They are drawn at the size of the text.\r\n   A flap that holds only icons / images fills the flap instead. Icons take the text colour. [img:name*2] makes one twice as big.\r\n   An image is the name of an uploaded image (ASSETS), a web address, or a file path. Only these forms are accepted, never raw markup. */\r\nvar CIRC=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0\";\r\nvar ICONS={   // \"f\" = solid shape, \"s\" = line drawing; every path is on a 24 x 24 grid\r\n star:[\"f\",\"M12 2.5l2.9 6.2 6.6.8-4.9 4.6 1.3 6.7L12 17.5l-5.9 3.3 1.3-6.7-4.9-4.6 6.6-.8z\"],\r\n heart:[\"f\",\"M12 20.7C5.2 15.8 3 12.4 3 9.1 3 6.3 5.1 4.3 7.6 4.3c1.7 0 3.3.9 4.4 2.5 1.1-1.6 2.7-2.5 4.4-2.5 2.5 0 4.6 2 4.6 4.8 0 3.3-2.2 6.7-9 11.6z\"],\r\n bolt:[\"f\",\"M13.5 2L4.5 13.5h6.2L9.5 22l9-11.5h-6.2z\"],\r\n moon:[\"f\",\"M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z\"],\r\n play:[\"f\",\"M7 4.5v15l13-7.5z\"],\r\n pause:[\"f\",\"M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z\"],\r\n check:[\"s\",\"M4.5 12.5l5 5 10-11\"],\r\n cross:[\"s\",\"M5.5 5.5l13 13M18.5 5.5l-13 13\"],\r\n plus:[\"s\",\"M12 4.5v15M4.5 12h15\"],\r\n minus:[\"s\",\"M4.5 12h15\"],\r\n \"arrow-right\":[\"s\",\"M4 12h15M13 6l6 6-6 6\"],\r\n \"arrow-left\":[\"s\",\"M20 12H5M11 6l-6 6 6 6\"],\r\n \"arrow-up\":[\"s\",\"M12 20V5M6 11l6-6 6 6\"],\r\n \"arrow-down\":[\"s\",\"M12 4v15M6 13l6 6 6-6\"],\r\n help:[\"s\",CIRC,\"M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.1 1-1.1 1.8\",\"M12 16.6h.01\"],\r\n info:[\"s\",CIRC,\"M12 11v5.5\",\"M12 7.8h.01\"],\r\n warning:[\"s\",\"M12 3.5l9.5 17h-19z\",\"M12 10v5\",\"M12 17.8h.01\"],\r\n sun:[\"s\",\"M16 12a4 4 0 1 0-8 0a4 4 0 1 0 8 0\",\"M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8\"],\r\n globe:[\"s\",CIRC,\"M3 12h18\",\"M12 3c2.8 2.6 4.2 5.6 4.2 9s-1.4 6.4-4.2 9c-2.8-2.6-4.2-5.6-4.2-9S9.2 5.6 12 3z\"],\r\n smile:[\"s\",CIRC,\"M8.5 14.5c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2\",\"M9 9.5h.01\",\"M15 9.5h.01\"],\n laugh:[\"s\",CIRC,\"M7.5 10.2c.8-1.1 1.7-1.1 2.5 0M14 10.2c.8-1.1 1.7-1.1 2.5 0\",\"M8 13.5h8c0 2.8-1.8 4.5-4 4.5s-4-1.7-4-4.5z\",\"M9.8 16.1c.6.8 1.4 1.2 2.2 1.2s1.6-.4 2.2-1.2\"],\n sad:[\"s\",CIRC,\"M9 9.5h.01\",\"M15 9.5h.01\",\"M8.5 17c1-1.8 2.2-2.7 3.5-2.7s2.5.9 3.5 2.7\",\"M17.6 9.2c.7 1 1.1 1.6 1.1 2.3a1.1 1.1 0 1 1-2.2 0c0-.7.4-1.3 1.1-2.3z\"],\r\n clock:[\"s\",CIRC,\"M12 7v5l3.5 2\"],\r\n home:[\"s\",\"M3.5 11L12 3.5l8.5 7.5\",\"M5.5 9.5v11h4.5v-6h4v6h4.5v-11\"],\r\n mail:[\"s\",\"M3 6h18v12H3z\",\"M3.5 7l8.5 6.5L20.5 7\"],\r\n search:[\"s\",\"M16.5 10.5a6 6 0 1 0-12 0a6 6 0 1 0 12 0\",\"M15 15l5.5 5.5\"],\r\n lock:[\"s\",\"M5.5 11h13v9.5h-13z\",\"M8.5 11V8a3.5 3.5 0 0 1 7 0v3\"],\r\n user:[\"s\",\"M15.5 8a3.5 3.5 0 1 0-7 0a3.5 3.5 0 1 0 7 0\",\"M4.5 20.5c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5\"],\r\n bell:[\"s\",\"M6 17v-6a6 6 0 0 1 12 0v6l1.5 2h-15z\",\"M10 21.5h4\"],\r\n camera:[\"s\",\"M3 8h4l1.5-2.5h7L17 8h4v12H3z\",\"M16 14a4 4 0 1 0-8 0a4 4 0 1 0 8 0\"],\r\n bookmark:[\"s\",\"M6 3.5h12v17.5l-6-4.5-6 4.5z\"],\r\n flag:[\"s\",\"M5.5 21V4\",\"M5.5 4.5h12l-2.5 4 2.5 4h-12\"],\r\n eye:[\"s\",\"M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z\",\"M15 12a3 3 0 1 0-6 0a3 3 0 1 0 6 0\"],\r\n pin:[\"s\",\"M12 21.5s-6.5-6-6.5-11.5a6.5 6.5 0 0 1 13 0c0 5.5-6.5 11.5-6.5 11.5z\",\"M14.5 10a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0\"],\r\n chat:[\"s\",\"M4 5h16v11h-9.5L6 20v-4H4z\"],\r\n code:[\"s\",\"M8 7l-5 5 5 5\",\"M16 7l5 5-5 5\"],\r\n window:[\"s\",\"M3 5h18v14H3z\",\"M3 9.5h18\"],\r\n image:[\"s\",\"M3 5h18v14H3z\",\"M3 16.5l5-5 4 4 3-3 6 5\",\"M9.5 9.2a1.2 1.2 0 1 0-2.4 0a1.2 1.2 0 1 0 2.4 0\"]\r\n};\r\nvar SVGNS=\"http://www.w3.org/2000/svg\",INLINE_EM=1.2,MAX_SIDE=640;\r\nvar MEDIA_TEST=/\\[(icon|img|image):/i,STYLE_TEST=/\\[(?:\\/?(?:b|i|u|s|color|size|font)(?::[^\\]]+)?)\\]/i,IMGINFO={},mediaVer=0,mediaTimer=0;\r\nfunction iconDef(name){var k=String(name).trim().toLowerCase().replace(/\\s+/g,\"-\");return Object.prototype.hasOwnProperty.call(ICONS,k)?ICONS[k]:null}\r\n// a web address (https), an embedded image, or a plain file path. Anything else (javascript:, blob:, markup...) is refused.\r\nfunction safeSrc(s){\r\n s=String(s).trim();\r\n if(/^data:image\\/(png|jpe?g|gif|webp|avif|bmp|svg\\+xml)[;,]/i.test(s))return s;\r\n if(/^https?:\\/\\//i.test(s))return s;\r\n if(/^[a-z][a-z0-9+.-]*:/i.test(s)||/^\\/\\//.test(s)||/[<>\"'`\\\\\\s]/.test(s))return \"\";\r\n return s;\r\n}\r\nfunction mediaRef(name){\r\n if(Object.prototype.hasOwnProperty.call(ASSETS,name))return {key:\"a:\"+name,src:ASSETS[name]};\r\n var s=safeSrc(name);return s?{key:\"u:\"+s,src:s}:null;\r\n}\r\n// aspect of an SVG from its viewBox: browsers report wildly different natural sizes for a viewBox-only SVG\r\n// (300x70, 300x150, 0x0...), so the viewBox ratio is the only reliable one. Data URLs only; 0 = unknown.\r\nfunction svgAspect(src){\r\n var s=String(src||\"\"),m;\r\n if(!/^data:image\\/svg\\+xml/i.test(s))return 0;\r\n if(/;base64,/.test(s)){try{s=atob(s.slice(s.indexOf(\",\")+1))}catch(e){return 0}}\r\n else{try{s=decodeURIComponent(s.slice(s.indexOf(\",\")+1))}catch(e){return 0}}\r\n m=s.match(/<svg[^>]*\\bviewBox\\s*=\\s*[\"']?\\s*([-\\d.]+)[\\s,]+([-\\d.]+)[\\s,]+([-\\d.]+)[\\s,]+([-\\d.]+)/i);\r\n if(!m)return 0;\r\n var w=parseFloat(m[3]),h=parseFloat(m[4]);\r\n return w>0&&h>0?w/h:0;\r\n}\r\nfunction imgInfo(ref){\r\n var i=IMGINFO[ref.key];if(i)return i;\r\n i=IMGINFO[ref.key]={w:1,h:1,ok:false,done:false};\r\n var im=new Image();\r\n im.onload=function(){i.w=im.naturalWidth||1;i.h=im.naturalHeight||1;var a=svgAspect(ref.src);if(a){if(im.naturalWidth)i.h=Math.max(1,Math.round(im.naturalWidth/a));else{i.w=Math.round(a*100);i.h=100}}i.ok=true;i.done=true;mediaReady()};\r\n im.onerror=function(){i.done=true;mediaReady()};\r\n im.src=ref.src;return i;\r\n}\r\n// an image finished loading: flaps whose size is \"fit to the content\" are fitted again, and the board is redrawn\r\nfunction mediaReady(){\r\n clearTimeout(mediaTimer);\r\n mediaTimer=setTimeout(function(){\r\n  mediaVer++;\r\n  SETS.forEach(function(s){s.flaps.forEach(function(f){\r\n   if(!MEDIA_TEST.test(f.text))return;\r\n   if(!f.manual.fw&&DEFAULT.fw<=0)f.fw=defVal(f,\"fw\");\r\n   if(!f.manual.fh&&DEFAULT.fh<=0)f.fh=defVal(f,\"fh\");\r\n  })});\r\n  Array.prototype.forEach.call(document.querySelectorAll(\".chip\"),function(c){if(c.__f)fillChip(c,c.__f)});\r\n  refreshRows();\r\n },40);\r\n}\r\n// \"a [icon:star] b [img:logo*2]\" -> [{t:\"text\"},{t:\"icon\",name,mult},...]\r\nfunction mediaParts(text){\r\n var out=[],last=0,m,mm,name,mult,stack=[],re=/\\/[\\[\\]]|\\[(icon|img|image):([^\\]]+)\\]|(?:\\[br\\])|\\[\\/(b|i|u|s|color|size|font)\\]|\\[(b|i|u|s|color|size|font)(?::([^\\]]+))?\\]/gi;\r\n function eff(){var s={},u=false,st=false;stack.forEach(function(e){Object.keys(e.o).forEach(function(k){if(k!==\"_u\"&&k!==\"_s\")s[k]=e.o[k]});if(e.o._u)u=true;if(e.o._s)st=true});if(u||st)s.textDecoration=((u?\"underline \":\"\")+(st?\"line-through\":\"\")).trim();return s}\r\n function pushText(str){if(str)out.push({t:\"text\",s:str,style:eff()})}\r\n while((m=re.exec(text))){\r\n  if(m[0].charAt(0)===\"/\"){pushText(text.slice(last,m.index));pushText(m[0].charAt(1));last=m.index+2;continue}   // /[ and /] are literal brackets\r\n  pushText(text.slice(last,m.index));\r\n  if(/^\\[br\\]$/i.test(m[0]))out.push({t:\"br\",style:eff()});   // [br]: manual line break inside the same flap\r\n  else if(m[1]){\r\n   name=m[2].trim();mult=1;mm=name.match(/^(.*?)\\s*\\*\\s*(\\d+(?:\\.\\d+)?)$/);\r\n   if(mm){name=mm[1];mult=Math.max(.2,Math.min(10,parseFloat(mm[2])))}\r\n   out.push({t:m[1].toLowerCase()===\"icon\"?\"icon\":\"img\",name:name,mult:mult,style:eff()});\r\n  }else if(m[3]){\r\n   var tag=m[3].toLowerCase(),i;\r\n   for(i=stack.length-1;i>=0;i--)if(stack[i].tag===tag){stack.length=i;break}\r\n  }else{\r\n   var tag2=m[4].toLowerCase(),val=(m[5]||\"\").trim(),o={},sv;\r\n   if(tag2===\"b\")o.fontWeight=\"900\";\r\n   else if(tag2===\"i\")o.fontStyle=\"italic\";\r\n   else if(tag2===\"u\")o._u=true;\r\n   else if(tag2===\"s\")o._s=true;\r\n   else if(tag2===\"color\"&&val&&!/[\"';{}<>]|url\\s*\\(|expression/i.test(val))o.color=val;\r\n   else if(tag2===\"size\"&&(sv=val.match(/^(\\d+(?:\\.\\d+)?)%?$/)))o.fontSize=Math.max(50,Math.min(300,parseFloat(sv[1])))+\"%\";\r\n   else if(tag2===\"font\"&&/^[a-zA-Z0-9 ,.'-]+$/.test(val))o.fontFamily=val;\r\n   stack.push({tag:tag2,o:o});\r\n  }\r\n  last=m.index+m[0].length;\r\n }\r\n pushText(text.slice(last));\r\n return out;\r\n}\r\nfunction isMediaOnly(ps){var any=false,i,p;for(i=0;i<ps.length;i++){p=ps[i];if(p.t===\"br\")continue;if(p.t===\"text\"){if(p.s.trim())return false}else any=true}return any}\r\nfunction iconSvg(def,em){\r\n var svg=document.createElementNS(SVGNS,\"svg\"),fill=def[0]===\"f\",i,pa;\r\n svg.setAttribute(\"viewBox\",\"0 0 24 24\");svg.setAttribute(\"aria-hidden\",\"true\");svg.setAttribute(\"class\",\"mx ic\");\r\n svg.style.width=svg.style.height=em+\"em\";\r\n svg.setAttribute(\"fill\",fill?\"currentColor\":\"none\");svg.setAttribute(\"stroke\",\"currentColor\");\r\n svg.setAttribute(\"stroke-width\",fill?\"1.2\":\"2\");svg.setAttribute(\"stroke-linecap\",\"round\");svg.setAttribute(\"stroke-linejoin\",\"round\");\r\n for(i=1;i<def.length;i++){pa=document.createElementNS(SVGNS,\"path\");pa.setAttribute(\"d\",def[i]);svg.appendChild(pa)}\r\n return svg;\r\n}\r\n// one icon or image. When only measuring, an empty box of the same size stands in for it.\r\nfunction mediaEl(p,measure){\r\n var h=INLINE_EM*p.mult,w=h,def=null,ref=null,info=null,e,broken=false;\r\n if(p.t===\"icon\"){def=iconDef(p.name);if(!def)broken=true}\r\n else{ref=mediaRef(p.name);if(!ref)broken=true;else{info=imgInfo(ref);if(info.ok)w=h*info.w/info.h;else if(info.done)broken=true}}\r\n if(measure||(!broken&&p.t===\"img\"&&!info.done)){e=document.createElement(\"span\");e.className=\"mx\";e.style.width=w+\"em\";e.style.height=h+\"em\";return e}\r\n if(broken){e=iconSvg(ICONS.image,h);e.style.opacity=\".45\";return e}\r\n if(p.t===\"icon\")return iconSvg(def,h);\r\n e=document.createElement(\"img\");e.className=\"mx\";e.src=ref.src;e.alt=p.name;e.draggable=false;\r\n e.style.width=w+\"em\";e.style.height=h+\"em\";return e;\r\n}\r\n// put a flap's text (with its icons and images) into an element\r\nfunction fillContent(el,text,measure){\r\n text=text||\" \";\r\n if(!MEDIA_TEST.test(text)&&!STYLE_TEST.test(text)&&!/\\[br\\]|\\n/i.test(text)){el.textContent=text.replace(/\\/([\\[\\]])/g,\"$1\");el.classList.remove(\"mo\");el.__ck=\"\";return}\r\n var key=(measure?\"m\":\"r\")+\"\\u0001\"+mediaVer+\"\\u0001\"+text,ps,mo;\r\n if(el.__ck===key)return;\r\n el.__ck=key;el.textContent=\"\";\r\n ps=mediaParts(text);mo=isMediaOnly(ps);el.classList.toggle(\"mo\",mo);\r\n var line=document.createElement(\"span\");line.className=\"ln\";el.appendChild(line);\r\n function newLine(){line=document.createElement(\"span\");line.className=\"ln\";el.appendChild(line)}\r\n function addNode(node,st){\r\n  if(st&&Object.keys(st).length){var sp=document.createElement(\"span\");Object.keys(st).forEach(function(k){sp.style[k]=st[k];if(sp.style[k]===\"\")sp.style.removeProperty(k)});sp.appendChild(node);line.appendChild(sp)}\r\n  else line.appendChild(node);\r\n }\r\n ps.forEach(function(p){\r\n  if(p.t===\"br\"){newLine();return}\r\n  if(p.t===\"text\")p.s.split(\"\\n\").forEach(function(seg,si){if(si)newLine();if(seg&&!(mo&&!seg.trim()))addNode(document.createTextNode(seg),p.style)});\r\n  else addNode(mediaEl(p,measure),p.style);\r\n });\r\n while(el.children.length>1&&!el.lastChild.textContent.trim()&&!el.lastChild.querySelector(\".mx\"))el.removeChild(el.lastChild);   // a trailing break adds no empty last line (a media-only line is not empty)\r\n}\r\n// names of the images that the sentences actually use (only those are saved by \"Copy settings\")\r\nfunction usedAssets(){\r\n var out={};\r\n SETS.forEach(function(s){s.flaps.forEach(function(f){mediaParts(f.text).forEach(function(p){if(p.t===\"img\"&&Object.prototype.hasOwnProperty.call(ASSETS,p.name))out[p.name]=ASSETS[p.name]})})});\r\n return out;\r\n}\r\nfunction uniqueAssetName(file){\r\n var base=String(file||\"image\").replace(/\\.[^.]*$/,\"\").toLowerCase().replace(/[^a-z0-9_-]+/g,\"-\").replace(/^-+|-+$/g,\"\").slice(0,40)||\"image\",n=base,i=2;\r\n while(Object.prototype.hasOwnProperty.call(ASSETS,n))n=base+\"-\"+(i++);\r\n return n;\r\n}\r\nvar lastCsp=\"\";\r\ndocument.addEventListener(\"securitypolicyviolation\",function(e){lastCsp=e.blockedURI||e.violatedDirective||\"blocked\"});\r\n// load an address once to see whether it really shows: cb(true) or cb(false, reason in plain words)\r\nfunction testImage(src,cb){\r\n var im=new Image();lastCsp=\"\";\r\n im.onload=function(){cb(true)};\r\n im.onerror=function(){setTimeout(function(){\r\n  cb(false,lastCsp\r\n   ?\"This page is not allowed to show pictures from other websites, so web addresses cannot work here. Upload the picture from your computer instead. (In the downloadable project folder, web addresses work.)\"\r\n   :\"That image could not be loaded. Check the address, or the website may not let other pages use its pictures. You can save the picture and upload it instead.\");\r\n },60)};\r\n im.src=src;\r\n}\r\n// an image picked in the editor: made smaller if it is big, then kept inside the settings as text\r\nfunction addImageFile(file,done){\r\n if(!/^image\\//.test(file.type)){done(null,\"That file is not an image.\");return}\r\n var rd=new FileReader();\r\n rd.onerror=function(){done(null,\"The file could not be read.\")};\r\n rd.onload=function(){\r\n  var url=String(rd.result),im=new Image(),name;\r\n  im.onerror=function(){done(null,\"That image could not be opened.\")};\r\n  im.onload=function(){\r\n   var cv,c,s,w,h,jpg=/jpe?g/.test(file.type),out;\r\n   if(/svg/.test(file.type)){\r\n    if(url.length>400000){done(null,\"That SVG is too large (limit about 400 KB).\");return}\r\n    out=url;w=im.naturalWidth||100;h=im.naturalHeight||100;var sAsp=svgAspect(url);if(sAsp){w=Math.round(sAsp*100);h=100}   // viewBox ratio, not the browser's natural size (see svgAspect)\r\n   }else{\r\n    s=Math.min(1,MAX_SIDE/Math.max(im.naturalWidth,im.naturalHeight,1));\r\n    w=Math.max(1,Math.round(im.naturalWidth*s));h=Math.max(1,Math.round(im.naturalHeight*s));\r\n    cv=document.createElement(\"canvas\");cv.width=w;cv.height=h;c=cv.getContext(\"2d\");\r\n    if(jpg){c.fillStyle=\"#ffffff\";c.fillRect(0,0,w,h)}\r\n    c.drawImage(im,0,0,w,h);\r\n    out=jpg?cv.toDataURL(\"image/jpeg\",.86):cv.toDataURL(\"image/webp\",.86);\r\n    if(!jpg&&out.indexOf(\"data:image/webp\")!==0)out=cv.toDataURL(\"image/png\");\r\n   }\r\n   name=uniqueAssetName(file.name);ASSETS[name]=out;\r\n   IMGINFO[\"a:\"+name]={w:w,h:h,ok:true,done:true};\r\n   done(name);\r\n  };\r\n  im.src=url;\r\n };\r\n rd.readAsDataURL(file);\r\n}\r\n\r\nfunction norm(f){\r\n // older settings: flap size was a % of the size fitted to the text. Turn it into px once.\r\n if(f.flapW!==undefined||f.flapH!==undefined){\r\n  var ft=fitBox(f);\r\n  if(f.fw===undefined&&f.flapW!==undefined)f.fw=Math.round(ft.w*f.flapW/100);\r\n  if(f.fh===undefined&&f.flapH!==undefined)f.fh=Math.round(ft.h*f.flapH/100);\r\n  if(f.manual){if(f.manual.flapW)f.manual.fw=true;if(f.manual.flapH)f.manual.fh=true}\r\n  delete f.flapW;delete f.flapH;\r\n  if(f.manual){delete f.manual.flapW;delete f.manual.flapH}\r\n }\r\n if(!f.manual){f.manual={};NORM_KEYS.forEach(function(k){if(k!==\"text\"&&f[k]!==undefined)f.manual[k]=true})}\r\n NORM_KEYS.forEach(function(k){if(f[k]===undefined)f[k]=defVal(f,k,0)});\r\n}\r\n// the flap size that fits the text at its current text size and font: width = text + padding, height = 2.6 x text size\r\nfunction breakLines(text){var ls=String(text||\"\").replace(/\\/[\\[\\]]/g,\"  \").split(/\\[br\\]|\\n/gi);while(ls.length>1&&!ls[ls.length-1].trim())ls.pop();return ls.length}   // [br] / newline breaks in one flap; a trailing break adds no line\r\nfunction fitBox(f){return {w:Math.round(cardWidth(f,1)),h:Math.round(f.size*1.3*(breakLines(f.text)+1))}}   // one line = 2.6x text size, as before; each extra line adds 1.3x\r\n// the default value of one setting for one flap. Flap width / height: the default if one is set, otherwise fitted to the text.\r\nfunction defVal(f,k,j){\r\n if(k===\"start\")return j*DEFAULT.stagger;\r\n if(k===\"fw\"||k===\"fh\")return DEFAULT[k]>0?DEFAULT[k]:fitBox(f)[k===\"fw\"?\"w\":\"h\"];\r\n return DEFAULT[k];\r\n}\r\nfunction newFlap(text){var f={manual:{}};NORM_KEYS.forEach(function(k){if(k!==\"fw\"&&k!==\"fh\")f[k]=DEFAULT[k]});f.text=text;f.fw=defVal(f,\"fw\");f.fh=defVal(f,\"fh\");return f}\r\n// \"a b\" c d  ->  [\"a b\",\"c\",\"d\"]   (quotes group words, /\" is a literal quote)\r\nfunction parseSentence(str){\r\n var out=[],cur=\"\",inQ=false,p,ch;\r\n function push(){cur=cur.trim();if(cur)out.push(cur);cur=\"\"}\r\n for(p=0;p<str.length;p++){\r\n  ch=str[p];\r\n  if(ch===\"/\"&&str[p+1]==='\"'){cur+='\"';p++;continue}\r\n  if(ch==='\"'){push();inQ=!inQ;continue}\r\n  if(!inQ&&/\\s/.test(ch)){push();continue}\r\n  cur+=ch;\r\n }\r\n push();return out;\r\n}\r\n// plain text lines: a comma ends a flap, a double comma is a literal comma. Everything else is kept as written.\r\nfunction plainSplit(str){\r\n var out=[],cur=\"\",p,ch;\r\n function push(){cur=cur.replace(/\\s+/g,\" \").trim();if(cur)out.push(cur);cur=\"\"}\r\n for(p=0;p<str.length;p++){\r\n  ch=str[p];\r\n  if(ch===\",\"&&str[p+1]===\",\"){cur+=\",\";p++;continue}\r\n  if(ch===\",\"){push();continue}\r\n  cur+=ch;\r\n }\r\n push();return out;\r\n}\r\nfunction serialize(flaps){return flaps.map(function(f){return '\"'+f.text.replace(/\"/g,'/\"')+'\"'}).join(\" \")}\r\n// new list of flaps for the written parts; flaps that are still there keep their style\r\nfunction reconcile(old,parts){\r\n var n=old.length,m=parts.length,L=[],i,j;\r\n for(i=0;i<=n;i++){L.push([]);for(j=0;j<=m;j++)L[i].push(0)}\r\n for(i=n-1;i>=0;i--)for(j=m-1;j>=0;j--)L[i][j]=old[i].text===parts[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);\r\n var out=[],go=[],gn=[];\r\n function flush(){\r\n  if(go.length===1&&gn.length>1){   // one flap cut into pieces: share its width in proportion to each piece's text\r\n   var o=go[0],used=0,tot=0,totalW=o.fw,fits=gn.map(function(t){var tf=clone(o);tf.text=t;return cardWidth(tf,1)});\r\n   fits.forEach(function(w){tot+=w});\r\n   gn.forEach(function(t,x){\r\n    var wf=x<gn.length-1?Math.max(20,Math.round(totalW*fits[x]/tot)):Math.max(20,totalW-used);used+=wf;\r\n    var c=x?clone(o):o;c.text=t;c.fw=wf;\r\n    if(x){c.start=out[out.length-1].start+DEFAULT.stagger;delete c.manual.start;if(!o.manual.fw)delete c.manual.fw}\r\n    out.push(c);\r\n   });\r\n  }else if(go.length>1&&gn.length===1){   // pieces joined into one flap: the widths add up, first piece keeps its style\r\n   var m=go[0],sum=0;go.forEach(function(g){sum+=g.fw});\r\n   m.text=gn[0];m.fw=sum;if(!go.every(function(g){return g.manual&&g.manual.fw}))delete m.manual.fw;\r\n   out.push(m);\r\n  }else{\r\n   gn.forEach(function(t,x){\r\n    if(go[x]){var p=go[x];p.text=t;if(!p.manual.fw)p.fw=defVal(p,\"fw\");out.push(p)}\r\n    else{var tp=out.length?out[out.length-1]:old[0],c=tp?clone(tp):newFlap(t);c.text=t;if(tp){c.start=tp.start+DEFAULT.stagger;delete c.manual.start;delete c.manual.fw;delete c.manual.fh;c.fw=defVal(c,\"fw\");c.fh=defVal(c,\"fh\")}out.push(c)}\r\n   });\r\n  }\r\n  go=[];gn=[];\r\n }\r\n i=0;j=0;\r\n while(i<n&&j<m){\r\n  if(old[i].text===parts[j]&&L[i][j]===L[i+1][j+1]+1){flush();out.push(old[i]);i++;j++}\r\n  else if(L[i+1][j]>=L[i][j+1])go.push(old[i++]);\r\n  else gn.push(parts[j++]);\r\n }\r\n while(i<n)go.push(old[i++]);while(j<m)gn.push(parts[j++]);\r\n flush();return out;\r\n}\r\nfunction prepSet(set){\r\n set.flaps.forEach(norm);\r\n if(!set.manual){set.manual={};[\"gap\",\"hold\"].forEach(function(k){if(set[k]!==undefined)set.manual[k]=true})}\r\n if(set.gap===undefined)set.gap=DEFAULT.gap;if(set.hold===undefined)set.hold=DEFAULT.hold;\r\n if(typeof set.text!==\"string\")set.text=serialize(set.flaps);\r\n else{var pr=parseSentence(set.text);if(pr.length)set.flaps=reconcile(set.flaps,pr)}\r\n}\r\nSETS.forEach(prepSet);\r\nfunction styleText(el,f,px){\r\n el.style.fontFamily=f.font;el.style.fontWeight=f.weight;el.style.fontStyle=f.italic?\"italic\":\"normal\";\r\n el.style.textDecoration=(f.underline?\"underline \":\"\")+(f.strike?\"line-through\":\"\");\r\n el.style.fontSize=px+\"px\";el.style.color=f.color;\r\n}\r\nfunction cardWidth(f,scale){\r\n styleText(meter,f,f.size*scale);fillContent(meter,f.text,true);\r\n return Math.ceil(meter.offsetWidth)+f.size*scale*.9;\r\n}\r\n// size of the flap itself: its own width and height, not tied to the text size\r\nfunction dims(f,scale){return {w:f.fw*scale,h:f.fh*scale}}\r\n// the text size to draw: the chosen size, made smaller only when the text would not fit inside the flap\r\nfunction fitPx(f,d,scale){\r\n var px=f.size*scale,pad=Math.min(.9*d.h/2.6,d.w*.3);   // side padding follows the flap, not the text size, so a bigger text size never makes the text smaller\r\n fillContent(meter,f.text,true);\r\n if(meter.classList.contains(\"mo\")){   // only icons / images: they fill the flap (a margin of 2% all round) instead of following the text size; an image *N below 1 shrinks it inside the flap (the Image size slider), independent of flap size\r\n  styleText(meter,f,100);\r\n  if(meter.offsetWidth>0&&meter.offsetHeight>0){var ip=mediaParts(f.text).filter(function(p){return p.t===\"img\"})[0];return Math.max(4,100*Math.min(d.w*.96/meter.offsetWidth,d.h*.96/meter.offsetHeight)*Math.min(1,ip?ip.mult:1))}\r\n  return px;\r\n }\r\n styleText(meter,f,px);\r\n var tw=meter.offsetWidth,th=meter.offsetHeight,sc=1;\r\n if(tw>0)sc=Math.min(sc,(d.w-pad)/tw);\r\n if(th>0)sc=Math.min(sc,d.h*.8/th);\r\n return px*Math.max(.05,sc);\r\n}\r\n/* ---------- board ---------- */\r\nfunction applySizes(){\r\n rows.forEach(function(r){\r\n  r.el.style.paddingTop=((maxSH||maxH*k)+hang)+\"px\";   // every row hangs from the same rod line, whatever its own scale\r\n  r.slots.forEach(function(s){\r\n   var d=dims(s.f,setK[r.i]||1);\r\n   styleText(s.txt,s.f,fitPx(s.f,d,setK[r.i]||1));\r\n   s.el.style.height=d.h+\"px\";\r\n   s.el.style.width=d.w+\"px\";\r\n   s.el.style.margin=\"0 \"+(r.set.gap/2*(setK[r.i]||1))+\"px\";\r\n  });\r\n });\r\n if(ringsOn)rows.forEach(placeHoles);\r\n}\r\n// the slot each ring passes through, on both faces of a flap, at the height of the ring wire\r\nfunction placeHoles(r){\r\n r.slots.forEach(function(s){\r\n  Array.prototype.forEach.call(s.el.querySelectorAll(\".hole\"),function(h){h.remove()});\r\n  var l=s.el.offsetLeft,w=s.el.offsetWidth;\r\n  ringXs.forEach(function(x){\r\n   var rel=x-l;\r\n   if(rel<10||rel>w-10)return;\r\n   [[\"front\",s.front],[\"back\",s.back]].forEach(function(pair){\r\n    var h=document.createElement(\"i\");h.className=\"hole \"+pair[0];h.style.left=rel+\"px\";h.style.width=Math.max(4,13*axisScale)+\"px\";h.style.height=Math.max(3,8*axisScale)+\"px\";h.style.marginLeft=(-Math.max(4,13*axisScale)/2)+\"px\";var ht=Math.max(1,(RC-HANG)*axisScale-4);if(pair[0]===\"front\")h.style.top=ht+\"px\";else h.style.bottom=ht+\"px\";\r\n    pair[1].insertBefore(h,pair[1].firstChild);\r\n   });\r\n  });\r\n });\r\n}\r\nfunction layout(){\r\n board.appendChild(rod);\r\n board.style.transform=\"rotateY(\"+TILT+\"deg)\";\r\n stage.style.perspectiveOrigin=EYE+\"% 10%\";\r\n var widest=0;maxH=0;setK=[];setH=[];\r\n SETS.forEach(function(set,i){\r\n  var t=0,mh=0;set.flaps.forEach(function(f){var d=dims(f,1);t+=d.w+set.gap;mh=Math.max(mh,d.h)});\r\n  setH[i]=mh;maxH=Math.max(maxH,mh);widest=Math.max(widest,Math.min(t,window.innerWidth-48-(paraDotsOn?128:0)));\r\n  setK[i]=Math.min(1,(window.innerWidth-48-(paraDotsOn?128:0))/Math.max(1,t));\r\n });\r\n k=1;\r\n // the angle swings one end toward you and makes it bigger: shrink every sentence by the same extra factor until both ends of the axis stay on screen\r\n var avail=(document.documentElement.clientWidth-16)/2;\r\n while(k>.12&&extent(Math.ceil(widest*k)+36)>avail)k*=.97;\r\n SETS.forEach(function(set,i){setK[i]*=k});\r\n maxSH=0;var minSH=1e9;SETS.forEach(function(set,i){var sh=setH[i]*setK[i];maxSH=Math.max(maxSH,sh);minSH=Math.min(minSH,sh)});\r\n boardW=Math.ceil(widest*k);\r\n axisScale=Math.max(.15,Math.min(k,.5*minSH/(ringsOn?28:16)));\r\n hang=ringsOn?HANG*axisScale:0;\r\n board.style.setProperty(\"--hang\",hang+\"px\");\r\n board.style.setProperty(\"--rest\",ringsOn?\"186deg\":\"180deg\");   // with rings the flaps lean back a little while they wait\r\n board.classList.toggle(\"rings\",ringsOn);\r\n board.style.width=boardW+\"px\";\r\n boardH=2*maxSH+hang;board.style.height=boardH+\"px\";\r\n rod.classList.toggle(\"classic\",!ringsOn);\r\n rod.style.height=((ringsOn?28:16)*axisScale)+\"px\";\r\n rod.style.setProperty(\"--rr\",((ringsOn?14:8)*axisScale)+\"px\");\r\n rod.style.left=(-((ringsOn?18:12)*axisScale))+\"px\";\r\n rod.style.right=(-((ringsOn?18:12)*axisScale))+\"px\";\r\n rod.style.top=(maxSH-(ringsOn?14:8)*axisScale)+\"px\";\r\n // follow the angle: the shadow of the rod slides with the light\r\n rod.style.setProperty(\"--shx\",(-TILT*.1).toFixed(1)+\"px\");\r\n // the end that comes toward you gets taller too: leave room for it above and below\r\n var Tr=TILT*Math.PI/180,zn=Math.abs((boardW/2+18)*Math.sin(Tr)),mag=CAM/Math.max(200,CAM-zn);\r\n stage.style.margin=Math.round(Math.max(0,(mag-1)*boardH/2))+\"px 0\";\r\n buildRings();\r\n applySizes();\r\n}\r\n// how far from the middle of the page the axis (with its end balls) reaches once it is turned and seen in perspective\r\nfunction extent(W){\r\n var T=TILT*Math.PI/180,ex=(EYE/100-.5)*W,m=0;\r\n [-1,1].forEach(function(sd){var x=sd*(W/2+22),xw=x*Math.cos(T),zw=-x*Math.sin(T),d=Math.max(200,CAM-zw);m=Math.max(m,Math.abs(ex+(xw-ex)*CAM/d))});\r\n return m;\r\n}\r\n// rings: about one every 75px along the whole axis, the first and last close to the ends\r\nfunction buildRings(){\r\n var n=ringsOn?Math.max(6,Math.min(18,Math.round(boardW/75)+1)):0,ex=(ringsOn?18:12)*axisScale,rodW=boardW+2*ex;\r\n ringN=n;ringXs=[];\r\n  for(var j=0;j<n;j++)ringXs.push(-ex+(8+84*j/(n-1))/100*rodW);\r\n drawRings();\r\n}\r\nfunction sizeCanvas(c,x0,y0,w,h){\r\n var d=window.devicePixelRatio||1,x;\r\n c.style.left=x0+\"px\";c.style.top=y0+\"px\";c.style.width=w+\"px\";c.style.height=h+\"px\";\r\n c.width=Math.max(1,Math.round(w*d));c.height=Math.max(1,Math.round(h*d));\r\n x=c.getContext(\"2d\");x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);x.lineCap=\"round\";return x;\r\n}\r\nfunction mixHex(a,b,t){\r\n var r=[1,3,5].map(function(o){var x=parseInt(a.substr(o,2),16),y=parseInt(b.substr(o,2),16);return Math.round(x+(y-x)*t)});\r\n return \"rgb(\"+r[0]+\",\"+r[1]+\",\"+r[2]+\")\";\r\n}\r\n// Everything on the axis is placed in the board's own 3D frame, turned by the tilt and seen through the same perspective as the board,\r\n// then drawn on two flat canvases. Every ring is a circle of radius RC around the axis, standing across it: the half behind the axis\r\n// goes under the board, the half in front over it. Each end ball is a real sphere whose centre lies on the axis line just past the rod end:\r\n// it moves, grows and shrinks with the tilt like the rod does, and the rod runs into it.\r\nfunction drawRings(){\r\n var H=boardH||2*maxH*k+hang,T=TILT*Math.PI/180,cT=Math.cos(T),sT=Math.sin(T),ox=EYE/100*boardW,oy=.1*H,q,m,bb={x0:0,y0:0,x1:boardW,y1:H};\r\n function proj(x,y,z){\r\n  var xr=x*cT+z*sT,zr=-x*sT+z*cT,s=CAM/Math.max(200,CAM-zr);\r\n  return {x:ox+(boardW/2+xr-ox)*s,y:oy+(H/2+y-oy)*s,s:s};\r\n }\r\n function grow(x,y,r){bb.x0=Math.min(bb.x0,x-r);bb.x1=Math.max(bb.x1,x+r);bb.y0=Math.min(bb.y0,y-r);bb.y1=Math.max(bb.y1,y+r)}\r\n var ay=-hang/2;   // the axis, relative to the middle of the board\r\n // the loops of wire\r\n var loops=[];\r\n if(ringsOn&&ringN)for(q=0;q<ringN;q++){\r\n  var bx=ringXs[q]-boardW/2,pts=[];\r\n  for(m=0;m<=RS;m++){\r\n   var am=m/RS*2*Math.PI,pp=proj(bx,ay-RC*axisScale*Math.cos(am),RC*axisScale*Math.sin(am));\r\n   pts.push(pp);grow(pp.x,pp.y,WIRE*axisScale*pp.s);\r\n  }\r\n  loops.push(pts);\r\n }\r\n // the balls: one on each end of the axis. The rod runs into the sphere, so the sphere is cut where the rod's own surface meets it.\r\n var rodR=(ringsOn?14:8)*axisScale,ballR=(ringsOn?20:11)*axisScale,endX=(ringsOn?18:12)*axisScale,cd=Math.sqrt(ballR*ballR-rodR*rodR),balls=[];\r\n [-1,1].forEach(function(sd){\r\n  var xc=(sd<0?-endX:boardW+endX)-boardW/2,c=proj(xc,ay,0),ct=proj(xc-sd*cd,ay,0),r=ballR*c.s;\r\n  var dx=ct.x-c.x,dy=ct.y-c.y,dl=Math.sqrt(dx*dx+dy*dy)||1;\r\n  balls.push({c:c,r:r,ix:dx/dl,iy:dy/dl,ct:ct});grow(c.x,c.y,r+6);\r\n });\r\n var x0=Math.floor(bb.x0)-6,y0=Math.floor(bb.y0)-6,cw=Math.ceil(bb.x1-bb.x0)+12,ch=Math.ceil(bb.y1-bb.y0)+12;\r\n var cb=sizeCanvas(cvBack,x0,y0,cw,ch),cf=sizeCanvas(cvFront,x0,y0,cw,ch);\r\n loops.forEach(function(pts){\r\n  [[2,\"#2c2f35\",1],[1,\"#aab0b8\",.72],[0,\"#ffffff\",.26]].forEach(function(pass){\r\n   for(m=0;m<RS;m++){\r\n    var sa=Math.sin((m+.5)/RS*2*Math.PI),d=Math.max(0,Math.min(1,.5-.5*sa))*.5;\r\n    var ctx=sa>0?cf:cb,a=pts[m],b=pts[m+1];\r\n    ctx.strokeStyle=mixHex(pass[1],\"#080a0e\",d);\r\n    ctx.globalAlpha=pass[0]===0?.85:1;\r\n    ctx.lineWidth=WIRE*axisScale*(a.s+b.s)/2*pass[2];\r\n    ctx.beginPath();ctx.moveTo(a.x-x0,a.y-y0);ctx.lineTo(b.x-x0,b.y-y0);ctx.stroke();\r\n   }\r\n  });\r\n });\r\n cb.globalAlpha=1;cf.globalAlpha=1;\r\n balls.forEach(function(bl){\r\n  var cx=bl.c.x-x0,cy=bl.c.y-y0,px=-bl.iy,py=bl.ix,tx=bl.ct.x-x0,ty=bl.ct.y-y0,B=bl.r*4,dpr=window.devicePixelRatio||1,g;\r\n  cf.save();\r\n  // keep only the side of the sphere that faces away from the rod: beyond the line where the rod's surface meets it\r\n  cf.beginPath();\r\n  cf.moveTo(tx+px*B,ty+py*B);cf.lineTo(tx-px*B,ty-py*B);cf.lineTo(tx-px*B-bl.ix*B,ty-py*B-bl.iy*B);cf.lineTo(tx+px*B-bl.ix*B,ty+py*B-bl.iy*B);cf.closePath();cf.clip();\r\n  g=cf.createRadialGradient(cx-.3*bl.r,cy-.4*bl.r,0,cx-.3*bl.r,cy-.4*bl.r,1.9*bl.r);\r\n  g.addColorStop(0,\"#ffffff\");g.addColorStop(.28,\"#d4d7dc\");g.addColorStop(.65,\"#8b8f96\");g.addColorStop(1,\"#555860\");\r\n  cf.fillStyle=g;cf.shadowColor=\"rgba(0,0,0,.4)\";cf.shadowBlur=4*dpr;cf.shadowOffsetY=2*dpr;\r\n  cf.beginPath();cf.arc(cx,cy,bl.r,0,2*Math.PI);cf.fill();\r\n  // where the rod goes into the ball the sphere is shaded, so the two read as one piece\r\n  cf.shadowColor=\"transparent\";\r\n  g=cf.createLinearGradient(tx,ty,tx-bl.ix*bl.r*.7,ty-bl.iy*bl.r*.7);\r\n  g.addColorStop(0,\"rgba(18,20,26,.42)\");g.addColorStop(1,\"rgba(18,20,26,0)\");\r\n  cf.fillStyle=g;cf.beginPath();cf.arc(cx,cy,bl.r,0,2*Math.PI);cf.fill();\r\n  cf.restore();\r\n });\r\n}\r\n\r\n// live update of what is already on the board (text, colours, size...)\r\nfunction refreshRows(){\r\n rows.forEach(function(r){r.slots.forEach(function(s){fillContent(s.txt,s.f.text);s.el.style.setProperty(\"--c\",s.f.card)})});\r\n layout();\r\n}\r\n\r\n// a set of flaps standing up above the axis, back side to us. \"behind\" = placed under that row, hidden until the flaps in front of it fall away\r\nfunction buildRow(i,behind,still){\r\n var el=div(\"row\");\r\n var list=SETS[i].flaps.map(function(f){\r\n  var slot=div(\"slot\"),flap=div(\"flap\"),front=div(\"face front\"),back=div(\"face back\"),shade=div(\"shade\"),veil=div(\"veil\");\r\n  slot.style.setProperty(\"--c\",f.card);\r\n  var t=document.createElement(\"span\");fillContent(t,f.text);front.appendChild(t);front.appendChild(shade);front.appendChild(veil);\r\n  flap.appendChild(front);flap.appendChild(back);slot.appendChild(flap);el.appendChild(slot);\r\n  return {f:f,el:slot,flap:flap,front:front,back:back,shade:shade,veil:veil,txt:t};\r\n });\r\n board.insertBefore(el,behind||rod);\r\n var r={el:el,slots:list,i:i,set:SETS[i]};rows.push(r);\r\n applySizes();\r\n var rm=window.matchMedia&&window.matchMedia(\"(prefers-reduced-motion: reduce)\").matches;\r\n if(!scrollMode&&!still)list.forEach(function(s){\r\n  var eb=s.back.animate([{opacity:0},{opacity:1}],{duration:900*speed,easing:\"cubic-bezier(0.42,0,0.58,1)\"});s.enterB=eb;anims.push(eb);eb.finished.catch(function(){}).then(function(){anims=anims.filter(function(x){return x!==eb})});\r\n  if(!rm){var ea=s.flap.animate([{transform:\"rotateX(\"+(ringsOn?210:204)+\"deg)\"},{transform:\"rotateX(\"+(ringsOn?186:180)+\"deg)\"}],{duration:900*speed,easing:\"cubic-bezier(0.23,1,0.32,1)\"});s.enter=ea;anims.push(ea);ea.finished.catch(function(){}).then(function(){anims=anims.filter(function(x){return x!==ea})})}\r\n });\r\n return r;\r\n}\r\nfunction fadeRow(r){rows=rows.filter(function(x){return x!==r});var a=r.el.animate([{opacity:1},{opacity:0}],{duration:1700*speed,easing:\"linear\",fill:\"forwards\"});anims.push(a);a.finished.catch(function(){}).then(function(){try{r.el.remove()}catch(e){}anims=anims.filter(function(x){return x!==a})})}\r\n// earlier fallen sentences are veiled in grey; the latest one stays as it is. Strength comes from the slider.\r\nfunction applyDim(){\r\n var a=dimAmt/100*.8;\r\n fallen.forEach(function(r,x){\r\n  var depth=fallen.length-x,v=depth===1?a*.85:a;   // counted from the sentence now falling: earlier ones start dimming with its first flap\r\n  r.slots.forEach(function(sl){sl.veil.style.opacity=v});\r\n });\r\n}\r\n\r\nasync function fall(s){\r\n var fl=Math.max(50,s.f.fall*timeScale.fall), jg=Math.max(0,s.f.jiggle*timeScale.jiggle), total=fl+jg, p=fl/total;\r\n var frames,rest=ringsOn?186:180;\r\n if(jg>0){\r\n  var r=1-p;\r\n  frames=[\r\n   {transform:\"rotateX(\"+rest+\"deg)\",easing:\"cubic-bezier(.4,0,.8,.55)\",offset:0},\r\n   {transform:\"rotateX(0deg)\",easing:\"ease-out\",offset:p},\r\n   {transform:\"rotateX(12deg)\",easing:\"ease-in\",offset:p+.3*r},\r\n   {transform:\"rotateX(0deg)\",easing:\"ease-out\",offset:p+.6*r},\r\n   {transform:\"rotateX(3deg)\",easing:\"ease-in\",offset:p+.8*r},\r\n   {transform:\"rotateX(0deg)\",offset:1}\r\n  ];\r\n }else{\r\n  frames=[{transform:\"rotateX(\"+rest+\"deg)\",easing:\"cubic-bezier(.4,0,.8,.55)\"},{transform:\"rotateX(0deg)\"}];\r\n }\r\n if(s.enter){try{s.enter.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enter})}if(s.enterB){try{s.enterB.cancel()}catch(e){}anims=anims.filter(function(x){return x!==s.enterB})}\r\n var D=total*speed;\r\n var a=s.flap.animate(frames,{duration:D,fill:\"both\"});\r\n var b=fullFall?null:s.shade.animate([{opacity:.75},{opacity:0,offset:p},{opacity:0}],{duration:D,fill:\"both\"});\r\n var c=fullFall?null:s.front.animate([{opacity:0},{opacity:0,offset:p*.55},{opacity:1,offset:p},{opacity:1}],{duration:D});\r\n anims.push(a);if(b)anims.push(b);if(c)anims.push(c);\r\n await a.finished.catch(function(){});\r\n try{a.commitStyles();a.cancel();b.cancel();c.cancel()}catch(e){}   // keep the landed look as plain styles\r\n anims=anims.filter(function(x){return x!==a&&x!==b&&x!==c});\r\n}\r\n\r\n// paused editing: the board is rebuilt statically, the edited sentence already fallen and completely still.\r\n// Nothing plays again until the user presses play (pausedIntent).\r\nfunction posePaused(i){\r\n var idx=typeof i===\"number\"&&i>=0&&i<SETS.length?i:(curIdx>=0&&curIdx<SETS.length?curIdx:0);\r\n token++;\r\n anims.forEach(function(a){try{a.cancel()}catch(e){}});anims=[];\r\n rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];scrollRows={};scrollWinSig=\"\";\r\n layout();\r\n var r=buildRow(idx,null,true);\r\n r.slots.forEach(function(s){s.flap.style.transform=\"rotateX(0deg)\";s.front.style.opacity=1;s.back.style.opacity=1;s.shade.style.opacity=0;s.veil.style.opacity=0});\r\n fallen=[r];curIdx=idx;pausedEditIdx=idx;\r\n setPaused(true);markPlaying();\r\n}\r\n// a hand-back from scrubbing while paused: keep the rows exactly as they were posed, frozen\r\nfunction freezeScrollRows(i){\r\n token++;\r\n anims.forEach(function(a){try{a.cancel()}catch(e){}});anims=[];\r\n rows=Object.keys(scrollRows).map(function(k){return scrollRows[k]});\r\n scrollRows={};scrollWinSig=\"\";\r\n curIdx=typeof i===\"number\"&&i>=0&&i<SETS.length?i:curIdx;\r\n pausedEditIdx=curIdx;\r\n setPaused(true);markPlaying();\r\n}\r\nfunction cyclePaused(from,keep){if(keep)freezeScrollRows(from);else posePaused(from)}\r\n\r\n// from = first sentence to play. all = go on through the following sentences (Replay all); otherwise just that sentence.\r\n// Three sentences always wait, standing behind each other above the axis. The last three that fell stay on view\r\n// (the latest in front, the two before it dimmed); anything older fades away. Without \"Loop sentences\" the\r\n// last sentence simply stays down when it has landed.\r\nasync function cycle(from,all,keep){\r\n if(scrollMode&&!keep){recomputeScroll();poseScroll(true);return}   // scroll mode owns the board; structural changes just re-pose it\r\n if(pausedIntent){cyclePaused(from,keep);return}   // paused: edits and hand-backs only re-pose the board, frozen\r\n var my=++token;\r\n lastAll=!!all;\r\n setPaused(false);\r\n var i=typeof from===\"number\"&&from>=0&&from<SETS.length?from:0;\r\n var cur,queue=[];\r\n if(keep&&scrollRows[i]){\r\n  // seamless handoff after a paragraph-dot roll: adopt the rows the roll posed instead of rebuilding them (no vanish/reappear)\r\n  cur=scrollRows[i];\r\n  [i+1,i+2].forEach(function(k){if(scrollRows[k])queue.push(scrollRows[k])});\r\n  fallen=[i-3,i-2,i-1].map(function(k){return scrollRows[k]}).filter(Boolean);\r\n  var adopted=fallen.concat([cur],queue);\r\n  Object.keys(scrollRows).forEach(function(k){var r=scrollRows[k];if(adopted.indexOf(r)<0){r.el.remove();rows=rows.filter(function(x){return x!==r})}});\r\n  adopted.forEach(function(r){r.el.style.opacity=\"\";r.slots.forEach(function(s){s.veil.style.transition=\"\";s.back.style.opacity=\"\";s.front.style.opacity=\"\";s.shade.style.opacity=\"\"})});\r\n  rows=adopted.slice();scrollRows={};scrollWinSig=\"\";\r\n }else{\r\n  if(rows.length){await Promise.all(rows.map(function(r){var a=r.el.animate([{opacity:1},{opacity:0}],{duration:250*speed,easing:\"cubic-bezier(0.23,1,0.32,1)\",fill:\"forwards\"});anims.push(a);return a.finished.catch(function(){})}));if(my!==token)return;anims=[]}\r\n  rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];\r\n  cur=buildRow(i);\r\n }\r\n function enqueue(){   // another sentence behind the farthest one standing\r\n  var far=queue.length?queue[queue.length-1]:cur;\r\n  if(!(loopOn||(all&&far.i<SETS.length-1)))return false;\r\n  queue.push(buildRow((far.i+1)%SETS.length,far.el));\r\n  return true;\r\n }\r\n while(queue.length<2&&enqueue());\r\n await sleep(900*speed);\r\n while(my===token){\r\n  curIdx=cur.i;markPlaying();\r\n  enqueue();    // a replacement is already waiting behind the others while this one falls\r\n    await Promise.all(cur.slots.map(function(s,j){\r\n   return sleep(effStart(cur.set,j)*speed).then(function(){return my===token&&fall(s)}).then(function(){if(s===cur.slots[0])applyDim()});   // earlier sentences start dimming once this sentence's first flap has landed\r\n  }));\r\n  if(my!==token)return;\r\n  // landed: in front of the older fallen ones, behind the sets still standing. Fallen sets never move.\r\n  board.insertBefore(cur.el,queue.length?queue[queue.length-1].el:rod);\r\n  fallen.push(cur);\r\n  while(fallen.length>3)fadeRow(fallen.shift());\r\n  if(!queue.length)return;          // finished: everything stays down\r\n  var hold=cur.set.hold;\r\n  cur=queue.shift();\r\n  await sleep(hold*timeScale.hold*speed);\r\n }\r\n}\r\n\r\n/* ---------- scroll mode: progress-driven playback (wheel/touch scrub while allowed; 5s idle finishes the sentence and hands back to the normal roll) ---------- */\r\nfunction recomputeScroll(){\r\n scrollStarts=[];scrollTotal=0;\r\n SETS.forEach(function(s){scrollStarts.push(scrollTotal);var m=0;s.flaps.forEach(function(f,j){m=Math.max(m,effStart(s,j)+Math.max(50,f.fall*timeScale.fall))});scrollTotal+=m});   // no hold dead travel while scrubbing\r\n if(scrollTotal>0){scrollPos=Math.max(0,Math.min(scrollTotal,scrollPos));scrollTarget=scrollPos}\r\n}\r\nfunction scrollAngle(u,f){\r\n return (ringsOn?186:180)*(1-u);   // straight rest->0 while scrubbing: no bounce dead travel\r\n}\r\nfunction poseScroll(force){\r\n if(!scrollTotal||!SETS.length)return;\r\n var N=SETS.length,frac=Math.min(scrollTotal,Math.max(0,scrollPos)),ci=0;\r\n while(ci<N-1&&frac>=scrollStarts[ci+1])ci++;\r\n var curAbs=ci,spanCi=(ci+1<N?scrollStarts[ci+1]:scrollTotal)-scrollStarts[ci],frac01=Math.min(1,Math.max(0,(frac-scrollStarts[ci])/Math.max(1,spanCi)));\r\n function extStart(k){return scrollStarts[k]}\r\n var want=[],k;\r\n for(k=Math.max(0,curAbs-4);k<=Math.min(N-1,curAbs+2);k++)want.push(k);\r\n var sig=want.map(function(k){return k+\":\"+SETS[k].flaps.length}).join(\",\");\r\n if(force||sig!==scrollWinSig){\r\n  scrollWinSig=sig;\r\n  Object.keys(scrollRows).forEach(function(kk){var k2=+kk;if(want.indexOf(k2)<0||scrollRows[k2].slots.length!==SETS[k2].flaps.length){var r=scrollRows[k2];r.el.remove();rows=rows.filter(function(x){return x!==r});delete scrollRows[k2]}});\r\n  want.forEach(function(k2){if(!scrollRows[k2]){scrollRows[k2]=buildRow(k2);scrollRows[k2].slots.forEach(function(s){s.veil.style.transition=\"none\"})}});\r\n  [curAbs-4,curAbs-3,curAbs-2,curAbs-1,curAbs+2,curAbs+1,curAbs].forEach(function(k2){if(scrollRows[k2])board.insertBefore(scrollRows[k2].el,rod)});\r\n }\r\n var aDim=dimAmt/100*.8,curRowL=scrollRows[curAbs],curLanded=false;\r\n if(curRowL){var ff0=curRowL.slots[0].f;curLanded=(scrollPos-extStart(curAbs))>=effStart(curRowL.set,0)+Math.max(50,ff0.fall*timeScale.fall)}\r\n Object.keys(scrollRows).forEach(function(kk){\r\n  var k2=+kk,r=scrollRows[k2],local=scrollPos-extStart(k2);\r\n  r.el.style.opacity=k2===curAbs-4?(1-frac01).toFixed(3):\"\";\r\n  var depth=k2<curAbs?curAbs-k2-(curLanded?0:1):-1;   // dimming shifts only after the current sentence's first flap has landed   // counted from the sentence now falling, as in applyDim\r\n  r.slots.forEach(function(s,j){\r\n   var f=s.f,es=effStart(r.set,j),ef=Math.max(50,f.fall*timeScale.fall),u=Math.min(1,Math.max(0,(local-es)/ef));\r\n   s.flap.style.transform=\"rotateX(\"+scrollAngle(u,f)+\"deg)\";\r\n   s.shade.style.opacity=fullFall?0:(0.75*(1-u)).toFixed(3);\r\n   s.front.style.opacity=fullFall?1:u<.55?0:u<1?((u-.55)/.45).toFixed(3):1;\r\n   if(k2===curAbs+2)s.back.style.opacity=(.35+.65*frac01).toFixed(3);\r\n   s.veil.style.opacity=depth<=0?0:depth===1?aDim*.85:aDim;\r\n  });\r\n });\r\n if(curAbs!==curIdx){curIdx=curAbs;markPlaying()}\r\n}\r\n// idle hand-back: finish the sentence being scrubbed, then return to the normal roll at the next sentence (or immediately if already standing at a sentence start)\r\nfunction scrollBoundary(){\r\n if(!scrollStarts.length)return {pos:scrollPos,idx:curIdx};\r\n var i=0;while(i<SETS.length-1&&scrollPos>=scrollStarts[i+1])i++;\r\n if(scrollPos<=scrollStarts[i]+0.5)return {pos:scrollStarts[i],idx:i};\r\n return {pos:i+1<SETS.length?scrollStarts[i+1]:scrollTotal,idx:i+1<SETS.length?i+1:SETS.length-1};\r\n}\r\nfunction startScrollFinish(){var b=scrollBoundary();scrollFinishPos=b.pos;scrollFinishIdx=b.idx;scrollFinishing=true}\r\nfunction scrollLoop(ts){\r\n if(!scrollMode||offPaused){scrollRaf=0;return}\r\n var dt=Math.min(100,ts-(scrollLastT||ts));scrollLastT=ts;\r\n var handOff=false;\r\n if(scrollFinishing){   // transport runs even while paused: the hand-back lands frozen instead of rolling on\r\n  scrollTarget=Math.min(scrollFinishPos,scrollTarget+dt/speed);\r\n  if(scrollTarget>=scrollFinishPos)handOff=true;\r\n }else if(ts-scrollIdleT>5000&&scrollPos<scrollTotal-0.5){   // at the very end there is nothing to finish: stay landed\r\n  startScrollFinish();\r\n  if(scrollFinishPos<=scrollPos+0.5)handOff=true;\r\n }\r\n scrollPos=scrollTarget;   // direct: pose follows scroll input on the very next frame, no lag\r\n if(handOff){scrollFinishing=false;scrollTarget=scrollPos=scrollFinishPos;curIdx=scrollFinishIdx;poseScroll(true);setScrollMode(false,true);return}\r\n poseScroll();\r\n scrollRaf=requestAnimationFrame(scrollLoop);\r\n}\r\nfunction applyScrollDelta(d){\r\n scrollFinishing=false;   // touching the scroll again cancels the idle hand-back\r\n if(rollAnim){cancelAnimationFrame(rollAnim);rollAnim=0}\r\n if(scrollTotal<=0)return;\r\n scrollTarget+=d;\r\n if(scrollTarget>=scrollTotal||scrollTarget<0){scrollTarget=((scrollTarget%scrollTotal)+scrollTotal)%scrollTotal;scrollPos=scrollTarget}   // past either end wraps, keeping the excess (forward: restart at beginning; backward: rewind from the end)\r\n scrollIdleT=performance.now();\r\n}\r\nfunction setScrollMode(on,keep){\r\n scrollMode=on;zoneEl.classList.toggle(\"scrolling\",on);\r\n if(on){\r\n  recomputeScroll();\r\n  scrollPos=scrollTarget=scrollStarts.length&&curIdx<SETS.length?scrollStarts[curIdx]:0;\r\n  scrollFinishing=false;scrollIdleT=performance.now();scrollLastT=0;token++;\r\n  rows.forEach(function(r){r.el.remove()});rows=[];fallen=[];scrollRows={};scrollWinSig=\"\";\r\n  poseScroll(true);\r\n  cancelAnimationFrame(scrollRaf);scrollRaf=requestAnimationFrame(scrollLoop);\r\n }else{\r\n  scrollFinishing=false;cancelAnimationFrame(scrollRaf);scrollRaf=0;if(!keep)scrollRows={};\r\n  cycle(curIdx,keep?true:lastAll,keep);\r\n }\r\n}\r\n\r\n/* paragraph dots: one dot per paragraph beside the board; the current sentence's paragraph is lit */\r\nvar paraDotsOn=true,paraDotsSide=\"left\",paraDotsEl=null,paraDotsSig=\"\";\r\nfunction paraKey(s){return typeof s.para===\"number\"?s.para:0}\r\nfunction paraKeys(){var out=[];SETS.forEach(function(s){var k=paraKey(s);if(out.indexOf(k)<0)out.push(k)});return out}\r\nfunction applyParaDots(refresh){\r\n if(!paraDotsEl){paraDotsEl=document.createElement(\"div\");paraDotsEl.onclick=function(e){if(e.target.tagName===\"SPAN\"){e.stopPropagation();gotoParagraph(e.target.dataset.k)}};stage.appendChild(paraDotsEl)}\r\n if(refresh)layout();\r\n paraDotsEl.className=\"paradots \"+(paraDotsSide===\"right\"?\"right\":\"left\");\r\n paraDotsEl.style.display=paraDotsOn?\"\":\"none\";\r\n if(!paraDotsOn)return;\r\n var keys=paraKeys(),sig=keys.join(\",\");\r\n if(sig!==paraDotsSig){paraDotsSig=sig;paraDotsEl.textContent=\"\";keys.forEach(function(k,ki){var d=document.createElement(\"span\");d.dataset.k=k;d.title=\"Paragraph \"+(ki+1);paraDotsEl.appendChild(d)})}\r\n var ci=keys.indexOf(SETS.length&&SETS[curIdx]?paraKey(SETS[curIdx]):keys[0]);\r\n Array.prototype.forEach.call(paraDotsEl.children,function(d,i){d.className=i===ci?\"cur\":i<ci?\"past\":\"\"});\r\n}\r\nfunction updateParaDots(){if(paraDotsOn)applyParaDots()}\r\nvar rollAnim=0,rollWasScroll=false,rollIdx=0;\r\nfunction gotoParagraph(k){\r\n var idx=-1;SETS.forEach(function(s,i){if(idx<0&&paraKey(s)===+k)idx=i});\r\n if(idx<0)return;\r\n if(!scrollMode&&!rollAnim&&idx===curIdx)return;   // already there: nothing to roll\r\n rollIdx=idx;\r\n var wasScroll=rollAnim?rollWasScroll:scrollMode;\r\n if(!scrollMode)setScrollMode(true);   // roll through the sentences in between, like a fast hand-scroll, then land\r\n scrollFinishing=false;\r\n recomputeScroll();\r\n var from=scrollPos,to=idx+1<SETS.length?scrollStarts[idx+1]:scrollTotal;   // land at the END of the paragraph's first sentence: already fallen and visible\r\n cancelAnimationFrame(rollAnim);rollWasScroll=wasScroll;\r\n if(Math.abs(to-from)<1){scrollTarget=to;scrollPos=to;scrollIdleT=performance.now();poseScroll(true);if(!wasScroll&&idx<SETS.length-1){curIdx=idx+1;setScrollMode(false,true)}return}\r\n var dur=Math.max(500,Math.min(1600,Math.abs(to-from)/70)),t0=performance.now();\r\n function step(ts){\r\n  if(!scrollMode){rollAnim=0;return}\r\n  var u=Math.min(1,(ts-t0)/dur),e=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;\r\n  scrollTarget=scrollPos=from+(to-from)*e;\r\n  scrollIdleT=ts;   // hold the 5s auto-advance off until the roll lands\r\n  poseScroll();\r\n  if(u<1)rollAnim=requestAnimationFrame(step);\r\n  else{rollAnim=0;if(!rollWasScroll){if(rollIdx<SETS.length-1){curIdx=rollIdx+1;setScrollMode(false,true)}else{scrollIdleT=ts;poseScroll(true)}}else if(rollIdx===SETS.length-1)scrollIdleT=ts}   // seamless: auto-play adopts the very rows the roll posed, first sentence already down\r\n }\r\n rollAnim=requestAnimationFrame(step);\r\n}\r\n\r\n\nif(typeof config.dim===\"number\")dimAmt=config.dim;\nif(typeof config.scrollScale===\"number\")scrollScale=config.scrollScale;\nif(typeof config.scrollAllowed===\"boolean\")scrollAllowed=config.scrollAllowed;\nif(config.timeScale)setTimeScale(config.timeScale);\nif(typeof config.fullFall===\"boolean\")fullFall=config.fullFall;\nif(typeof config.tilt===\"number\")TILT=config.tilt;\nif(typeof config.eye===\"number\")EYE=config.eye;\nif(typeof config.loop===\"boolean\")loopOn=config.loop;\nif(typeof config.rings===\"boolean\")ringsOn=config.rings;\nif(typeof config.paraDots===\"boolean\")paraDotsOn=config.paraDots;\nif(typeof config.paraSide===\"string\")paraDotsSide=config.paraSide;\nif(config.defaults){START_DEFAULTS=config.defaults;DEFAULT=Object.assign({},FACTORY,START_DEFAULTS);delete DEFAULT.flapW;delete DEFAULT.flapH}\nfunction setOffscreen(off){if(off){if(!paused){offPaused=true;setPaused(true)}}else if(offPaused){offPaused=false;setPaused(false);if(scrollMode&&!scrollRaf){scrollLastT=0;scrollRaf=requestAnimationFrame(scrollLoop)}}}\nif(\"IntersectionObserver\" in window)new IntersectionObserver(function(es){es.forEach(function(en){setOffscreen(!en.isIntersecting)})},{threshold:0}).observe(stage);\ncontainer.addEventListener(\"wheel\",function(e){if(!scrollAllowed)return;if(!scrollMode)setScrollMode(true);applyScrollDelta(e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?1000:1)*scrollScale);e.preventDefault()},{passive:false});\ncontainer.addEventListener(\"touchstart\",function(e){touchLastY=e.touches[0].clientY;scrollIdleT=performance.now()},{passive:true});\ncontainer.addEventListener(\"touchmove\",function(e){if(!scrollAllowed)return;if(!scrollMode)setScrollMode(true);var y=e.touches[0].clientY;applyScrollDelta((touchLastY-y)*scrollScale);touchLastY=y;e.preventDefault()},{passive:false});\nfunction startPlayer(){layout();cycle(0,true)}\nif(document.fonts&&document.fonts.ready)document.fonts.ready.then(startPlayer);else startPlayer();\nreturn {destroy:function(){cancelAnimationFrame(scrollRaf);token++;container.innerHTML=\"\"}};\n}\nglobal.RolodexPlayer=createRolodex;\n})(window);";
+var PLAYER_CSS_CORE=":root{--bg:#f4f1ea;--rod:#8f8a7e;--btn:#1c1c20;--btnink:#f6f3ec;--ink:#1c1c20;--panel:#fffdf8;--line:rgba(0,0,0,.14);--muted:#6b675d;\r\nbox-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}\r\n@media (prefers-color-scheme:dark){:root:not([data-theme=\"light\"]){--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}}\r\n:root[data-theme=\"dark\"]{--bg:#101013;--rod:#6d6a62;--btn:#f6f3ec;--btnink:#101013;--ink:#f6f3ec;--panel:#1a1a1f;--line:rgba(255,255,255,.16);--muted:#9a968b}\r\nhtml,body{margin:0;min-height:100%}\r\nbody{background:var(--bg);display:flex;flex-direction:column;align-items:center;font-family:\"Helvetica Neue\",Arial,sans-serif;overflow-x:hidden}\r\n.top{position:sticky;top:0;z-index:50;width:100%;background:var(--bg);display:flex;justify-content:center;padding:1.4rem 0 1rem;border-bottom:1px solid var(--line);margin-bottom:1rem}\r\n.top.scrolling{cursor:ns-resize}\r\n@media (max-height:640px){.top{position:relative}}\r\n.stage{perspective:900px;position:relative}\r\n.ringcv{position:absolute;pointer-events:none;display:block}   /* keep in step with CAM in the script */\r\n.board{position:relative;transform-style:preserve-3d}\r\n.rod{position:absolute;left:-18px;right:-18px;height:28px;z-index:20;transform:translateZ(0);transform-style:preserve-3d;--rr:14px}\r\n/* the axis is drawn as an upper and a lower half that meet exactly on its centre line. Every flap swings on that line, so every flap plane passes through it:\r\n   as one piece the axis would be cut by all of them and the browser's depth sorting drops parts of it. As two halves, each lies wholly on one side. */\r\n.rd{position:absolute;left:0;right:0;height:50%;display:block;border:1px solid rgba(0,0,0,.2);background-size:100% 200%;\r\nbackground-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#ffffff 38%,#c3c6cc 52%,#8b8f96 72%,#5a5d63 90%,#7a7e85 100%)}\r\n.rd.t{top:0;border-bottom:0;border-radius:var(--rr) var(--rr) 0 0;background-position:0 0}\r\n.rd.b{bottom:0;border-top:0;border-radius:0 0 var(--rr) var(--rr);background-position:0 100%;box-shadow:var(--shx,0px) 4px 7px rgba(0,0,0,.35)}\r\n/* the balls at the two ends are drawn on the ring canvases as real spheres on the axis (see drawRings) */\r\n/* classic axis: the thinner rod from before the rings were added */\r\n.rod.classic{left:-12px;right:-12px;height:16px;--rr:8px}\r\n.rod.classic .rd.b{box-shadow:var(--shx,0px) 3px 5px rgba(0,0,0,.35)}\r\n/* rings: every ring is one closed loop of wire in the plane across the axis, centred on the axis. It is projected with the same 3D maths as the board and drawn\r\n   on two flat canvases: the half behind the axis under the board, the half in front over it. That keeps hundreds of tiny 3D pieces out of the\r\n   browser's 3D sorting, which is what could blank the whole view on the first fall. The slots in the flaps sit where the loop crosses them. */\r\n/* the slot in a flap that the ring passes through */\r\n.hole{position:absolute;width:13px;height:8px;margin-left:-6.5px;border-radius:4px;background:rgba(18,19,22,.9);box-shadow:inset 0 2px 2px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.28)}\r\n.hole.front{top:4px}.hole.back{bottom:4px}\r\n/* soft shadow where a flap meets the axis */\r\n.board.rings .front{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 14px 12px -10px rgba(0,0,0,.4)}\r\n.board.rings .back{box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 -14px 12px -10px rgba(0,0,0,.3)}\r\n.seg{display:inline-flex;align-items:center;gap:.4rem;font:600 13px \"Helvetica Neue\",Arial,sans-serif;color:var(--ink)}\r\n.row{position:absolute;left:0;right:0;top:0;display:flex;justify-content:center;align-items:flex-start;transform-style:preserve-3d}\r\n.slot{position:relative;flex:none;transform-style:preserve-3d}\r\n.flap{position:absolute;inset:0;transform-origin:50% calc(-1 * var(--hang,0px));transform-style:preserve-3d;transform:rotateX(var(--rest,180deg))}\r\n.face{position:absolute;inset:0;border-radius:3px 3px 10px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}\r\n.ln{display:block;white-space:nowrap;text-align:center;min-height:1em}\r\n.front{background:var(--c)}\r\n.back{background:color-mix(in srgb,var(--c) 78%,#fff);transform:rotateX(180deg)}\r\n.shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}\r\n.veil{position:absolute;inset:0;background:#8e8e94;opacity:0;pointer-events:none;transition:opacity .8s ease}\r\n/* predefined colour set: swatches and the set editor */\r\n.swset{display:flex;flex-wrap:wrap;gap:4px}\r\n.swatch{width:26px;height:26px;padding:0;border:1px solid var(--line);border-radius:6px;cursor:pointer}\r\n.swatch.sel{outline:2px solid var(--ink);outline-offset:1px}\r\n.colset{display:flex;flex-direction:column;gap:.4rem;margin-top:.2rem}\r\n.colrow{display:flex;gap:.4rem;align-items:center}\r\n.colrow input[type=text]{flex:1;min-width:0;font:14px \"Helvetica Neue\",Arial,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:.35rem .5rem}\r\n.colrow input[type=color]{flex:none;width:44px;height:32px;padding:0;border:1px solid var(--line);border-radius:7px;background:var(--bg)}\r\n.scopeboxes{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center}\r\n.tilt{display:flex;align-items:center;gap:.8rem;color:var(--ink);font:600 13px \"Helvetica Neue\",Arial,sans-serif}\r\n.tilt input{width:min(240px,50vw);accent-color:var(--btn)}\r\n.tilt output{min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}\r\n/* paragraph dots: one dot per paragraph, beside the board, current paragraph lit */\r\n.paradots{position:absolute;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;z-index:30}\r\n.paradots::before{content:\"\";position:absolute;top:4px;bottom:4px;left:50%;width:1px;background:var(--line)}\r\n.paradots.left{left:-54px}\r\n.paradots.right{right:-54px}\r\n.paradots span{position:relative;width:9px;height:9px;border-radius:50%;background:var(--muted);opacity:.45;cursor:pointer}\r\n.paradots span:hover{opacity:1}\r\n.paradots span.past{opacity:.8}\r\n.paradots span.cur{background:var(--ink);opacity:1}\r\n/* icons and images inside flaps (player core: exports include everything above the editor marker) */\r\n.mx{display:inline-block;vertical-align:middle;flex:none;max-width:none}\r\nimg.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}\r\n.mo{display:inline-flex;align-items:center;justify-content:center;gap:.25em;line-height:0}\r\n";
 function exportPlayer(btnEl,mode){
  var oldText=btnEl?btnEl.textContent:"";
  var pickPromise=null;
@@ -3409,6 +2003,7 @@ function exportPlayer(btnEl,mode){
  "if(typeof config.dim===\"number\")dimAmt=config.dim;",
  "if(typeof config.scrollScale===\"number\")scrollScale=config.scrollScale;",
  "if(typeof config.scrollAllowed===\"boolean\")scrollAllowed=config.scrollAllowed;",
+ "if(config.timeScale)setTimeScale(config.timeScale);",
  "if(typeof config.fullFall===\"boolean\")fullFall=config.fullFall;",
  "if(typeof config.tilt===\"number\")TILT=config.tilt;",
  "if(typeof config.eye===\"number\")EYE=config.eye;",
@@ -3430,7 +2025,7 @@ function exportPlayer(btnEl,mode){
  }
  function finish(src){
   var defs=clone(DEFAULT);delete defs.text;   // live defaults (panel edits included), like Copy settings; START_DEFAULTS would lose them
-  var config={sets:clone(SETS),assets:clone(ASSETS),defaults:defs,colours:clone(COLOURS),colourScope:COLOUR_SCOPE,dim:dimAmt,scrollScale:scrollScale,scrollAllowed:scrollAllowed,fullFall:fullFall,tilt:TILT,eye:EYE,loop:loopOn,rings:ringsOn,paraDots:paraDotsOn,paraSide:paraDotsSide};
+  var config={sets:clone(SETS),assets:clone(ASSETS),defaults:defs,colours:clone(COLOURS),colourScope:COLOUR_SCOPE,dim:dimAmt,scrollScale:scrollScale,scrollAllowed:scrollAllowed,fullFall:fullFall,tilt:TILT,eye:EYE,loop:loopOn,rings:ringsOn,paraDots:paraDotsOn,paraSide:paraDotsSide,timeScale:{fall:timeScale.fall,jiggle:timeScale.jiggle,hold:timeScale.hold,delay:timeScale.delay}};
   function toast(msg){var old=document.getElementById("exportToast");if(old)old.remove();var t=document.createElement("div");t.id="exportToast";t.textContent=msg;t.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--btn);color:var(--btnink);padding:.6rem 1rem;border-radius:10px;font:600 13px 'Helvetica Neue',Arial,sans-serif;z-index:999;box-shadow:0 8px 24px rgba(0,0,0,.25);max-width:90vw;text-align:center";document.body.appendChild(t);setTimeout(function(){t.remove()},6000)}
   function download(blob,name){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href)},4000)}
   function doneMsg(where,label){if(btnEl){btnEl.textContent="Exported";setTimeout(function(){btnEl.textContent=oldText},1600)}toast(where==="cancelled"?"Export cancelled":"Exported "+label+" \u2014 "+where)}
@@ -3488,7 +2083,7 @@ function exportPlayer(btnEl,mode){
 }
 function copyConfig(b){
  var d=clone(DEFAULT);delete d.text;
- var t="var SETS="+JSON.stringify(SETS,null,1)+";\nvar START_DEFAULTS="+JSON.stringify(d)+";\nvar COLOURS="+JSON.stringify(COLOURS,null,1)+";\nvar COLOUR_SCOPE="+JSON.stringify(COLOUR_SCOPE)+";",ua=usedAssets();
+ var t="var SETS="+JSON.stringify(SETS,null,1)+";\nvar START_DEFAULTS="+JSON.stringify(d)+";\nvar COLOURS="+JSON.stringify(COLOURS,null,1)+";\nvar COLOUR_SCOPE="+JSON.stringify(COLOUR_SCOPE)+";\nvar TIME_SCALE="+JSON.stringify(timeScale)+";",ua=usedAssets();
  if(Object.keys(ua).length)t+="\nvar ASSETS="+JSON.stringify(ua)+";";
  function done(){var o=b.textContent;b.textContent="Copied";setTimeout(function(){b.textContent=o},1200)}
  function fb(){var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy");done()}catch(e){}a.remove()}
@@ -3548,6 +2143,14 @@ document.getElementById("slow").onclick=function(){
 var dimIn=document.getElementById("dim"), dimOut=document.getElementById("dimv");
 dimIn.value=dimAmt;dimOut.textContent=dimAmt+"%";
 dimIn.oninput=function(){dimAmt=+this.value;dimOut.textContent=dimAmt+"%";applyDim()};
+// universal timing sliders (Playback and view): multiply the stored times at runtime, values themselves never change
+[["utFall","utFallV","fall"],["utJiggle","utJiggleV","jiggle"],["utHold","utHoldV","hold"],["utDelay","utDelayV","delay"]].forEach(function(cfg){
+ var inp=document.getElementById(cfg[0]),out=document.getElementById(cfg[1]);
+ inp.value=Math.round(timeScale[cfg[2]]*100);out.textContent=inp.value+"%";
+ inp.oninput=function(){timeScale[cfg[2]]=+this.value/100;out.textContent=this.value+"%";if(scrollMode){recomputeScroll();poseScroll(true)}};
+ inp.onchange=function(){if(!scrollMode&&!pausedIntent)cycle(curIdx,lastAll)};   // replay from here so the change is heard at once; while paused the board stays frozen
+});
+function syncTimeSliders(){[["utFall","utFallV","fall"],["utJiggle","utJiggleV","jiggle"],["utHold","utHoldV","hold"],["utDelay","utDelayV","delay"]].forEach(function(cfg){var inp=document.getElementById(cfg[0]),out=document.getElementById(cfg[1]);if(!inp||!out)return;inp.value=Math.round(timeScale[cfg[2]]*100);out.textContent=inp.value+"%"})}   // keep the bars consistent when timeScale changes without dragging (import)
 var tiltIn=document.getElementById("tilt"), tiltOut=document.getElementById("tiltv");
 tiltIn.value=TILT;tiltOut.textContent=TILT+"\u00b0";
 tiltIn.oninput=function(){TILT=+this.value;tiltOut.textContent=TILT+"\u00b0";layout()};

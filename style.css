@@ -35,6 +35,7 @@ background-image:linear-gradient(to bottom,#4d5056 0%,#9ea2a9 12%,#e9ebee 28%,#f
 .slot{position:relative;flex:none;transform-style:preserve-3d}
 .flap{position:absolute;inset:0;transform-origin:50% calc(-1 * var(--hang,0px));transform-style:preserve-3d;transform:rotateX(var(--rest,180deg))}
 .face{position:absolute;inset:0;border-radius:3px 3px 10px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.ln{display:block;white-space:nowrap;text-align:center;min-height:1em}
 .front{background:var(--c)}
 .back{background:color-mix(in srgb,var(--c) 78%,#fff);transform:rotateX(180deg)}
 .shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
@@ -69,6 +70,10 @@ img.mx{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-sele
 .editor{display:flex;flex-direction:column;gap:.6rem}
 .pbody{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;padding:.7rem .8rem}
 .ptitle{flex-basis:100%;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.utime{display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1.4rem;flex-basis:100%}
+.utime .tilt{min-width:0}
+.utime .tilt input{flex:1;min-width:0;width:auto}
+@media (max-width:560px){.utime{grid-template-columns:1fr}}
 .hint{font-size:13px;color:var(--muted);margin:0 0 .2rem}
 .set{background:var(--panel);border:1px solid var(--line);border-radius:12px}
 .set.open{border-color:var(--ink)}
