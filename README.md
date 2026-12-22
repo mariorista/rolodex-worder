@@ -4,6 +4,10 @@ Sentences that fall into place, one flap at a time, like a flip sign hanging on 
 
 Each sentence is made of **flaps**, and a flap can hold **text, icons and images**. Blank flaps wait upside down above a rod, then swing down over the previous sentence, bounce, and settle. You write the sentences, style every flap, and watch it play, all in the page itself.
 
+![Word Rolodex Animation demo](demo.gif)
+
+**Live demo:** [mariorista.github.io/rolodex-worder](https://mariorista.github.io/rolodex-worder/) — the full interactive app, no download needed.
+
 - **No install, no build, no dependencies.** Plain HTML, CSS and JavaScript.
 - **Works offline.** Nothing is loaded from the internet and nothing is sent anywhere, unless you choose to show an image from a web address.
 - **Built-in editor.** Change anything live and see it immediately.
