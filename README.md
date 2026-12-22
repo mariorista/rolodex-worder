@@ -1,4 +1,4 @@
-# Phrase Flap
+# Word Rolodex Animation
 
 Sentences that fall into place, one flap at a time, like a flip sign hanging on a metal rod.
 
@@ -14,7 +14,7 @@ Each sentence is made of **flaps**, and a flap can hold **text, icons and images
 Download or clone the folder and open `index.html` in a browser. That is all.
 
 ```
-phrase-flap/
+rolodex-worder/
   index.html   page structure and the playback controls
   style.css    all styling
   app.js       all logic, plus your starting sentences at the very top
