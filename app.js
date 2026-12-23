@@ -220,7 +220,7 @@ var GAP=10;     // default gap between flaps, px
 var START_DEFAULTS={}; // the default settings ("Copy settings" gives you this line too)
 var STAGGER=450;// ms between flaps when new flaps are created by writing more words
 var ASSETS={};  // images you added in the editor, by name ("Copy settings" gives you this line too). Used in a flap as [img:name]
-var COLOURS=[{"name":"Highlight","hex":"#f5c84b"},{"name":"Teal","hex":"#14746f"},{"name":"Coral","hex":"#d9453b"}];  // your predefined flap colours, added by you in Default settings (empty by default; "Copy settings" gives you this line too)
+var COLOURS=[];  // your predefined flap colours, added by you in Default settings (empty by default; "Copy settings" gives you this line too)
 var COLOUR_SCOPE="flap";  // how set colours are assigned by randomness/import: "flap" | "sentence" | "paragraph"
 /* ======================================================== */
 
