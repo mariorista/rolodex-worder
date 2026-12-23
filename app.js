@@ -2103,6 +2103,13 @@ if(modeBtn){modeBtn.classList.toggle("add",scrollAllowed);modeBtn.onclick=functi
  scrollAllowed=!scrollAllowed;this.classList.toggle("add",scrollAllowed);
  if(!scrollAllowed&&scrollMode)startScrollFinish();   // disallowing scroll mid-scrub: finish this sentence, then hand back to the normal roll
 };}
+var cfgMenuBtn=document.getElementById("cfgMenu");
+if(cfgMenuBtn)cfgMenuBtn.onclick=function(){
+ var hidden=document.body.classList.toggle("cfgHidden");
+ this.setAttribute("aria-expanded",String(!hidden));
+ var label=hidden?"Show settings":"Hide settings";
+ this.setAttribute("aria-label",label);this.title=label;
+};
 var gearIn=document.getElementById("scrollGear"),gearOut=document.getElementById("scrollGearV");
 if(gearIn){gearIn.oninput=function(){scrollScale=+this.value;gearOut.textContent=scrollScale.toFixed(1)+"×"};gearOut.textContent=scrollScale.toFixed(1)+"×"}
 var ffIn=document.getElementById("fullFall");

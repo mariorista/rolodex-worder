@@ -191,6 +191,7 @@ There is no test suite and no tooling. Use a real browser. Headless Chromium thr
 Manual checklist before a pull request:
 
 - Opens from `file://` with no console errors.
+- **Hide settings button** (`#cfgMenu`, three lines at the top right of the Playback box): clicking it adds `cfgHidden` to `body`, hiding every `.cfg` section and the editor so only the animation shows, with the button fixed at the bottom right of the viewport; clicking again removes the class and the settings return to their place (`aria-expanded`/label swap in the page-controls wiring).
 - Plays through all starting sentences, with and without **Loop sentences**.
 - **Axis angle** at -45, 0, +45: rings and both end balls stay attached to the rod ends.
 - **With rings** and **Classic** both render. Light and dark system themes both render.
